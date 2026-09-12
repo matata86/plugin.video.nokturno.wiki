@@ -14,6 +14,8 @@ Doplněk má **čtyři nezávislé zdroje streamů** (WebShare, Sosáč, Luna, H
 
 Luna je samostatný server, který si provozuješ ve vlastní síti (typicky jako doplněk Home Assistantu, odtud "Absolute Cinema" — viz repozitář [ha-addons](https://github.com/matata86/ha-addons)). Nokturno se k ní připojuje po síti stejně, jako by to dělal Stremio klient — bere si z ní jak katalogy, tak konkrétní streamy.
 
+Luna samotná vychází z addonu pro Stremio, který streamuje zašifrovaný obsah z WebShare — **podrobný popis, jak to celé funguje a k čemu addon slouží (mimo Nokturno, přímo ve Stremiu), je na oficiálním vlákně na stremio.cz:** [Luna: Absolute Cinema — addon pro přehrávání šifrovaného obsahu z WebShare](https://stremio.cz/d/47-luna-absolute-cinema-addon-pro-prehravani-sifrovaneho-obsahu-z-webshare). Stojí za přečtení, i když Lunu používáš jen přes Nokturno — vysvětluje princip (proč se WebShare přehrává přes vlastní server, a ne napřímo) a řeší i obecné dotazy k provozu addonu.
+
 ### Co dává navíc oproti ostatním zdrojům
 
 - **Katalogy TMDB** — Trendy, Populární, Podle roku, Podle žánru a další — bez nutnosti vlastního TMDB klíče (Luna ho má zabudovaný).
