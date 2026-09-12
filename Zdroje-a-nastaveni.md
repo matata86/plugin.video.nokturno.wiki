@@ -28,10 +28,28 @@ Luna samotná vychází z addonu pro Stremio, který streamuje zašifrovaný obs
 
 1. **Zapnout zdroj Luna** — hlavní přepínač.
 2. **Adresa serveru Luna** (`http://IP:7126`) — adresa a port, na kterém Luna v tvé síti běží (typicky adresa Home Assistantu s doplňkem Luna).
-3. **Adresa doplňku nebo token ze setu** — otevři v prohlížeči setup stránku Luny (`http://IP-Luny:7126/setup`), zkopíruj vygenerovanou adresu doplňku (tvaru `.../e1.XXXXXXXX/manifest.json`) a vlož ji sem celou. Adresa serveru se z ní pozná automaticky, není potřeba ji řešit zvlášť.
+3. **Adresa doplňku nebo token ze setu** — viz postup níže.
 4. **Hledat i fulltextem na WebShare (Luna: Search, pomalejší)** — nepovinné: Luna umí kromě katalogů poslat i fulltextový dotaz přímo na WebShare; zapnutím se najde víc souborů, ale hledání trvá o něco déle.
 
 Bez běžícího serveru Luna v dosahu se zdroj chová, jako by byl vypnutý — žádná chyba, doplněk prostě přeskočí na další zdroj v pořadí.
+
+### Odkud vzít adresu/token — setup stránka Luny
+
+Otevři v prohlížeči setup stránku Luny (`http://IP-Luny:7126/setup`) a přihlas WebShare. Setup je průvodce o třech krocích:
+
+**1. Vyberte přehrávač** — kam se mají doplňky nainstalovat (Stremio/Nuvio). Pro Nokturno zajímá jen odkaz **Ruční instalace — vygenerovat odkazy bez přihlášení** dole.
+
+![Vyberte přehrávač](images/luna-setup-vyberte-prehravac.png)
+
+**2. Konfigurace** — priority jazyka zvuku/titulků, zobrazení vlajek, skóre shody u streamů a přepínače Vyhledávání obsahu/Katalog/Nahradit Cinemeta — promítne se přímo do toho, co Luna Nokturnu vrací.
+
+![Konfigurace Luny](images/luna-setup-konfigurace.png)
+
+**3. Ruční instalace** — tři adresy: **Luna: Metadata**, **Luna: Absolute Cinema**, **Luna: Search**. **Je jedno, kterou z nich zkopíruješ** — všechny tři vedou na stejný server se stejným tokenem, liší se jen tím, na kterou část protokolu ukazují. Doplněk si z vložené adresy sám vytáhne jen token (`e1.…`) a adresu serveru; zbytek cesty ho nezajímá. Doporučení: vezmi prostřední, **"Luna: Absolute Cinema"** — tlačítko **Kopírovat** — a vlož ji celou do pole *Adresa doplňku nebo token ze setu* výše.
+
+![Ruční instalace](images/luna-setup-rucni-instalace.png)
+
+Podrobný popis celého addonu Luna (binárka, architektury, provoz i mimo Home Assistant) je ve [wiki `ha-addons`](https://github.com/matata86/ha-addons/wiki/Luna).
 
 ## WebShare (přímo)
 
