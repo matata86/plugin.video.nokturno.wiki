@@ -1,5 +1,18 @@
 # Řešení problémů
 
+## Vyskočilo hlášení, že nějaký zdroj neodpověděl
+
+To je záměr, ne chyba — doplněk hlídá, jestli se všechny zapnuté zdroje podařilo úspěšně dotázat, a pokud ne, řekne přesně který (např. "WebShare: přihlášení selhalo" nebo "Luna: server neodpovídá"). U hledání jde o blokující dialog s tlačítkem OK, ne o mizící upozornění, ať si toho určitě všimneš.
+
+**Po potvrzení OK doplněk pokračuje normálně** — výsledky ze zbylých, funkčních zdrojů se zobrazí v seznamu beze změny. Nejčastější příčiny:
+
+- vypršelé nebo změněné heslo k WebShare/Streamuj.tv,
+- vypršelé VIP předplatné WebShare,
+- Luna zrovna neběží nebo je nedostupná v síti,
+- výpadek internetu nebo dočasný výpadek daného zdroje.
+
+Zkontroluj příslušné přihlašovací údaje v [Zdroje a nastavení](Zdroje-a-nastaveni), případně použij tlačítko **Otestovat zdroje** (Nastavení → Pokročilé) pro rychlé ověření všech najednou.
+
 ## U streamu chybí jazyk zvuku, vidím jen `[EAC3 5.1]` bez kódu jazyka
 
 Není to chyba doplňku. Jazyk zvukové stopy se čte přímo z hlavičky video souboru (přečte se jen malý úvodní kousek souboru, ne celý). Pokud nahrávač u dané stopy jazyk v souboru vůbec nevyplnil (typicky originální/anglická stopa), stopa se **nezahazuje** — zobrazí se aspoň s počtem kanálů, bez jazyka, protože jde často zrovna o tu nejkvalitnější stopu v souboru a bylo by škoda ji schovat.
