@@ -1,0 +1,47 @@
+# Řešení problémů
+
+## U streamu chybí jazyk zvuku, vidím jen `[EAC3 5.1]` bez kódu jazyka
+
+Není to chyba doplňku. Jazyk zvukové stopy se čte přímo z hlavičky video souboru (přečte se jen malý úvodní kousek souboru, ne celý). Pokud nahrávač u dané stopy jazyk v souboru vůbec nevyplnil (typicky originální/anglická stopa), stopa se **nezahazuje** — zobrazí se aspoň s počtem kanálů, bez jazyka, protože jde často zrovna o tu nejkvalitnější stopu v souboru a bylo by škoda ji schovat.
+
+Stejně tak úplně poslední položka v seznamu bez jakéhokoli údaje o zvuku/kvalitě může být soubor, na který se ještě nedostalo čtení hlavičky (limit najednou čtených souborů je v nastavení **Audio probe**) — ne že by u něj něco selhalo.
+
+## Nabídnutý stream je úplně jiný film/seriál, než jsem hledal
+
+Fulltextové zdroje (WebShare, HellSpy) hledají čistě podle slov v názvu souboru — nemají žádnou skutečnou databázi, která by věděla, "co ten soubor je". Doplněk si sám hlídá, aby název souboru odpovídal hledanému titulu (slova musí být v názvu souboru pohromadě, skoro na začátku), ale u titulů, jejichž název je zároveň běžnou frází (například český idiom, který mimochodem obsahuje stejná dvě slova jako hledaný film), se může výjimečně stát, že se přesto něco protáhne.
+
+Pokud se ti tohle stane a chceš to nahlásit nebo prověřit, napiš na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) přesný název hledaného titulu a název souboru, který se nabídl.
+
+Naopak: pokud doplněk naopak **nic nenajde**, i když víš, že soubor na WebShare/HellSpy existuje, zkus tlačítko **Zkusit fulltext na WebShare/HellSpy** dole v seznamu streamů — pustí uvolněnější hledání a označí výsledky značkou `?` jako neověřené, ale rozhodně je uvidíš.
+
+## Katalog "Filmy"/"Seriály" a hledání nefungují vůbec
+
+To nastane jen tehdy, když je zapnutý výhradně jeden nefunkční zdroj a zároveň chybí vlastní TMDB klíč i internetové připojení. Za normálních okolností katalog a hledání fungují i úplně bez nastavení díky vlastní databázi (TMDB/Luna/Sosáč/Cinemeta — viz [Zdroje a nastavení](Zdroje-a-nastaveni)). Pokud i tak nic nefunguje, zkus tlačítko **Otestovat zdroje** v Nastavení → Pokročilé.
+
+## Popisy filmů/seriálů jsou jen anglicky
+
+Znamená to, že se dostal ke slovu poslední článek řetězce metadat — **Cinemeta** — protože ani TMDB klíč, ani Luna, ani veřejný katalog Sosáče titul neznaly (nebo nebyly nastavené). Řešení: přidej si zdarma vlastní [TMDB klíč](Zdroje-a-nastaveni#vlastní-databáze-filmů-a-seriálů-tmdb) — s ním budou popisy, žánry i obsazení česky, ať už máš Lunu, nebo ne.
+
+## Genre/žánry vypadají divně nebo anglicky, i když je jinde všechno česky
+
+Může se stát u titulů poskládaných ze Sosáče (ten dodá jen syrové/anglické tagy) — jakmile ale doplněk stejný titul najde i v lepším zdroji metadat (Luna/TMDB/Cinemeta), přepíše žánry tím lepším. Pokud přetrvává, zkus **Vymazat cache API** (viz níže) — může jít o starší uložený výsledek.
+
+## Po aktualizaci se něco chová divně / staré chování přetrvává
+
+Cache API (uložené odpovědi zdrojů) se **automaticky vymaže při každé aktualizaci verze doplňku** — nemělo by to tedy nastat. Pokud přesto ano, dá se vymazat i ručně: místní nabídka na doplňku → **Vymazat cache API**, nebo přímo v nastavení tlačítkem stejného názvu.
+
+## WebShare/Streamuj hlásí problém s přihlášením
+
+- U WebShare hesla lze použít buď obyčejné heslo, nebo 40znakový "salted hash" (stejný formát jako u WebShare doplňku pro Stremio) — obojí funguje.
+- Zkontroluj **Stav předplatného WebShare** v nastavení — vypršené VIP předplatné streamování omezuje.
+- Streamuj.tv (přehrávač Sosáče) je samostatný účet, ne totéž jako WebShare — ověř, že jsou vyplněné oba, pokud chceš mít oba zdroje funkční.
+
+## Luna se nepřipojuje
+
+- Ověř, že adresa serveru (`http://IP:7126`) odpovídá tomu, kde Luna doopravdy běží (typicky IP adresa Home Assistantu, ne Kodi zařízení).
+- Adresa doplňku/token se získává na setup stránce Luny (`http://IP-Luny:7126/setup`) — zkopíruj **celou** vygenerovanou adresu (tvaru `.../e1.XXXX/manifest.json`), ne jen kus.
+- Bez dosažitelné Luny se doplněk chová, jako by byl tenhle zdroj vypnutý — žádná chybová hláška, jen se přeskočí na další zdroj v pořadí.
+
+## Nic z tohohle nepomohlo
+
+Nahlas to prosím na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) — napiš verzi doplňku (Nastavení → Informace), co jsi zapnutý za zdroj/zdroje a přesně co se stalo.

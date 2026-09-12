@@ -1,0 +1,130 @@
+# Zdroje a nastavení
+
+Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení** (podržet/pravé tlačítko na doplňku v Kodi, nebo tlačítko nastavení přímo v hlavním menu doplňku). Kategorie vlevo, položky dané kategorie vpravo:
+
+![Kategorie nastavení](images/nastaveni-seznam-streamu.png)
+
+Doplněk má **čtyři nezávislé zdroje streamů** (WebShare, Sosáč, Luna, HellSpy) a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
+
+## Luna: Absolute Cinema
+
+**Luna je nejsilnější a nejpohodlnější zdroj** — pokud ji máš k dispozici, stojí za to ji preferovat.
+
+### Co to je
+
+Luna je samostatný server, který si provozuješ ve vlastní síti (typicky jako doplněk Home Assistantu, odtud "Absolute Cinema" — viz repozitář [ha-addons](https://github.com/matata86/ha-addons)). Nokturno se k ní připojuje po síti stejně, jako by to dělal Stremio klient — bere si z ní jak katalogy, tak konkrétní streamy.
+
+### Co dává navíc oproti ostatním zdrojům
+
+- **Katalogy TMDB** — Trendy, Populární, Podle roku, Podle žánru a další — bez nutnosti vlastního TMDB klíče (Luna ho má zabudovaný).
+- **Kvalita a jazyky poznané předem** — Luna umí u nalezených streamů (převážně z WebShare) rozpoznat kvalitu, jazyk zvuku a počet kanálů ještě předtím, než doplněk cokoli stahuje — díky tomu je výběr streamu rychlejší a přesnější.
+- **Metadata** — pokud v Nastavení → Vlastní databáze filmů a seriálů nemáš vyplněný vlastní TMDB klíč, je Luna hlavním zdrojem popisů, obsazení a plakátů (v tomhle případě má přednost i před veřejným katalogem Sosáče a Cinemetou). Zadáš-li vlastní TMDB klíč, přednost dostane on (viz sekce [Vlastní databáze](#vlastní-databáze-filmů-a-seriálů-tmdb) níže) — Luna pak zůstává zdrojem **streamů**, ne popisů.
+
+### Jak Lunu zapojit
+
+![Nastavení Luny](images/nastaveni-luna.png)
+
+1. **Zapnout zdroj Luna** — hlavní přepínač.
+2. **Adresa serveru Luna** (`http://IP:7126`) — adresa a port, na kterém Luna v tvé síti běží (typicky adresa Home Assistantu s doplňkem Luna).
+3. **Adresa doplňku nebo token ze setu** — otevři v prohlížeči setup stránku Luny (`http://IP-Luny:7126/setup`), zkopíruj vygenerovanou adresu doplňku (tvaru `.../e1.XXXXXXXX/manifest.json`) a vlož ji sem celou. Adresa serveru se z ní pozná automaticky, není potřeba ji řešit zvlášť.
+4. **Hledat i fulltextem na WebShare (Luna: Search, pomalejší)** — nepovinné: Luna umí kromě katalogů poslat i fulltextový dotaz přímo na WebShare; zapnutím se najde víc souborů, ale hledání trvá o něco déle.
+
+Bez běžícího serveru Luna v dosahu se zdroj chová, jako by byl vypnutý — žádná chyba, doplněk prostě přeskočí na další zdroj v pořadí.
+
+## WebShare (přímo)
+
+![Nastavení WebShare](images/nastaveni-webshare.png)
+
+Hledání a přehrávání souborů přímo přes [WebShare](https://webshare.cz) API, bez nutnosti mít puštěnou Lunu. Nejde o duplicitu s Lunou — Luna posílá jeden dotaz, tenhle zdroj hledá ve víc variantách (s rokem, bez roku, podle originálního názvu), takže dohledá i soubory, které by jinak zůstaly nespárované.
+
+- **WebShare uživatel / e-mail**, **WebShare heslo** — přihlašovací údaje k WebShare účtu. Heslo může být buď obyčejné heslo, nebo rovnou 40znakový "salted hash", jaký používá i oficiální WebShare doplněk pro Stremio (pokud ho odjinud už máš, funguje beze změny).
+- **Hledat přímo na WebShare (bez serveru Luna)** — přepínač, jestli se tenhle zdroj má vůbec používat.
+- **Řazení výsledků** — Relevance / Nejnovější / Nejlépe hodnocené / Podle velikosti.
+- **Stav předplatného WebShare** — informativní řádek, kolik dní VIP předplatného zbývá.
+- **Upozornit tolik dní před koncem** (0 = jen v den vypršení) — kolik dní předem doplněk začne hlásit blížící se konec předplatného; pak upozorňuje každý den až do vypršení.
+
+## Sosáč
+
+![Nastavení Sosáče](images/nastaveni-sosac.png)
+
+Katalogy a hledání jdou z **veřejných JSON exportů** `tv.sosac.to` (žádný účet, žádné přihlašování k Sosáči samotnému) — funguje úplně stejně jako oficiální Kodi doplněk Sosáče. Samotné **streamy** se pak pouští přes **Streamuj.tv**, k čemuž je potřeba účet:
+
+- **Zapnout Sosáč** (katalogy z tv.sosac.to, streamy ze Streamuj.tv).
+- **Streamuj.tv uživatelské jméno / heslo** — přihlašovací údaje k přehrávači Sosáče.
+- **Dohledat streamy titulu i v druhém zdroji** — když je vedle Sosáče zapnutý i jiný zdroj (typicky Luna), tahle volba spustí souběžně i dohledání na Sosáči, takže se v jednom seznamu sejdou streamy z obou.
+
+Bez vyplněných údajů ke Streamuj.tv katalog a hledání pořád fungují (viz [vlastní databáze](#vlastní-databáze-filmů-a-seriálů-tmdb) — Sosáč je jedním ze zdrojů metadat), jen nepůjde nic přehrát z tohohle konkrétního zdroje.
+
+## HellSpy
+
+![Nastavení HellSpy](images/nastaveni-hellspy.png)
+
+Fulltextové hledání přímo na [HellSpy](https://hellspy.to) a přehrávání originálních nahraných souborů (ne překódovaných). Rozhraní je veřejné, **žádný účet není potřeba** — jen přepínač **U titulů hledat i na HellSpy**.
+
+Protože jde o čisté fulltextové hledání podle slov v názvu souboru, může se výjimečně stát, že se nabídne soubor s podobným, ale ve skutečnosti jiným názvem (typický příklad: hledaný titul "Pět švestek" a soubor s idiomem "Seber si svých pět švestek" v názvu). Doplněk tohle většinou sám odfiltruje — pokud přesto něco chybí nebo je nabídnutý soubor jinam, než čekáš, viz [Řešení problémů](Reseni-problemu).
+
+## Vlastní databáze filmů a seriálů (TMDB)
+
+![Nastavení vlastní databáze](images/nastaveni-tmdb.png)
+
+Katalog ("Filmy"/"Seriály" v hlavním menu) a hledání titulů fungují **vždy**, i bez jediného nastaveného zdroje výše — díky řetězci zdrojů metadat:
+
+1. **TMDB** (vlastní klíč) — má-li uživatel vlastní zdarma klíč, má přednost **i před Lunou**: umí česky i to, co Luna neřekne (popis, obsazení, žánry), a to i u úplně čerstvých titulů.
+2. **Luna** — bez TMDB klíče, je-li dostupná.
+3. **Veřejný katalog Sosáče** — bez TMDB i Luny, bez účtu; české tituly a žánry, ale bez popisu.
+4. **Cinemeta** — poslední záchrana, funguje vždy, ale jen anglicky.
+
+Každý krok se zkusí, jen když ten předchozí nic nevrátil (nebo zrovna nefunguje) — takže i výpadek TMDB nebo Luny se automaticky doplní dalším zdrojem v pořadí, ne že by se hledání úplně zastavilo.
+
+**Jediné pole:** API klíč TMDB. Vlastní klíč je zadarmo — návod je přímo v nápovědě u tohoto nastavení (dole v dialogu), ve zkratce:
+
+1. Registrace na [themoviedb.org](https://www.themoviedb.org).
+2. Ikona profilu → **Nastavení → API** (v levém menu).
+3. **Request an API Key → Developer** → krátký formulář (jako název aplikace stačí "Nokturno").
+4. Zkopírovat **"API Key (v3 auth)"** — pozor, ne tu delší "API Read Access Token".
+5. Vložit do pole API klíč TMDB.
+
+Tenhle klíč je čistě tvůj — doplněk je veřejný a nemá (a nesmí mít) jeden sdílený klíč pro všechny instalace, takže si každý zadává vlastní, stejně jako u WebShare nebo Streamuj.tv účtu.
+
+## Přehrávání
+
+![Nastavení přehrávání](images/nastaveni-prehravani.png)
+
+Jak se ze všech nalezených streamů vybírá a řadí ten "nejlepší":
+
+- **Výběr streamu** — automaticky pustit nejlepší nalezený, nebo vždy nabídnout seznam k výběru.
+- **Preferovaný jazyk zvuku** — podle čeho se řadí a filtruje (např. Čeština).
+- **Preferovat prostorový zvuk (5.1 a víc)**.
+- **Skrýt SD streamy**.
+- **Max. datový tok** (Mb/s, 0 = bez omezení) — tlačítko **Změřit rychlost a nastavit datový tok** rovnou změří rychlost připojení a nastaví limit s rezervou; skutečná dovolená velikost souboru se pak dopočítá podle stopáže konkrétního otevřeného titulu, ne podle jednoho pevného čísla GB pro všechno.
+- **Řazení streamů** — Nejlepší kvalita první / podle zdroje / apod.
+
+## Seznam streamů
+
+![Nastavení seznamu streamů](images/nastaveni-seznam-streamu.png)
+
+Co všechno se má u každého streamu v seznamu zobrazit — velikost, délka, zdroj, název souboru, titulky, datový tok. Jazyk a kvalita se ukazují vždy; vlnovka před jazykem nebo kvalitou znamená, že jde jen o odhad z názvu souboru, bez vlnovky je údaj potvrzený zdrojem nebo přečtený přímo z hlavičky souboru.
+
+## Stahování
+
+![Nastavení stahování](images/nastaveni-stahovani.png)
+
+**Složka pro stahování** — kam se ukládají soubory stažené tlačítkem stahování u streamu.
+
+## Trakt.tv, Synchronizace, Statistiky
+
+- **Trakt.tv** — propojení účtu (device code), scrobble sledování, historie zhlédnutého.
+- **Synchronizace** — sdílení zhlédnutého, rozkoukaného a "Můj seznam" mezi víc instalacemi Kodi přes [integraci Nokturno pro Home Assistant](https://github.com/matata86/nokturno-ha): v HA integraci si opíšeš klíč, sem vyplníš adresu HA a stejný klíč.
+- **Statistiky** — anonymní, čistě agregovaná telemetrie (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde kdykoli vypnout jedním přepínačem. Podrobný popis, co přesně se posílá, je v [README repozitáře](https://github.com/matata86/plugin.video.nokturno#anonymn%C3%AD-statistiky).
+
+## Předpoklady shrnutě
+
+| Zdroj | Co dává | Co potřebuje |
+|---|---|---|
+| **Luna** | TMDB katalogy, streamy s rozpoznanou kvalitou/jazykem, metadata | běžící server Luna v LAN |
+| **WebShare přímo** | hledání a přehrávání souborů z WebShare | účet WebShare |
+| **Sosáč** | katalogy (populární, nové, žánry), CZ dabing/titulky | účet Streamuj.tv (katalogy jsou veřejné bez účtu) |
+| **HellSpy** | fulltextové hledání originálních souborů | nic, veřejné rozhraní |
+| **Vlastní databáze (TMDB)** | katalog a hledání titulů i bez výše uvedeného | nic — funguje i bez klíče (horší popisy), s klíčem má přednost i před Lunou |
+
+Pokračuj na [Používání](Pouzivani).
