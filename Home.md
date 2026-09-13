@@ -8,6 +8,8 @@ Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a
 
 - **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
 - **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout
+- [Vlastní úložiště](Vlastni-uloziste) — vlastní soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště
+- vlastní soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy
 - **[Používání](Pouzivani)** — hledání, procházení katalogu, výběr streamu, filtry, stahování, sledování seriálů, synchronizace mezi zařízeními
 - **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
 

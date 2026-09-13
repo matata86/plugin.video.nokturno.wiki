@@ -97,6 +97,10 @@ K souborům posílá Sledujteto rovnou rozlišení, počet kanálů a kodek zvuk
 
 Podle podmínek Sledujteto nesmí jeden účet používat lidé z různých domácností.
 
+## Vlastní úložiště
+
+Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — soubory se objeví u titulů mezi streamy jako první a v hlavním menu je **Moje úložiště**. Nastavení, pojmenování souborů a řešení problémů jsou podrobně na stránce [Vlastní úložiště](Vlastni-uloziste).
+
 ## Vlastní databáze filmů a seriálů (TMDB)
 
 ![Nastavení vlastní databáze](images/nastaveni-tmdb.png)

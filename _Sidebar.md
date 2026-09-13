@@ -3,6 +3,7 @@
 - [Domů](Home)
 - [Instalace](Instalace)
 - [Zdroje a nastavení](Zdroje-a-nastaveni)
+- [Vlastní úložiště](Vlastni-uloziste)
 - [Používání](Pouzivani)
 - [Řešení problémů](Reseni-problemu)
 
