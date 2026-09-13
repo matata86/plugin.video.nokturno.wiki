@@ -25,3 +25,7 @@ Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání b
 - Repozitář: <https://github.com/matata86/plugin.video.nokturno>
 - Instalační adresa (přidat jako zdroj v Kodi): `https://nokturno.full-net.cz/repo/`
 - Protějšek pro Home Assistant: <https://github.com/matata86/nokturno-ha>
+
+---
+
+☕ **Podpoř autora:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
