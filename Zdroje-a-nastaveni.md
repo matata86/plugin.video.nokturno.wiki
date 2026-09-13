@@ -4,7 +4,7 @@ Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení*
 
 ![Kategorie nastavení](images/nastaveni-seznam-streamu.png)
 
-Doplněk má **čtyři nezávislé zdroje streamů** (WebShare, Sosáč, Luna, HellSpy) a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
+Doplněk má **pět nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto) a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
 
 ## Luna: Absolute Cinema
 
@@ -83,6 +83,20 @@ Fulltextové hledání přímo na [HellSpy](https://hellspy.to) a přehrávání
 
 Protože jde o čisté fulltextové hledání podle slov v názvu souboru, může se výjimečně stát, že se nabídne soubor s podobným, ale ve skutečnosti jiným názvem (typický příklad: hledaný titul "Pět švestek" a soubor s idiomem "Seber si svých pět švestek" v názvu). Doplněk tohle většinou sám odfiltruje — pokud přesto něco chybí nebo je nabídnutý soubor jinam, než čekáš, viz [Řešení problémů](Reseni-problemu).
 
+## Sledujteto
+
+*Od verze 3.0.0.*
+
+Hledání a přehrávání na [Sledujteto.cz](https://www.sledujteto.cz) přes jejich rozhraní pro aplikace — stejné, jaké používá jejich oficiální doplněk pro Kodi. Na rozdíl od HellSpy je všechno za přihlášením:
+
+- **U titulů hledat i na Sledujteto** — přepínač zdroje.
+- **Sledujteto — e-mail**, **Sledujteto — heslo** — údaje, kterými se přihlašuješ na web. Heslo se posílá jen při přihlášení; doplněk si pak drží token a po jeho vypršení se přihlásí znovu sám.
+- **Premium** — hledání funguje s jakýmkoli účtem, **přehrát jde jen s Premium**. Bez něj se streamy ze Sledujteto v seznamu ukážou, ale Sledujteto k nim odkaz nevydá. Jestli je Premium aktivní, ukáže *Nastavení → Pokročilé → Otestovat zdroje*.
+
+K souborům posílá Sledujteto rovnou rozlišení, počet kanálů a kodek zvuku, takže doplněk nemusí číst hlavičku souboru jako u WebShare nebo HellSpy. Jazyk jednotlivých stop Sledujteto neříká — ten se bere z názvu souboru. Ze souborů se stejně jako u ostatních fulltextových zdrojů berou jen ty, které k titulu opravdu patří (název, rok, díl).
+
+Podle podmínek Sledujteto nesmí jeden účet používat lidé z různých domácností.
+
 ## Vlastní databáze filmů a seriálů (TMDB)
 
 ![Nastavení vlastní databáze](images/nastaveni-tmdb.png)
@@ -145,6 +159,7 @@ Co všechno se má u každého streamu v seznamu zobrazit — velikost, délka, 
 | **WebShare přímo** | hledání a přehrávání souborů z WebShare | účet WebShare |
 | **Sosáč** | katalogy (populární, nové, žánry), CZ dabing/titulky | účet Streamuj.tv (katalogy jsou veřejné bez účtu) |
 | **HellSpy** | fulltextové hledání originálních souborů | nic, veřejné rozhraní |
+| **Sledujteto** | fulltextové hledání a přehrávání, rozlišení a zvuk přímo z API | účet Sledujteto, k přehrání Premium |
 | **Vlastní databáze (TMDB)** | katalog a hledání titulů i bez výše uvedeného | nic — funguje i bez klíče (horší popisy), s klíčem má přednost i před Lunou |
 
 Pokračuj na [Používání](Pouzivani).

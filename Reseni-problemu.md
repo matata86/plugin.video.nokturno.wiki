@@ -21,11 +21,11 @@ Stejně tak úplně poslední položka v seznamu bez jakéhokoli údaje o zvuku/
 
 ## Nabídnutý stream je úplně jiný film/seriál, než jsem hledal
 
-Fulltextové zdroje (WebShare, HellSpy) hledají čistě podle slov v názvu souboru — nemají žádnou skutečnou databázi, která by věděla, "co ten soubor je". Doplněk si sám hlídá, aby název souboru odpovídal hledanému titulu (slova musí být v názvu souboru pohromadě, skoro na začátku), ale u titulů, jejichž název je zároveň běžnou frází (například český idiom, který mimochodem obsahuje stejná dvě slova jako hledaný film), se může výjimečně stát, že se přesto něco protáhne.
+Fulltextové zdroje (WebShare, HellSpy, Sledujteto) hledají čistě podle slov v názvu souboru — nemají žádnou skutečnou databázi, která by věděla, "co ten soubor je". Doplněk si sám hlídá, aby název souboru odpovídal hledanému titulu (slova musí být v názvu souboru pohromadě, skoro na začátku), ale u titulů, jejichž název je zároveň běžnou frází (například český idiom, který mimochodem obsahuje stejná dvě slova jako hledaný film), se může výjimečně stát, že se přesto něco protáhne.
 
 Pokud se ti tohle stane a chceš to nahlásit nebo prověřit, napiš na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) přesný název hledaného titulu a název souboru, který se nabídl.
 
-Naopak: pokud doplněk naopak **nic nenajde**, i když víš, že soubor na WebShare/HellSpy existuje, zkus tlačítko **Zkusit fulltext na WebShare/HellSpy** dole v seznamu streamů — pustí uvolněnější hledání a označí výsledky značkou `?` jako neověřené, ale rozhodně je uvidíš.
+Naopak: pokud doplněk naopak **nic nenajde**, i když víš, že soubor na WebShare/HellSpy existuje, zkus tlačítko **Zkusit uvolněný fulltext (WebShare, HellSpy, Sledujteto)** dole v seznamu streamů — pustí uvolněnější hledání a označí výsledky značkou `?` jako neověřené, ale rozhodně je uvidíš.
 
 ## Katalog "Filmy"/"Seriály" a hledání nefungují vůbec
 
@@ -58,3 +58,12 @@ Cache API (uložené odpovědi zdrojů) se **automaticky vymaže při každé ak
 ## Nic z tohohle nepomohlo
 
 Nahlas to prosím na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) — napiš verzi doplňku (Nastavení → Informace), co jsi zapnutý za zdroj/zdroje a přesně co se stalo.
+
+## Streamy ze Sledujteto se ukážou, ale nejdou přehrát
+
+Přehrávání ze Sledujteto vyžaduje účet **Premium** — bez něj Sledujteto odkaz na soubor nevydá a doplněk ohlásí *Sledujteto: přehrávání vyžaduje Premium účet*. Jestli je Premium aktivní, ukáže *Nastavení → Pokročilé → Otestovat zdroje*. Když test hlásí chybu přihlášení, zkontroluj e-mail a heslo v kategorii *Sledujteto*.
+
+## Některý zdroj neodpovídá
+
+Když jeden zdroj selže (vypnutý server Luny, výpadek WebShare, špatné heslo), doplněk ho přeskočí, ukáže upozornění typu *Luna neodpovídá — přeskočeno* a nabídne streamy z ostatních zdrojů.
+
