@@ -37,7 +37,7 @@ Místní nabídka (podržet/pravé tlačítko) na doplňku **Nokturno → Inform
 
 ## Průvodce prvním nastavením
 
-Hned po instalaci, při prvním otevření doplňku, se sám nabídne **průvodce nastavením** — série jednoduchých otázek (WebShare? Sosáč? Luna? HellSpy? Sledujteto? TMDB klíč? změřit rychlost internetu? a je-li nainstalovaný TMDb Helper, i nastavit Nokturno jako přehrávač pro Přehrát v detailu filmu), na které stačí odpovídat ano/ne a případně vyplnit přihlašovací údaje. Kdykoli jde přeskočit tlačítkem **Přeskočit** hned na úvodní obrazovce.
+Hned po instalaci, při prvním otevření doplňku, se sám nabídne **průvodce nastavením** — série jednoduchých otázek (WebShare? Sosáč? Luna? HellSpy? Sledujteto? FastShare? TMDB klíč? změřit rychlost internetu? a je-li nainstalovaný TMDb Helper, i nastavit Nokturno jako přehrávač pro Přehrát v detailu filmu), na které stačí odpovídat ano/ne a případně vyplnit přihlašovací údaje. Kdykoli jde přeskočit tlačítkem **Přeskočit** hned na úvodní obrazovce.
 
 Pokud doplněk aktualizuješ ze starší verze a máš už něco nastavené, průvodce se sám nenabídne (pozná to podle už zapnutého zdroje) — nebude tě tedy zbytečně obtěžovat. Kdykoli si ho ale můžeš pustit ručně: **Nastavení → Pokročilé → Průvodce nastavením**.
 

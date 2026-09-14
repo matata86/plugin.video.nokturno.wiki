@@ -4,7 +4,7 @@ Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení*
 
 ![Kategorie nastavení](images/nastaveni-seznam-streamu.png)
 
-Doplněk má **pět nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto) a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
+Doplněk má **šest nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare) a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
 
 ## Luna: Absolute Cinema
 
@@ -97,6 +97,18 @@ K souborům posílá Sledujteto rovnou rozlišení, počet kanálů a kodek zvuk
 
 Podle podmínek Sledujteto nesmí jeden účet používat lidé z různých domácností.
 
+## FastShare
+
+*Od verze 4.0.2.*
+
+Hledání a přehrávání na [FastShare.cz](https://fastshare.cz) přes stejné rozhraní, jaké používá jejich oficiální doplněk pro Kodi.
+
+- **U titulů hledat i na FastShare** — přepínač zdroje.
+- **FastShare — uživatel**, **FastShare — heslo** — údaje, kterými se přihlašuješ na web. **Hledá se i bez účtu**, přihlášení je potřeba až k přehrání.
+- **Kredit, nebo neomezené stahování** — přehrání se odečítá z kreditu **podle přenesených dat** (co se opravdu stáhne, ne celý soubor naráz). S neomezeným stahováním se nic neodečítá. Kolik kreditu zbývá, ukáže *Nastavení → Pokročilé → Otestovat zdroje*.
+
+Rozlišení a stopáž posílá FastShare rovnou ve výsledcích hledání. **Zvukové stopy** (jazyk, kanály, kodek) se čtou z hlavičky souboru **jen s neomezeným stahováním** — na kredit by to u každého titulu stálo desítky MB, takže se jazyk bere jen odhadem z názvu souboru (`~CZ`).
+
 ## Vlastní úložiště
 
 Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — soubory se objeví u titulů mezi streamy jako první a v hlavním menu je **Moje úložiště**. Nastavení, pojmenování souborů a řešení problémů jsou podrobně na stránce [Vlastní úložiště](Vlastni-uloziste).
@@ -164,6 +176,7 @@ Co všechno se má u každého streamu v seznamu zobrazit — velikost, délka, 
 | **Sosáč** | katalogy (populární, nové, žánry), CZ dabing/titulky | účet Streamuj.tv (katalogy jsou veřejné bez účtu) |
 | **HellSpy** | fulltextové hledání originálních souborů | nic, veřejné rozhraní |
 | **Sledujteto** | fulltextové hledání a přehrávání, rozlišení a zvuk přímo z API | účet Sledujteto, k přehrání Premium |
+| **FastShare** | fulltextové hledání a přehrávání, rozlišení z API, zvuk jen s neomezeným stahováním | hledání nic, k přehrání účet s kreditem nebo neomezeným stahováním |
 | **Vlastní databáze (TMDB)** | katalog a hledání titulů i bez výše uvedeného | nic — funguje i bez klíče (horší popisy), s klíčem má přednost i před Lunou |
 
 Pokračuj na [Používání](Pouzivani).

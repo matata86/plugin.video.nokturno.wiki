@@ -50,7 +50,7 @@ Co znamenají barvy a značky:
 - **Barva kvality** — 4K (červená), Full HD/FHD (zelená), HD (modrá), SD (šedá).
 - **`[EN 5.1]`, `[CZ 5.1]`, …** — jazyk zvuku a počet kanálů; barevně (zeleně) jsou zvýrazněné CZ/SK. Vlnovka před jazykem nebo kvalitou (`~CZ`, `~4K`) znamená, že jde o odhad z názvu souboru, ne o potvrzený údaj.
 - **Velikost, délka, datový tok** — šedě.
-- **Barevný štítek zdroje** (WebShare, HellSpy, Sledujteto, Sosáč, Luna) — odkud stream je.
+- **Barevný štítek zdroje** (WebShare, HellSpy, Sledujteto, FastShare, Sosáč, Luna) — odkud stream je.
 - **`Tit.: CZ`** — dostupné titulky.
 
 Klepnutím na stream se přehraje; místní nabídka (podržet) na streamu nabídne i **Stáhnout**. Kdy se místo seznamu ukáže dialog, popisuje [Výběr streamu](#výběr-streamu-seznam-nebo-dialog).
@@ -61,7 +61,7 @@ Nad seznamem je řádek **Filtr streamů (N)** — otevře dialog s výběrem po
 
 ### Když se nenajde nic (nebo se najde málo)
 
-Dole v seznamu streamů (i když je prázdný) je tlačítko **Zkusit uvolněný fulltext (WebShare, HellSpy, Sledujteto)** — spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem, jaké běžný přísný filtr odmítne jako "podobný, ale jiný titul". Takové výsledky mají u sebe oranžovou značku **`?`** — je to neověřená shoda, posouzení názvu souboru nech na sobě. Víc v [Řešení problémů](Reseni-problemu).
+Dole v seznamu streamů (i když je prázdný) je tlačítko **Zkusit uvolněný fulltext (WebShare, HellSpy, Sledujteto, FastShare)** — spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem, jaké běžný přísný filtr odmítne jako "podobný, ale jiný titul". Takové výsledky mají u sebe oranžovou značku **`?`** — je to neověřená shoda, posouzení názvu souboru nech na sobě. Víc v [Řešení problémů](Reseni-problemu).
 
 ## Pokračovat ve sledování a sledované seriály
 
