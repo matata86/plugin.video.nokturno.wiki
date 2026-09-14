@@ -23,6 +23,22 @@ Výsledek: pokud hledání najde jak filmy, tak seriály, nabídnou se obě kate
 
 U každé položky je plakát, rok, procentuální hodnocení a délka (podle stopáže vlevo dole "Končí v…" u rozkoukaného přehrávání).
 
+## Výběr streamu: seznam, nebo dialog
+
+Co se stane po výběru filmu nebo dílu, řídí **Nastavení → Přehrávání → Výběr streamu**:
+
+- **Přehrát nejlepší kvalitu automaticky** — rovnou se pustí nejlepší stream podle řazení a preferencí.
+- **Vybrat ze seznamu streamů** (výchozí) — **ve výpisu Nokturna** klik otevře [seznam streamů](#seznam-streamů) jako složku. **Z widgetu na domovské obrazovce, z detailu filmu nebo z TMDb Helperu** se do složky přejít nedá, proto se nabídne **dialog** se stejnými řádky streamů.
+- **Zeptat se v dialogu** — dialog vždy, odkudkoli.
+
+V dialogu jsou nad streamy stejné volby jako v seznamu: **Filtr streamů (n/N)**, **Zrušit filtr** a **Použít poslední filtr** (poslední filtr se sdílí se seznamem). Kontextové menu filmu a dílu nabízí vždy druhou cestu: ve výpisu Nokturna **Vybrat stream a přehrát** (dialog), ve widgetu **Seznam streamů** (složka s filtrem a uvolněným fulltextem).
+
+## Přehrát z detailu filmu (TMDb Helper, Arctic Fuse)
+
+Skiny jako **Arctic Fuse** ukazují detail filmu nebo dílu přes doplněk **TMDb Helper**. Aby jeho tlačítko **Přehrát** spustilo Nokturno, stačí jednou **Nastavení doplňku → Pokročilé → Přidat Nokturno do TMDb Helperu** — doplněk uloží player do TMDb Helperu a nabídne ho jako výchozí přehrávač (jinak se TMDb Helper při každém přehrání zeptá, kterým playerem). Přehrát pak podle IMDb id (u dílu seriál + sezóna a díl) načte streamy a nabídne dialog s filtrem. Nokturno player po aktualizacích drží aktuální samo.
+
+Filmy a díly z **widgetů Nokturna** se z detailu přehrají i bez TMDb Helperu. V detailu otevřeném **přímo ve výpisu Nokturna** tlačítko Přehrát nic nepustí (položka je tam složka se streamy) — použij kontextové menu **Vybrat stream a přehrát**.
+
 ## Seznam streamů
 
 Po výběru titulu (nebo epizody u seriálu) doplněk souběžně prohledá všechny zapnuté zdroje a poskládá jeden seřazený seznam:
@@ -37,7 +53,7 @@ Co znamenají barvy a značky:
 - **Barevný štítek zdroje** (WebShare, HellSpy, Sledujteto, Sosáč, Luna) — odkud stream je.
 - **`Tit.: CZ`** — dostupné titulky.
 
-Klepnutím na stream se rovnou přehraje (podle nastavení **Výběr streamu** v [Přehrávání](Zdroje-a-nastaveni#přehrávání)); místní nabídka (podržet) na streamu nabídne i **Stáhnout**.
+Klepnutím na stream se přehraje; místní nabídka (podržet) na streamu nabídne i **Stáhnout**. Kdy se místo seznamu ukáže dialog, popisuje [Výběr streamu](#výběr-streamu-seznam-nebo-dialog).
 
 ### Filtr streamů
 
@@ -62,8 +78,8 @@ Tlačítko/položka **Stáhnout** u streamu i u souboru z WebShare/HellSpy stáh
 - Propojení s **Trakt.tv** (device code) umožňuje scrobble sledování a čtení historie/watchlistu.
 - **Synchronizace** mezi víc Kodi (typicky TV a set-top box) běží přes [integraci Nokturno pro Home Assistant](https://github.com/matata86/nokturno-ha) — sdílí se zhlédnuto, rozkoukaná pozice a "Můj seznam". Nastavení viz [Zdroje a nastavení](Zdroje-a-nastaveni#trakttv-synchronizace-statistiky).
 
-## Otestovat zdroje
+## Otestovat zdroje a zkontrolovat aktualizace
 
-V **Nastavení → Pokročilé** je tlačítko, které ověří Lunu, Sosáč i přihlášení k WebShare naráz a řekne, co konkrétně nefunguje — užitečné dřív, než čekat na prázdný seznam streamů u konkrétního titulu.
+V **Nastavení → Pokročilé** je tlačítko **Otestovat zdroje**, které ověří Lunu, Sosáč i přihlášení k WebShare naráz a řekne, co konkrétně nefunguje — užitečné dřív, než čekat na prázdný seznam streamů u konkrétního titulu. Vedle je **Zkontrolovat aktualizace doplňků** — nová verze se nabídne hned, ne až při denní kontrole Kodi.
 
 Pokračuj na [Řešení problémů](Reseni-problemu), pokud něco nefunguje podle očekávání.

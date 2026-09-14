@@ -9,7 +9,7 @@ Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a
 - **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
 - **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout
 - **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště; jak nastavit a pojmenovat soubory
-- **[Používání](Pouzivani)** — hledání, procházení katalogu, výběr streamu, filtry, stahování, sledování seriálů, synchronizace mezi zařízeními
+- **[Používání](Pouzivani)** — hledání, procházení katalogu, výběr streamu (seznam i dialog s filtrem), Přehrát z detailu filmu přes TMDb Helper, stahování, sledování seriálů, synchronizace mezi zařízeními
 - **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
 
 ## V kostce
@@ -24,7 +24,7 @@ Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání b
 ## Odkazy
 
 - Repozitář: <https://github.com/matata86/plugin.video.nokturno>
-- Instalační adresa (přidat jako zdroj v Kodi): `https://nokturno.full-net.cz/repo/`
+- Instalační adresa (přidat jako zdroj v Kodi): `https://nokturno.tailf0014.ts.net/repo/`
 - Protějšek pro Home Assistant: <https://github.com/matata86/nokturno-ha>
 - Protějšek pro Stremio (i Nuvio): <https://github.com/matata86/nokturno-stremio>
 

@@ -55,6 +55,24 @@ Cache API (uložené odpovědi zdrojů) se **automaticky vymaže při každé ak
 - Adresa doplňku/token se získává na setup stránce Luny (`http://IP-Luny:7126/setup`) — zkopíruj **celou** vygenerovanou adresu (tvaru `.../e1.XXXX/manifest.json`), ne jen kus.
 - Bez dosažitelné Luny se doplněk chová, jako by byl tenhle zdroj vypnutý — žádná chybová hláška, jen se přeskočí na další zdroj v pořadí.
 
+## Přehrát v detailu filmu nic nepustí
+
+- **Detail z TMDb Helperu** (Arctic Fuse a další skiny): TMDb Helper přehrává přes „playery". Jednou spusť **Nastavení doplňku → Pokročilé → Přidat Nokturno do TMDb Helperu** a potvrď Nokturno jako výchozí přehrávač. Viz [Používání](Pouzivani#přehrát-z-detailu-filmu-tmdb-helper-arctic-fuse).
+- **Detail otevřený přímo ve výpisu Nokturna**: tam je film složka se streamy a tlačítko Přehrát nefunguje — použij kontextové menu **Vybrat stream a přehrát**, nebo film jednoduše otevři kliknutím.
+- Po změně nastavení **Výběr streamu** restartuj Kodi, ať widgety zapomenou dřív načtené položky.
+
+## Seznam streamů ukazuje jen název filmu pod sebou
+
+Opraveno ve verzi 4.0. Některá zobrazení skinu (např. *Seznam Flixart* v Arctic Fuse) kreslí v řádku název titulu místo popisku streamu; od 4.0 nese každý řádek jako název i popis streamu. Pokud je popisek oříznutý, přepni v seznamu streamů zobrazení na *Seznam základní* nebo *Seznam média* (skin si ho pro Nokturno zapamatuje).
+
+## Jednu nebo více položek se nepodařilo přehrát
+
+Hláška od Kodi znamená, že přehrání skončilo bez streamu — typicky zrušený výběr streamu, nebo stream, který zdroj zrovna nevydal. Zkus jiný stream ze seznamu; když se to opakuje u všech, ověř účty tlačítkem **Otestovat zdroje**.
+
+## Chci novou verzi hned
+
+**Nastavení doplňku → Pokročilé → Zkontrolovat aktualizace doplňků** — Kodi zkontroluje repozitáře okamžitě. Beta verze viz [Instalace](Instalace#beta-verze).
+
 ## Nic z tohohle nepomohlo
 
 Nahlas to prosím na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) — napiš verzi doplňku (Nastavení → Informace), co jsi zapnutý za zdroj/zdroje a přesně co se stalo.

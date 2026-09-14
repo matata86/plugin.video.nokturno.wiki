@@ -130,7 +130,7 @@ Tenhle klíč je čistě tvůj — doplněk je veřejný a nemá (a nesmí mít)
 
 Jak se ze všech nalezených streamů vybírá a řadí ten "nejlepší":
 
-- **Výběr streamu** — automaticky pustit nejlepší nalezený, nebo vždy nabídnout seznam k výběru.
+- **Výběr streamu** — *Přehrát nejlepší kvalitu automaticky*, *Vybrat ze seznamu streamů* (ve výpisu Nokturna seznam jako složka, z widgetu, detailu nebo TMDb Helperu dialog s filtrem) nebo *Zeptat se v dialogu*. Podrobně v [Používání](Pouzivani#výběr-streamu-seznam-nebo-dialog).
 - **Preferovaný jazyk zvuku** — podle čeho se řadí a filtruje (např. Čeština).
 - **Preferovat prostorový zvuk (5.1 a víc)**.
 - **Skrýt SD streamy**.
