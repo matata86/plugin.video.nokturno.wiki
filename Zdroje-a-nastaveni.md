@@ -99,7 +99,7 @@ Podle podmínek Sledujteto nesmí jeden účet používat lidé z různých dom�
 
 ## FastShare
 
-*Od verze 4.0.2.*
+*Od verze 5.0.0.*
 
 Hledání a přehrávání na [FastShare.cz](https://fastshare.cz) přes stejné rozhraní, jaké používá jejich oficiální doplněk pro Kodi.
 
