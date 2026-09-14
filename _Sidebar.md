@@ -10,3 +10,4 @@
 ---
 [Repozitář](https://github.com/matata86/plugin.video.nokturno)
 [Home Assistant](https://github.com/matata86/nokturno-ha)
+[Stremio](https://github.com/matata86/nokturno-stremio)

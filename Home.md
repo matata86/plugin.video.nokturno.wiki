@@ -26,6 +26,7 @@ Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání b
 - Repozitář: <https://github.com/matata86/plugin.video.nokturno>
 - Instalační adresa (přidat jako zdroj v Kodi): `https://nokturno.full-net.cz/repo/`
 - Protějšek pro Home Assistant: <https://github.com/matata86/nokturno-ha>
+- Protějšek pro Stremio (i Nuvio): <https://github.com/matata86/nokturno-stremio>
 
 ---
 
