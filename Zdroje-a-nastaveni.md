@@ -167,6 +167,11 @@ Co všechno se má u každého streamu v seznamu zobrazit — velikost, délka, 
 - **Synchronizace** — sdílení zhlédnutého, rozkoukaného a "Můj seznam" mezi víc instalacemi Kodi přes [integraci Nokturno pro Home Assistant](https://github.com/matata86/nokturno-ha): v HA integraci si opíšeš klíč, sem vyplníš adresu HA a stejný klíč.
 - **Statistiky** — anonymní, čistě agregovaná telemetrie (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde kdykoli vypnout jedním přepínačem. Podrobný popis, co přesně se posílá, je v [README repozitáře](https://github.com/matata86/plugin.video.nokturno#anonymn%C3%AD-statistiky).
 
+## Pokročilé, Info
+
+- **Pokročilé** — Průvodce prvním nastavením, Vymazat cache API, Otestovat zdroje, Přidat Nokturno do TMDb Helperu, Zkontrolovat aktualizace doplňků a úplně dole **Odeslat log Kodi**: pošle po potvrzení posledních ~500 KB `kodi.log` na server, ať jde nahlášený problém rozklíčovat i bez ručního posílání logu — viz [Řešení problémů](Reseni-problemu#nic-z-tohohle-nepomohlo--jak-nahlásit-chybu). Funguje i s vypnutými statistikami výše.
+- **Info** — odkaz na web rodiny Nokturno (`nokturno.tailf0014.ts.net`), kde je i **[Stremio doplněk](https://github.com/matata86/nokturno-stremio)** a **[integrace pro Home Assistant](https://github.com/matata86/nokturno-ha)**, a kudy podpořit vývoj.
+
 ## Předpoklady shrnutě
 
 | Zdroj | Co dává | Co potřebuje |

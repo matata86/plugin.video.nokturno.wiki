@@ -73,9 +73,11 @@ Hláška od Kodi znamená, že přehrání skončilo bez streamu — typicky zru
 
 **Nastavení doplňku → Pokročilé → Zkontrolovat aktualizace doplňků** — Kodi zkontroluje repozitáře okamžitě. Beta verze viz [Instalace](Instalace#beta-verze).
 
-## Nic z tohohle nepomohlo
+## Nic z tohohle nepomohlo — jak nahlásit chybu
 
 Nahlas to prosím na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) — napiš verzi doplňku (Nastavení → Informace), co jsi zapnutý za zdroj/zdroje a přesně co se stalo.
+
+K tomu je od verze 5.2.0 dobré poslat i **log** — v **Nastavení → Pokročilé** (úplně dole) je tlačítko **Odeslat log Kodi**. Po potvrzení pošle posledních ~500 KB souboru `kodi.log` na server, ať jde problém rozklíčovat i bez ručního hledání a posílání logu ručně přes Samba. Funguje i s vypnutými statistikami. Do issue napiš i **čas**, kdy jsi log odeslal (nebo kdy problém nastal) — usnadní to párování.
 
 ## Streamy ze Sledujteto se ukážou, ale nejdou přehrát
 
