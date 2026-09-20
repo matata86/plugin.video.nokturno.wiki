@@ -51,6 +51,8 @@ Cache API (uložené odpovědi zdrojů) se **automaticky vymaže při každé ak
 
 ## Luna se nepřipojuje
 
+První pomoc: **Nastavení → Luna → Najít Lunu v síti** (najde server a vyplní adresu) a **Ověřit nastavení Luny** (řekne konkrétně, na čem to stojí — server neodpovídá, chybí token, token nepřijala, nebo v Luně není vyplněný účet WebShare). Nefunguje-li to, nabídne odeslání logu. Dřív hlásilo „Ověřit zdroje“ u Luny zeleně i neplatný token; teď se ptá rovnou na streamy.
+
 - Ověř, že adresa serveru (`http://IP:7126`) odpovídá tomu, kde Luna doopravdy běží (typicky IP adresa Home Assistantu, ne Kodi zařízení).
 - Adresa doplňku/token se získává na setup stránce Luny (`http://IP-Luny:7126/setup`) — zkopíruj **celou** vygenerovanou adresu (tvaru `.../e1.XXXX/manifest.json`), ne jen kus.
 - Bez dosažitelné Luny se doplněk chová, jako by byl tenhle zdroj vypnutý — žádná chybová hláška, jen se přeskočí na další zdroj v pořadí.
@@ -58,8 +60,7 @@ Cache API (uložené odpovědi zdrojů) se **automaticky vymaže při každé ak
 ## Přehrát v detailu filmu nic nepustí
 
 - **Detail z TMDb Helperu** (Arctic Fuse a další skiny): TMDb Helper přehrává přes „playery". Jednou spusť **Nastavení doplňku → Pokročilé → Přidat Nokturno do TMDb Helperu** a potvrď Nokturno jako výchozí přehrávač. Viz [Používání](Pouzivani#přehrát-z-detailu-filmu-tmdb-helper-arctic-fuse).
-- **Detail otevřený přímo ve výpisu Nokturna**: tam je film složka se streamy a tlačítko Přehrát nefunguje — použij kontextové menu **Vybrat stream a přehrát**, nebo film jednoduše otevři kliknutím.
-- Po změně nastavení **Výběr streamu** restartuj Kodi, ať widgety zapomenou dřív načtené položky.
+- Ve výpisu Nokturna i ve widgetech Přehrát od 5.2.7 funguje a otevře dialog výběru streamu. Zrušení dialogu tlačítkem Zpět Kodi hlásí jako neúspěšné přehrání — to je jeho hláška, nejde ji potlačit.
 
 ## Seznam streamů ukazuje jen název filmu pod sebou
 
@@ -73,11 +74,15 @@ Hláška od Kodi znamená, že přehrání skončilo bez streamu — typicky zru
 
 **Nastavení doplňku → Pokročilé → Zkontrolovat aktualizace doplňků** — Kodi zkontroluje repozitáře okamžitě. Beta verze viz [Instalace](Instalace#beta-verze).
 
+## Z widgetu nebo TMDb Helperu vyskočil jen oznámení, ne dialog
+
+Dialog „zdroj neodpověděl“ a „hledat pod jiným názvem“ se ukáže jen po kliku ve výpisu Nokturna. Z widgetu, karty Home Assistantu a TMDb Helperu by dialog blokoval i vypínání Kodi, proto tam přijde jen oznámení.
+
 ## Nic z tohohle nepomohlo — jak nahlásit chybu
 
 Nahlas to prosím na [Issues](https://github.com/matata86/plugin.video.nokturno/issues) — napiš verzi doplňku (Nastavení → Informace), co jsi zapnutý za zdroj/zdroje a přesně co se stalo.
 
-K tomu je od verze 5.2.0 dobré poslat i **log** — v **Nastavení → Pokročilé** (úplně dole) je tlačítko **Odeslat log Kodi**. Po potvrzení pošle posledních ~500 KB souboru `kodi.log` na server, ať jde problém rozklíčovat i bez ručního hledání a posílání logu ručně přes Samba. Funguje i s vypnutými statistikami. Do issue napiš i **čas**, kdy jsi log odeslal (nebo kdy problém nastal) — usnadní to párování.
+Neočekávané chyby v kódu doplňku se navíc hlásí automaticky (hlášení o pádech, vypnutelné v Nastavení → Statistiky). K tomu je od verze 5.2.0 dobré poslat i **log** — v **Nastavení → Pokročilé** (úplně dole) je tlačítko **Odeslat log Kodi**. Po potvrzení pošle posledních ~500 KB souboru `kodi.log` na server, ať jde problém rozklíčovat i bez ručního hledání a posílání logu ručně přes Samba. Funguje i s vypnutými statistikami. Do issue napiš i **čas**, kdy jsi log odeslal (nebo kdy problém nastal) — usnadní to párování.
 
 ## Streamy ze Sledujteto se ukážou, ale nejdou přehrát
 
@@ -88,6 +93,26 @@ Přehrávání ze Sledujteto vyžaduje účet **Premium** — bez něj Sledujtet
 - **Na přehrání nestačí kredit** — doplněk ohlásí *FastShare: na soubor … nestačí kredit*. Dobij kredit, nebo vyber menší soubor. Zbývající kredit ukáže *Nastavení → Pokročilé → Otestovat zdroje*.
 - **Chyba přihlášení** — zkontroluj jméno a heslo v kategorii *FastShare*. Hledání funguje i bez účtu, takže streamy se ukážou i se špatným heslem.
 - **U streamů chybí kanály a kodek zvuku** — to je záměr u účtu na kredit: čtení hlavičky souboru by kredit ukrajovalo. Zvuk se zjišťuje jen s neomezeným stahováním, jinak je jazyk jen odhadem z názvu (`~CZ`).
+
+## HellSpy: HTTP 429 — přeskočeno
+
+HellSpy omezil tvoji adresu (typicky sdílená IP, mobilní síť). Doplněk ho po první takové chybě na **10 minut úplně přeskočí**, ať omezení neprodlužuje. Ostatní zdroje fungují dál; za chvíli to zkus znovu. Aktuální stav ukáže řádek **Stav zdrojů** v menu.
+
+## CZtor: nejde spárovat nebo přehrát
+
+Párování jde přes **Nastavení → CZtor → Spárovat PINem** (PIN zadáš na `cztor.com/activate`); heslo se do doplňku nezadává. Po načtení nastavení z jiného Kodi je potřeba spárovat znovu, párování se nepřenáší. Platnost účtu ukáže *Stav účtu*.
+
+## Titulky chybí nebo patří k jinému dílu
+
+Doplněk zkouší titulky ze zdrojů a pak z [OpenSubtitles](Zdroje-a-nastaveni#titulky-z-opensubtitles) (5 za den bez účtu, 20 s vlastním). Od 5.2.34 se titulky z WebShare k dílu seriálu přiřadí jen tehdy, když číslo dílu sedí i v názvu souboru. Jazyk a pořadí se řídí preferencí v Přehrávání.
+
+## Stahování se přerušilo
+
+Od 6.2.3 naváže po výpadku sítě, restartu Kodi nebo vypnutí boxu tam, kde skončilo — u nedokončené položky dej **Zkusit znovu**. Hotové stahování jde v kontextovém menu **Smazat** (smaže soubor z disku).
+
+## V menu je řádek „Stav zdrojů“
+
+To je záměr — ukáže se jen když je co řešit (končící předplatné, Luna neodpovídá, HellSpy odmítá dotazy, účet bez Premium). Klik vede rovnou tam, kde se to spraví.
 
 ## Některý zdroj neodpovídá
 

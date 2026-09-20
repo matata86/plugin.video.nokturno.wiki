@@ -1,6 +1,6 @@
 # Instalace
 
-Doplněk běží na Kodi 20 Nexus a novějším, testováno na Kodi 21 Omega (Android TV, CoreELEC).
+Doplněk běží na Kodi 20 Nexus a novějším, testováno na Kodi 21 Omega (Android TV, CoreELEC). Rozhraní je česky, slovensky, anglicky a maďarsky (od 5.5.0).
 
 ## 1. Povolit neznámé zdroje
 
@@ -37,9 +37,19 @@ Místní nabídka (podržet/pravé tlačítko) na doplňku **Nokturno → Inform
 
 ## Průvodce prvním nastavením
 
-Hned po instalaci, při prvním otevření doplňku, se sám nabídne **průvodce nastavením** — série jednoduchých otázek (WebShare? Sosáč? Luna? HellSpy? Sledujteto? FastShare? TMDB klíč? změřit rychlost internetu? a je-li nainstalovaný TMDb Helper, i nastavit Nokturno jako přehrávač pro Přehrát v detailu filmu), na které stačí odpovídat ano/ne a případně vyplnit přihlašovací údaje. Kdykoli jde přeskočit tlačítkem **Přeskočit** hned na úvodní obrazovce.
+Hned po instalaci, při prvním otevření doplňku, se sám nabídne **průvodce nastavením** — série jednoduchých otázek (WebShare? Sosáč? Luna? HellSpy? Sledujteto? FastShare? CZtor? TMDB klíč? změřit rychlost internetu? a je-li nainstalovaný TMDb Helper, i nastavit Nokturno jako přehrávač pro Přehrát v detailu filmu), na které stačí odpovídat ano/ne a případně vyplnit přihlašovací údaje. Kdykoli jde přeskočit tlačítkem **Přeskočit** hned na úvodní obrazovce.
 
 Pokud doplněk aktualizuješ ze starší verze a máš už něco nastavené, průvodce se sám nenabídne (pozná to podle už zapnutého zdroje) — nebude tě tedy zbytečně obtěžovat. Kdykoli si ho ale můžeš pustit ručně: **Nastavení → Pokročilé → Průvodce nastavením**.
+
+**Lunu průvodce najde v síti sám** (projde domácí síť za pár vteřin) a rovnou ukáže, kde si vyzvednout token. Když nemáš žádný zdroj nastavený, nabízí menu průvodce jako první položku i po přeskočení.
+
+### Nastavit z mobilu
+
+Psát přihlašovací údaje ovladačem je zdlouhavé. **Nastavení → Nastavit z mobilu** (první kategorie) ukáže na TV **QR kód a adresu** — načteš ho telefonem a celé nastavení vyplníš v pohodlném formuláři v prohlížeči, včetně tlačítek *Najít Lunu v síti* a *Ověřit nastavení Luny* s výsledkem přímo na stránce. Na Androidu jde adresu i rovnou otevřít. Adresa platí 30 minut; hesla se přes stránku nezobrazují.
+
+### Přenos nastavení do dalšího Kodi
+
+Máš víc Kodi? **Nastavení → Přenos nastavení**: na prvním zvol *Odeslat do jiného Kodi* a opiš z obrazovky kód tvaru `NKT-XXXX-XXXX`, na druhém *Načíst z jiného Kodi*. Přenese se nastavení zdrojů, úložiště, přehrávání i výběr streamu. Obsah je šifrovaný kódem (server do něj nevidí), platí 15 minut a jde použít jednou; místo serveru jde uložit i do souboru na USB. Přihlášení k **CZtoru a Traktu se nepřenáší** (je vázané na zařízení) — po načtení doplněk rovnou nabídne spárování. Před zápisem uvidíš, co se změní, a původní nastavení se uloží do zálohy.
 
 ## Co dál
 

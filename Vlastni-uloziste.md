@@ -1,6 +1,6 @@
 # Vlastní úložiště
 
-Od verze **3.1.0** umí Nokturno kromě WebShare, Sosáče, HellSpy, Sledujteto a FastShare hledat i ve **tvých vlastních souborech** — na NAS, v Nextcloudu nebo na libovolném serveru s WebDAV. Soubor, který k titulu patří, se objeví **mezi streamy jako první** a pustí se stejně jako ostatní. Nastavit jde až **tři úložiště**.
+Od verze **3.1.0** umí Nokturno kromě WebShare, Sosáče, HellSpy, Sledujteto, FastShare a CZtoru hledat i ve **tvých vlastních souborech** — na NAS, v Nextcloudu nebo na libovolném serveru s WebDAV. Soubor, který k titulu patří, se objeví **mezi streamy jako první** a pustí se stejně jako ostatní. Nastavit jde až **tři úložiště**.
 
 Stejná úložiště umí i [integrace pro Home Assistant](https://github.com/matata86/nokturno-ha/wiki/Nastaveni#vlastní-úložiště) a [doplněk pro Stremio](https://github.com/matata86/nokturno-stremio/wiki/Zdroje-a-nastaveni#vlastní-úložiště).
 

@@ -1,15 +1,15 @@
 # Nokturno — wiki
 
-Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a seriály napříč pěti nezávislými zdroji streamů a doplňuje si k nim vlastní databázi filmů/seriálů (katalog, popisy, plakáty), takže funguje i bez jediného nastaveného zdroje.
+Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a seriály napříč sedmi nezávislými zdroji streamů a vlastním úložištěm a doplňuje si k nim vlastní databázi filmů/seriálů (katalog, popisy, plakáty), takže funguje i bez jediného nastaveného zdroje.
 
 ![Hlavní menu](images/hlavni-menu.png)
 
 ## Stránky
 
 - **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
-- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout
+- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
 - **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště; jak nastavit a pojmenovat soubory
-- **[Používání](Pouzivani)** — hledání, procházení katalogu, výběr streamu (seznam i dialog s filtrem), Přehrát z detailu filmu přes TMDb Helper, stahování, sledování seriálů, synchronizace mezi zařízeními
+- **[Používání](Pouzivani)** — menu (Pro Tebe, Náhodný film, TV program, stav zdrojů), hledání, výběr streamu v dialogu, Přehrát z detailu filmu, podobné tituly, stahování, sledování seriálů, synchronizace mezi zařízeními
 - **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
 
 ## V kostce
@@ -17,9 +17,13 @@ Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a
 Nokturno rozlišuje dvě různé věci, které se snadno pletou:
 
 1. **Odkud je titul (metadata)** — název, plakát, popis, obsazení, katalog "Filmy"/"Seriály". O tohle se stará **databáze filmů**: TMDB (vlastní klíč) → Luna → veřejný katalog Sosáče → Cinemeta, v tomhle pořadí, každý se zkusí, jen když předchozí nic nevrátil.
-2. **Odkud se titul přehraje (stream)** — samotný video soubor. O tohle se starají **zdroje streamů**: WebShare, Sosáč, Luna, HellSpy, Sledujteto a FastShare — nezávisle na tom, který z nich poskytl metadata.
+2. **Odkud se titul přehraje (stream)** — samotný video soubor. O tohle se starají **zdroje streamů**: WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare a CZtor (plus vlastní úložiště) — nezávisle na tom, který z nich poskytl metadata.
 
 Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání běží vždy (viz [Zdroje a nastavení](Zdroje-a-nastaveni)), skutečné přehrání ale samozřejmě potřebuje aspoň jeden zdroj streamů.
+
+## Aktuální verze
+
+Wiki popisuje řadu **6.x** (aktuálně 6.5). Co je v které verzi nové, je v Informacích o doplňku v Kodi (*Novinky*) a v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
 
 ## Odkazy
 

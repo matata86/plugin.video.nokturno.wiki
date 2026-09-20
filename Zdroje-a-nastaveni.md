@@ -4,7 +4,7 @@ Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení*
 
 ![Kategorie nastavení](images/nastaveni-seznam-streamu.png)
 
-Doplněk má **šest nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare) a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
+Doplněk má **sedm nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor) plus vlastní úložiště a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
 
 ## Luna: Absolute Cinema
 
@@ -30,6 +30,8 @@ Luna samotná vychází z addonu pro Stremio, který streamuje zašifrovaný obs
 2. **Adresa serveru Luna** (`http://IP:7126`) — adresa a port, na kterém Luna v tvé síti běží (typicky adresa Home Assistantu s doplňkem Luna).
 3. **Adresa doplňku nebo token ze setu** — viz postup níže.
 4. **Hledat i fulltextem na WebShare (Luna: Search, pomalejší)** — nepovinné: Luna umí kromě katalogů poslat i fulltextový dotaz přímo na WebShare; zapnutím se najde víc souborů, ale hledání trvá o něco déle.
+
+**Najít Lunu v síti** — tlačítko v kategorii Luna projde domácí síť (trvá pár vteřin) a adresu serveru vyplní samo. **Ověřit nastavení Luny** řekne konkrétně, na čem to stojí: server neodpovídá, chybí token, Luna token nepřijala, nebo v ní není vyplněný účet WebShare. Ověření se zeptá rovnou na adresu (předvyplněná je uložená), takže není nutné nastavení nejdřív ukládat. Když to nevyjde, nabídne odeslání logu. Celá instalační adresa vložená do pole s tokenem se sama rozdělí na adresu a token.
 
 Bez běžícího serveru Luna v dosahu se zdroj chová, jako by byl vypnutý — žádná chyba, doplněk prostě přeskočí na další zdroj v pořadí.
 
@@ -81,6 +83,8 @@ Bez vyplněných údajů ke Streamuj.tv katalog a hledání pořád fungují (vi
 
 Fulltextové hledání přímo na [HellSpy](https://hellspy.to) a přehrávání originálních nahraných souborů (ne překódovaných). Rozhraní je veřejné, **žádný účet není potřeba** — jen přepínač **U titulů hledat i na HellSpy**.
 
+Když HellSpy odpoví chybou HTTP 429 (omezil tvoji adresu), doplněk ho na **10 minut úplně přeskočí** — další dotazy by blokaci jen prodlužovaly. Ve stavu zdrojů se to ukáže jako „HellSpy dočasně odmítá dotazy“.
+
 Protože jde o čisté fulltextové hledání podle slov v názvu souboru, může se výjimečně stát, že se nabídne soubor s podobným, ale ve skutečnosti jiným názvem (typický příklad: hledaný titul "Pět švestek" a soubor s idiomem "Seber si svých pět švestek" v názvu). Doplněk tohle většinou sám odfiltruje — pokud přesto něco chybí nebo je nabídnutý soubor jinam, než čekáš, viz [Řešení problémů](Reseni-problemu).
 
 ## Sledujteto
@@ -108,6 +112,26 @@ Hledání a přehrávání na [FastShare.cz](https://fastshare.cz) přes stejné
 - **Kredit, nebo neomezené stahování** — přehrání se odečítá z kreditu **podle přenesených dat** (co se opravdu stáhne, ne celý soubor naráz). S neomezeným stahováním se nic neodečítá. Kolik kreditu zbývá, ukáže *Nastavení → Pokročilé → Otestovat zdroje*.
 
 Rozlišení a stopáž posílá FastShare rovnou ve výsledcích hledání. **Zvukové stopy** (jazyk, kanály, kodek) se čtou z hlavičky souboru **jen s neomezeným stahováním** — na kredit by to u každého titulu stálo desítky MB, takže se jazyk bere jen odhadem z názvu souboru (`~CZ`).
+
+## CZtor
+
+*Od verze 6.0.0.*
+
+Placený katalog [cztor.com](https://cztor.com), jehož soubory leží na giganthost.com. Streamy mají zvuk, titulky a rozlišení rovnou z jejich API, takže se nemusí číst hlavičky souborů.
+
+- **Nastavení → CZtor → Spárovat PINem** — na TV se ukáže PIN, který zadáš na `cztor.com/activate`. **Heslo se do doplňku nezadává** a doplněk ho nikdy nevidí.
+- **Stav účtu** ukáže typ předplatného a dokdy platí; **Odhlásit** párování zruší.
+- Párování je vázané na zařízení, proto se při [přenosu nastavení](Instalace#přenos-nastavení-do-dalšího-kodi) nekopíruje — na dalším Kodi spáruješ znovu.
+
+## Titulky z OpenSubtitles
+
+*Od verze 6.4.0.*
+
+U titulů, ke kterým zdroje nemají české ani slovenské titulky (u více než třetiny titulů), doplněk titulky dohledá na opensubtitles.com. Hledá se podle IMDb id a u seriálu podle sezóny a dílu, takže se nepřichytí titulky k jinému dílu. Stáhne se vždy nejvýš jeden soubor, a až při přehrání.
+
+- Funguje **bez účtu — 5 titulků denně**. S vlastním účtem (*Nastavení → OpenSubtitles*, nepovinné) je to **20 stažení denně**.
+- Tlačítko **Vyzkoušet OpenSubtitles** ukáže, jestli zdroj funguje a kolik stažení dnes zbývá.
+- Pořadí titulků ze všech zdrojů se řídí preferovaným jazykem v Přehrávání (čeština, pak slovenština, nebo obráceně). Titulky z WebShare se k dílu seriálu přiřadí jen tehdy, když číslo dílu sedí i v názvu souboru.
 
 ## Vlastní úložiště
 
@@ -142,34 +166,34 @@ Tenhle klíč je čistě tvůj — doplněk je veřejný a nemá (a nesmí mít)
 
 Jak se ze všech nalezených streamů vybírá a řadí ten "nejlepší":
 
-- **Výběr streamu** — *Přehrát nejlepší kvalitu automaticky*, *Vybrat ze seznamu streamů* (ve výpisu Nokturna seznam jako složka, z widgetu, detailu nebo TMDb Helperu dialog s filtrem) nebo *Zeptat se v dialogu*. Podrobně v [Používání](Pouzivani#výběr-streamu-seznam-nebo-dialog).
-- **Preferovaný jazyk zvuku** — podle čeho se řadí a filtruje (např. Čeština).
+- **Výběr streamu** — od 5.2.14 se stream vybírá **vždy v dialogu na dva řádky** (klik na titul ve výpisu, Přehrát v detailu, widget i TMDb Helper), ne ve složce. Podrobně v [Používání](Pouzivani#výběr-streamu-v-dialogu).
+- **Preferovaný jazyk zvuku** — čeština, slovenština, angličtina nebo **maďarština** (od 5.5.0). Podle něj se streamy řadí (jazyk je hlavní klíč řazení) a na začátku přehrávání se přepne zvuk; když zvuk v preferovaném jazyce není, zapnou se titulky (čeština ↔ slovenština náhradou), u dabingu se vypnou.
 - **Preferovat prostorový zvuk (5.1 a víc)**.
 - **Skrýt SD streamy**.
 - **Max. datový tok** (Mb/s, 0 = bez omezení) — tlačítko **Změřit rychlost a nastavit datový tok** rovnou změří rychlost připojení a nastaví limit s rezervou; skutečná dovolená velikost souboru se pak dopočítá podle stopáže konkrétního otevřeného titulu, ne podle jednoho pevného čísla GB pro všechno.
+- **Sloučit stejné verze streamů** — stejná kvalita, zvuk, titulky a velikost (do 10 %) se ukážou jako jeden řádek s počtem kopií (`×3`); když jedna nejde přehrát, zkusí se další.
 - **Řazení streamů** — Nejlepší kvalita první / podle zdroje / apod.
 
-## Seznam streamů
+## Výběr streamu
 
-![Nastavení seznamu streamů](images/nastaveni-seznam-streamu.png)
-
-Co všechno se má u každého streamu v seznamu zobrazit — velikost, délka, zdroj, název souboru, titulky, datový tok. Jazyk a kvalita se ukazují vždy; vlnovka před jazykem nebo kvalitou znamená, že jde jen o odhad z názvu souboru, bez vlnovky je údaj potvrzený zdrojem nebo přečtený přímo z hlavičky souboru.
+*Nastavení → Výběr streamu.* Co se u každého streamu v dialogu ukazuje — velikost, délka, zdroj, název souboru, titulky, datový tok — a **v jakém pořadí**, si nastavíš sám (nejpohodlněji šipkami přes *Nastavit z mobilu*). Kvalita je obrázek vlevo. Jazyk a kvalita se ukazují vždy; vlnovka před jazykem nebo kvalitou (`~CZ`) znamená odhad z názvu souboru, bez vlnovky je údaj potvrzený zdrojem nebo přečtený z hlavičky souboru. Tlačítko **Nastavit z mobilu** je i přímo v této kategorii.
 
 ## Stahování
 
 ![Nastavení stahování](images/nastaveni-stahovani.png)
 
-**Složka pro stahování** — kam se ukládají soubory stažené tlačítkem stahování u streamu.
+**Složka pro stahování** — kam se ukládají soubory stažené z kontextového menu titulu (**Stáhnout**) nebo u streamu. Přerušené stahování (výpadek sítě, restart Kodi, vypnutý box) **naváže tam, kde skončilo**; rozdělaný soubor zůstane ležet a *Zkusit znovu* na něj naváže, zrušené stahování po sobě uklidí. Stahují se i streamy z CZtoru.
 
 ## Trakt.tv, Synchronizace, Statistiky
 
 - **Trakt.tv** — propojení účtu (device code), scrobble sledování, historie zhlédnutého.
 - **Synchronizace** — sdílení zhlédnutého, rozkoukaného a "Můj seznam" mezi víc instalacemi Kodi přes [integraci Nokturno pro Home Assistant](https://github.com/matata86/nokturno-ha): v HA integraci si opíšeš klíč, sem vyplníš adresu HA a stejný klíč.
-- **Statistiky** — anonymní, čistě agregovaná telemetrie (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde kdykoli vypnout jedním přepínačem. Podrobný popis, co přesně se posílá, je v [README repozitáře](https://github.com/matata86/plugin.video.nokturno#anonymn%C3%AD-statistiky).
+- **Statistiky** — anonymní, čistě agregovaná telemetrie (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde kdykoli vypnout jedním přepínačem. Vedle toho se **hlášení o pádech** (neočekávaná chyba v kódu doplňku, ne výpadek zdroje) posílá automaticky, s vymazanými adresami, tokeny, hesly a jmény v cestách, nejvýš 5× denně; vypíná se v Nastavení → Statistiky (*Posílat hlášení o chybách*). Podrobný popis, co přesně se posílá, je v [README repozitáře](https://github.com/matata86/plugin.video.nokturno#anonymn%C3%AD-statistiky).
 
 ## Pokročilé, Info
 
-- **Pokročilé** — Průvodce prvním nastavením, Vymazat cache API, Otestovat zdroje, Přidat Nokturno do TMDb Helperu, Zkontrolovat aktualizace doplňků a úplně dole **Odeslat log Kodi**: pošle po potvrzení posledních ~500 KB `kodi.log` na server, ať jde nahlášený problém rozklíčovat i bez ručního posílání logu — viz [Řešení problémů](Reseni-problemu#nic-z-tohohle-nepomohlo--jak-nahlásit-chybu). Funguje i s vypnutými statistikami výše.
+- **Pokročilé** — Průvodce prvním nastavením, Vymazat cache API, Otestovat zdroje, Přidat Nokturno do TMDb Helperu, Zkontrolovat aktualizace doplňků a úplně dole **Odeslat log Kodi**: pošle po potvrzení posledních ~500 KB `kodi.log` na server, ať jde nahlášený problém rozklíčovat i bez ručního posílání logu — viz [Řešení problémů](Reseni-problemu#nic-z-tohohle-nepomohlo--jak-nahlásit-chybu). Funguje i s vypnutými statistikami výše. Odeslaný log **nenese tokeny, hesla, e-maily ani IP** (čistí se stejně jako hlášení o pádech).
+- **Zprávy z dashboardu** — provozovatel může uživatelům poslat zprávu (nebo jen jednomu, kdo poslal log); ukáže se jako posouvatelné okno, které nezastaví přehrávání ani službu na pozadí.
 - **Info** — odkaz na web rodiny Nokturno (`nokturno.tailf0014.ts.net`), kde je i **[Stremio doplněk](https://github.com/matata86/nokturno-stremio)** a **[integrace pro Home Assistant](https://github.com/matata86/nokturno-ha)**, a kudy podpořit vývoj.
 
 ## Předpoklady shrnutě
@@ -182,6 +206,8 @@ Co všechno se má u každého streamu v seznamu zobrazit — velikost, délka, 
 | **HellSpy** | fulltextové hledání originálních souborů | nic, veřejné rozhraní |
 | **Sledujteto** | fulltextové hledání a přehrávání, rozlišení a zvuk přímo z API | účet Sledujteto, k přehrání Premium |
 | **FastShare** | fulltextové hledání a přehrávání, rozlišení z API, zvuk jen s neomezeným stahováním | hledání nic, k přehrání účet s kreditem nebo neomezeným stahováním |
+| **CZtor** | fulltext i podle IMDb id, zvuk, titulky a rozlišení rovnou z API | předplatné cztor.com, párování PINem |
+| **OpenSubtitles** (titulky) | české/slovenské titulky, když je zdroje nemají | nic (5 za den), vlastní účet 20 za den |
 | **Vlastní databáze (TMDB)** | katalog a hledání titulů i bez výše uvedeného | nic — funguje i bez klíče (horší popisy), s klíčem má přednost i před Lunou |
 
 Pokračuj na [Používání](Pouzivani).
