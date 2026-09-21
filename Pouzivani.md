@@ -86,8 +86,18 @@ Položka **Stáhnout** v kontextovém menu titulu (vybereš stream v dialogu) i 
 ## Trakt.tv a synchronizace mezi zařízeními
 
 - Propojení s **Trakt.tv** (device code) umožňuje scrobble sledování a čtení historie/watchlistu.
-- **Synchronizace** mezi víc Kodi (typicky TV a set-top box) běží přes [integraci Nokturno pro Home Assistant](https://github.com/matata86/nokturno-ha) — sdílí se zhlédnuto, rozkoukaná pozice a "Můj seznam". Nastavení viz [Zdroje a nastavení](Zdroje-a-nastaveni#trakttv-synchronizace-statistiky). Nastavení doplňku (účty zdrojů, přehrávání…) do dalšího Kodi přenese [Přenos nastavení](Instalace#přenos-nastavení-do-dalšího-kodi).
+- **Synchronizace** mezi víc Kodi (od 6.6.0) běží **bez Home Assistanta** — viz [Synchronizace mezi Kodi](#synchronizace-mezi-kodi) níž. Sdílí se zhlédnuto, rozkoukaná pozice, „Můj seznam“ a historie hledání; nastavení a přihlášení ke zdrojům volitelně. Podrobnosti a nastavení v [Zdroje a nastavení](Zdroje-a-nastaveni#synchronizace-mezi-kodi).
 - **Označit jako zhlédnuté** z kontextového menu skinu funguje u filmů a dílů Nokturna a promítne se do Nokturna, Traktu i synchronizace.
+
+## Synchronizace mezi Kodi
+
+Máš Kodi na TV, v telefonu a v set-top boxu? Zhlédnuté díly, rozkoukanou pozici a „Můj seznam“ můžou sdílet **všechna dohromady**:
+
+1. Na prvním Kodi: **Nastavení → Synchronizace**, zapni ji, jako středisko nech *Dashboard Nokturna* a zvol **Založit skupinu**. Ukáže se kód `NKT-XXXX-XXXX-XXXX-XXXX` — opiš ho.
+2. Na dalších Kodi: stejné nastavení, **Připojit se ke skupině** a zadej kód.
+3. Hotovo. Synchronizace běží na pozadí; ručně jde spustit přes **Synchronizovat teď** v menu.
+
+Data jsou zašifrovaná klíčem z kódu skupiny a server je nepřečte. Home Assistant může být dalším členem skupiny — kód zadáš i v nastavení integrace.
 
 ## Otestovat zdroje a zkontrolovat aktualizace
 

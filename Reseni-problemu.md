@@ -110,9 +110,18 @@ Doplněk zkouší titulky ze zdrojů a pak z [OpenSubtitles](Zdroje-a-nastaveni#
 
 Od 6.2.3 naváže po výpadku sítě, restartu Kodi nebo vypnutí boxu tam, kde skončilo — u nedokončené položky dej **Zkusit znovu**. Hotové stahování jde v kontextovém menu **Smazat** (smaže soubor z disku).
 
+## Synchronizace mezi Kodi nefunguje
+
+- **Skupina nepřijímá nová zařízení** — otevři připojení na prvním Kodi (*Nastavení → Synchronizace*) a zkus to znovu.
+- Zkontroluj, že je synchronizace **zapnutá přepínačem** (ne jen vyplněný kód) a že *Středisko synchronizace* je na obou zařízeních stejné.
+- Kód má tvar `NKT-XXXX-XXXX-XXXX-XXXX` (čtyři čtveřice); písmena I, L, O a U v něm nejsou.
+- Změna se projeví do několika minut, ne okamžitě; ručně **Synchronizovat teď** v menu.
+
 ## V menu je řádek „Stav zdrojů“
 
 To je záměr — ukáže se jen když je co řešit (končící předplatné, Luna neodpovídá, HellSpy odmítá dotazy, účet bez Premium). Klik vede rovnou tam, kde se to spraví.
+
+Na mobilu s Androidem může stav chvíli hlásit „neodpovídá“ ze zařízení, které bylo na pozadí bez sítě — po otevření menu se sám obnoví (od 6.6.2); tlačítko **Otestovat zdroje** ho přepíše hned.
 
 ## Některý zdroj neodpovídá
 

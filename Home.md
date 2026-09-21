@@ -9,7 +9,7 @@ Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a
 - **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
 - **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
 - **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště; jak nastavit a pojmenovat soubory
-- **[Používání](Pouzivani)** — menu (Pro Tebe, Náhodný film, TV program, stav zdrojů), hledání, výběr streamu v dialogu, Přehrát z detailu filmu, podobné tituly, stahování, sledování seriálů, synchronizace mezi zařízeními
+- **[Používání](Pouzivani)** — menu (Pro Tebe, Náhodný film, TV program, stav zdrojů), hledání, výběr streamu v dialogu, Přehrát z detailu filmu, podobné tituly, stahování, sledování seriálů, synchronizace mezi zařízeními (i bez Home Assistanta)
 - **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
 
 ## V kostce
@@ -23,7 +23,7 @@ Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání b
 
 ## Aktuální verze
 
-Wiki popisuje řadu **6.x** (aktuálně 6.5). Co je v které verzi nové, je v Informacích o doplňku v Kodi (*Novinky*) a v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
+Wiki popisuje řadu **6.x** (aktuálně 6.6). Co je v které verzi nové, je v Informacích o doplňku v Kodi (*Novinky*) a v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
 
 ## Odkazy
 
@@ -34,4 +34,4 @@ Wiki popisuje řadu **6.x** (aktuálně 6.5). Co je v které verzi nové, je v I
 
 ---
 
-☕ **Podpoř autora:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
+**Podpoř autora:** [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`

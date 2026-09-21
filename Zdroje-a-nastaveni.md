@@ -187,8 +187,20 @@ Jak se ze všech nalezených streamů vybírá a řadí ten "nejlepší":
 ## Trakt.tv, Synchronizace, Statistiky
 
 - **Trakt.tv** — propojení účtu (device code), scrobble sledování, historie zhlédnutého.
-- **Synchronizace** — sdílení zhlédnutého, rozkoukaného a "Můj seznam" mezi víc instalacemi Kodi přes [integraci Nokturno pro Home Assistant](https://github.com/matata86/nokturno-ha): v HA integraci si opíšeš klíč, sem vyplníš adresu HA a stejný klíč.
+- **Synchronizace** (od 6.6.0 bez Home Assistanta) — viz [níž](#synchronizace-mezi-kodi).
 - **Statistiky** — anonymní, čistě agregovaná telemetrie (žádné přihlašovací údaje, žádná IP, žádný obsah hledání) — jde kdykoli vypnout jedním přepínačem. Vedle toho se **hlášení o pádech** (neočekávaná chyba v kódu doplňku, ne výpadek zdroje) posílá automaticky, s vymazanými adresami, tokeny, hesly a jmény v cestách, nejvýš 5× denně; vypíná se v Nastavení → Statistiky (*Posílat hlášení o chybách*). Podrobný popis, co přesně se posílá, je v [README repozitáře](https://github.com/matata86/plugin.video.nokturno#anonymn%C3%AD-statistiky).
+
+## Synchronizace mezi Kodi
+
+**Nastavení → Synchronizace.** Zhlédnuto, rozkoukanost, Můj seznam a historie hledání se sdílí mezi všemi tvými Kodi.
+
+- **Středisko synchronizace** — *Dashboard Nokturna* (výchozí, funguje kdekoli, nepotřebuje Home Assistant), nebo *Home Assistant* (Kodi v domácí síti se připojí přímo přes adresu a klíč z integrace).
+- **Založit skupinu / Připojit se ke skupině / Odejít ze skupiny** — první Kodi skupinu založí a ukáže kód `NKT-XXXX-XXXX-XXXX-XXXX`, ostatní se připojí jeho opsáním. Odejití nic nesmaže; kód zůstává ostatním zařízením, odebrané zařízení se dá odříznout jen založením nové skupiny.
+- **Co se synchronizuje** — zvlášť zapínatelné: zhlédnuto a rozkoukanost, Můj seznam, historie hledání. Volitelně (výchozí vypnuté) i **nastavení doplňku** (jazyk, řazení streamů, zapnuté zdroje) a **účty ke zdrojům** — ta jdou zašifrovaná, ale kdo má kód skupiny, přečte je, takže kód patří jen tvým zařízením. Složka pro stahování a Trakt/CZtor se nesdílí nikdy.
+- **Soukromí** — dashboard drží jen zapečetená data, která sám nepřečte; kód je klíč a ze zařízení neodchází.
+- **Home Assistant** je dalším členem skupiny: kód zadáš i v nastavení integrace ([wiki integrace](https://github.com/matata86/nokturno-ha/wiki/Nastaveni)).
+
+Jednorázově překopírovat nastavení na další Kodi umí i [Přenos nastavení](Instalace#přenos-nastavení-do-dalšího-kodi).
 
 ## Pokročilé, Info
 
