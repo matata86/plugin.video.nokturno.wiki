@@ -34,4 +34,4 @@ Wiki popisuje řadu **6.x** (aktuálně 6.6). Co je v které verzi nové, je v I
 
 ---
 
-**Podpoř autora:** [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
+☕ **Podpoř autora:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
