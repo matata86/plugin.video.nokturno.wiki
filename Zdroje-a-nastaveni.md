@@ -4,7 +4,7 @@ Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení*
 
 ![Kategorie nastavení](images/nastaveni-seznam-streamu.png)
 
-Doplněk má **sedm nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor) plus vlastní úložiště a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
+Doplněk má **osm nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to) plus vlastní úložiště a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
 
 ## Luna: Absolute Cinema
 
@@ -123,6 +123,18 @@ Placený katalog [cztor.com](https://cztor.com), jehož soubory leží na gigant
 - **Stav účtu** ukáže typ předplatného a dokdy platí; **Odhlásit** párování zruší.
 - Párování je vázané na zařízení, proto se při [přenosu nastavení](Instalace#přenos-nastavení-do-dalšího-kodi) nekopíruje — na dalším Kodi spáruješ znovu.
 
+## Přehraj.to
+
+*Od verze 7.0.0.*
+
+Hledání a přehrávání na [prehraj.to](https://prehraj.to). Je to **jiná služba než Sledujteto** — má vlastní účty, Premium na jednom na druhém neplatí, a proto má v nastavení vlastní kategorii **Přehraj.to**.
+
+- **Používat Přehraj.to** — přepínač zdroje, po aktualizaci je rovnou zapnutý.
+- **E-mail**, **Heslo** — nepovinné. **Bez účtu** je vidět jen první strana výsledků (32 souborů) a hraje se překódovaný soubor v 1080p. **S účtem Premium** přibude stránkování a hraje se původní soubor včetně 4K.
+- Rozlišení a zvuk server ve výpisu neposílá, doplněk je dočte z hlavičky souboru. **Velikost** se u streamu ukáže jen s účtem, protože patří původnímu souboru (bez účtu by lhala).
+- **Omezení dotazů (HTTP 429):** server hlídá počet dotazů z jedné adresy. Doplněk proto na Přehraj.to dotazuje po jednom s odstupem (od 7.0.2) a po první odmítnuté odpovědi zdroj na **10 minut úplně přeskočí**. *Stav zdrojů* i *Otestovat zdroje* to ukážou.
+- Stahování z Přehraj.to funguje od 7.0.3.
+
 ## Titulky z OpenSubtitles
 
 *Od verze 6.4.0.*
@@ -219,6 +231,7 @@ Jednorázově překopírovat nastavení na další Kodi umí i [Přenos nastaven
 | **Sledujteto** | fulltextové hledání a přehrávání, rozlišení a zvuk přímo z API | účet Sledujteto, k přehrání Premium |
 | **FastShare** | fulltextové hledání a přehrávání, rozlišení z API, zvuk jen s neomezeným stahováním | hledání nic, k přehrání účet s kreditem nebo neomezeným stahováním |
 | **CZtor** | fulltext i podle IMDb id, zvuk, titulky a rozlišení rovnou z API | předplatné cztor.com, párování PINem |
+| **Přehraj.to** | fulltextové hledání a přehrávání, rozlišení a zvuk z hlavičky souboru | nic; účet Přehraj.to (Premium) přidá další strany a původní soubor |
 | **OpenSubtitles** (titulky) | české/slovenské titulky, když je zdroje nemají | nic (5 za den), vlastní účet 20 za den |
 | **Vlastní databáze (TMDB)** | katalog a hledání titulů i bez výše uvedeného | nic — funguje i bez klíče (horší popisy), s klíčem má přednost i před Lunou |
 

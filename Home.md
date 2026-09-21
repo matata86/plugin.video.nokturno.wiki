@@ -7,7 +7,7 @@ Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a
 ## Stránky
 
 - **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
-- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
+- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, Přehraj.to, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
 - **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště; jak nastavit a pojmenovat soubory
 - **[Používání](Pouzivani)** — menu (Pro Tebe, Náhodný film, TV program, stav zdrojů), hledání, výběr streamu v dialogu, Přehrát z detailu filmu, podobné tituly, stahování, sledování seriálů, synchronizace mezi zařízeními (i bez Home Assistanta)
 - **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
@@ -17,7 +17,7 @@ Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a
 Nokturno rozlišuje dvě různé věci, které se snadno pletou:
 
 1. **Odkud je titul (metadata)** — název, plakát, popis, obsazení, katalog "Filmy"/"Seriály". O tohle se stará **databáze filmů**: TMDB (vlastní klíč) → Luna → veřejný katalog Sosáče → Cinemeta, v tomhle pořadí, každý se zkusí, jen když předchozí nic nevrátil.
-2. **Odkud se titul přehraje (stream)** — samotný video soubor. O tohle se starají **zdroje streamů**: WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare a CZtor (plus vlastní úložiště) — nezávisle na tom, který z nich poskytl metadata.
+2. **Odkud se titul přehraje (stream)** — samotný video soubor. O tohle se starají **zdroje streamů**: WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor a Přehraj.to (plus vlastní úložiště) — nezávisle na tom, který z nich poskytl metadata.
 
 Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání běží vždy (viz [Zdroje a nastavení](Zdroje-a-nastaveni)), skutečné přehrání ale samozřejmě potřebuje aspoň jeden zdroj streamů.
 

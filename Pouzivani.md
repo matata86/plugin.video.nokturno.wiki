@@ -4,7 +4,7 @@
 
 ![Hlavní menu](images/hlavni-menu.png)
 
-- **Stav zdrojů** — řádek úplně nahoře, ukáže se **jen když je co řešit**: kolik dní zbývá z předplatného WebShare, že HellSpy dočasně odmítá dotazy, že Luna neodpovídá, že účet nemá Premium nebo CZtor není spárovaný. Klik otevře výpis s řádkem pro každý zdroj a každý řádek vede rovnou tam, kde se to spraví.
+- **Stav zdrojů** — řádek úplně nahoře, ukáže se **jen když je co řešit**: kolik dní zbývá z předplatného WebShare, že HellSpy dočasně odmítá dotazy, že Luna neodpovídá, že účet nemá Premium, CZtor není spárovaný nebo Přehraj.to dočasně omezilo dotazy. Klik otevře výpis s řádkem pro každý zdroj a každý řádek vede rovnou tam, kde se to spraví.
 - **Pokračovat ve sledování** — rozkoukané filmy a další díly rozkoukaných seriálů (další díl se nabízí, až když už vyšel).
 - **Hledat** — jedno hledání napříč všemi zapnutými zdroji, pro filmy i seriály zároveň.
 - **Filmy** / **Seriály** — katalogy (TMDB přes Lunu, nebo vlastní databáze — viz [Zdroje a nastavení](Zdroje-a-nastaveni)).
@@ -59,7 +59,7 @@ Co znamenají barvy a značky:
 - **Barva kvality** — 4K (červená), Full HD/FHD (zelená), HD (modrá), SD (šedá).
 - **`[EN 5.1]`, `[CZ 5.1]`, …** — jazyk zvuku a počet kanálů; barevně (zeleně) jsou zvýrazněné CZ/SK. Vlnovka před jazykem nebo kvalitou (`~CZ`, `~4K`) znamená, že jde o odhad z názvu souboru, ne o potvrzený údaj.
 - **Velikost, délka, datový tok** — šedě.
-- **Barevný štítek zdroje** (WebShare, HellSpy, Sledujteto, FastShare, CZtor, Sosáč, Luna) — odkud stream je.
+- **Barevný štítek zdroje** (WebShare, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to, Sosáč, Luna) — odkud stream je.
 - **`Tit.: CZ`** — dostupné titulky (když je zdroje nemají, doplní se z [OpenSubtitles](Zdroje-a-nastaveni#titulky-z-opensubtitles)).
 - **`×3`** — počet stejných kopií sloučených do jednoho řádku.
 
@@ -81,7 +81,7 @@ Dole v seznamu streamů (i když je prázdný) je tlačítko **Zkusit uvolněný
 
 ## Stahování
 
-Položka **Stáhnout** v kontextovém menu titulu (vybereš stream v dialogu) i u souboru z WebShare/HellSpy/CZtor stáhne soubor na pozadí do složky nastavené v [Stahování](Zdroje-a-nastaveni#stahování). Průběh stahování běží přes službu doplňku, takže nezávisí na tom, jestli zrovna prohlížíš menu doplňku. Přerušené stahování po výpadku nebo restartu naváže tam, kde skončilo.
+Položka **Stáhnout** v kontextovém menu titulu (vybereš stream v dialogu) i u souboru z WebShare/HellSpy/CZtor/Přehraj.to stáhne soubor na pozadí do složky nastavené v [Stahování](Zdroje-a-nastaveni#stahování). Průběh stahování běží přes službu doplňku, takže nezávisí na tom, jestli zrovna prohlížíš menu doplňku. Přerušené stahování po výpadku nebo restartu naváže tam, kde skončilo.
 
 ## Trakt.tv a synchronizace mezi zařízeními
 

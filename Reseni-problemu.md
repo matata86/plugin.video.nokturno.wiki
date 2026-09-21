@@ -98,6 +98,10 @@ Přehrávání ze Sledujteto vyžaduje účet **Premium** — bez něj Sledujtet
 
 HellSpy omezil tvoji adresu (typicky sdílená IP, mobilní síť). Doplněk ho po první takové chybě na **10 minut úplně přeskočí**, ať omezení neprodlužuje. Ostatní zdroje fungují dál; za chvíli to zkus znovu. Aktuální stav ukáže řádek **Stav zdrojů** v menu.
 
+## Přehraj.to: HTTP 429 nebo chybí výsledky
+
+Server Přehraj.to omezuje počet dotazů z jedné adresy (typicky sdílená IP nebo mobilní síť). Doplněk po první odmítnuté odpovědi zdroj na **10 minut přeskočí**; ostatní zdroje fungují dál. Od 7.0.2 se dotazuje po jednom s odstupem, takže omezení naráží mnohem méně. Bez účtu je vidět jen první strana výsledků — pro víc a pro původní soubor je potřeba účet s Premium (*Nastavení → Přehraj.to*). Některá hledání server vrací prázdná (vada jejich indexu); doplněk zkouší víc variant názvu.
+
 ## CZtor: nejde spárovat nebo přehrát
 
 Párování jde přes **Nastavení → CZtor → Spárovat PINem** (PIN zadáš na `cztor.com/activate`); heslo se do doplňku nezadává. Po načtení nastavení z jiného Kodi je potřeba spárovat znovu, párování se nepřenáší. Platnost účtu ukáže *Stav účtu*.
