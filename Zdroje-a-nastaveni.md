@@ -4,7 +4,7 @@ Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení*
 
 ![Kategorie nastavení](images/nastaveni-seznam-streamu.png)
 
-Doplněk má **osm nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to) plus vlastní úložiště a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů.
+Doplněk má **osm nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to) plus vlastní úložiště a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů. Jádrem doplňku je vlastní úložiště (viz níže) — zdroje popsané v téhle sekci jsou volitelné doplňkové vyhledávače třetích stran, viz [Právní upozornění](Home#právní-upozornění).
 
 ## Luna: Absolute Cinema
 

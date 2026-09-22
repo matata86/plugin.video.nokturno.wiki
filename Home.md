@@ -21,6 +21,10 @@ Nokturno rozlišuje dvě různé věci, které se snadno pletou:
 
 Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání běží vždy (viz [Zdroje a nastavení](Zdroje-a-nastaveni)), skutečné přehrání ale samozřejmě potřebuje aspoň jeden zdroj streamů.
 
+## Právní upozornění
+
+Nokturno je především **přehrávač a správce vlastního úložiště** — obsah, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje. Plný text je v doplňku (*Nastavení → Info → Právní upozornění*) i na webu <https://nokturno.tailf0014.ts.net/terms>.
+
 ## Aktuální verze
 
 Wiki popisuje řadu **6.x** (aktuálně 6.6). Co je v které verzi nové, je v Informacích o doplňku v Kodi (*Novinky*) a v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
