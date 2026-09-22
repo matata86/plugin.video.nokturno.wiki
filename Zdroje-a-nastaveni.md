@@ -6,6 +6,10 @@ Všechna nastavení jsou v místní nabídce doplňku **Nokturno → Nastavení*
 
 Doplněk má **osm nezávislých zdrojů streamů** (WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to) plus vlastní úložiště a k tomu **databázi filmů/seriálů** pro katalog a metadata (TMDB/Luna/Sosáč/Cinemeta). Klidně zapni jen jeden zdroj, víc, nebo všechny — navzájem se nijak neruší, jen se jejich výsledky sloučí do jednoho seznamu streamů. Jádrem doplňku je vlastní úložiště (viz níže) — zdroje popsané v téhle sekci jsou volitelné doplňkové vyhledávače třetích stran, viz [Právní upozornění](Home#právní-upozornění).
 
+## Vlastní úložiště
+
+Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — soubory se objeví u titulů mezi streamy jako první a v hlavním menu je **Moje úložiště**. Nic se do úložiště nezapisuje, doplněk soubory jen čte. Nastavení, pojmenování souborů a řešení problémů jsou podrobně na stránce [Vlastní úložiště](Vlastni-uloziste).
+
 ## Luna: Absolute Cinema
 
 **Luna je nejsilnější a nejpohodlnější zdroj** — pokud ji máš k dispozici, stojí za to ji preferovat.
@@ -145,10 +149,6 @@ U titulů, ke kterým zdroje nemají české ani slovenské titulky (u více ne�
 - Tlačítko **Vyzkoušet OpenSubtitles** ukáže, jestli zdroj funguje a kolik stažení dnes zbývá.
 - Pořadí titulků ze všech zdrojů se řídí preferovaným jazykem v Přehrávání (čeština, pak slovenština, nebo obráceně). Titulky z WebShare se k dílu seriálu přiřadí jen tehdy, když číslo dílu sedí i v názvu souboru.
 
-## Vlastní úložiště
-
-Až tři složky s vlastními soubory na WebDAV (NAS, Nextcloud, server) — soubory se objeví u titulů mezi streamy jako první a v hlavním menu je **Moje úložiště**. Nastavení, pojmenování souborů a řešení problémů jsou podrobně na stránce [Vlastní úložiště](Vlastni-uloziste).
-
 ## Vlastní databáze filmů a seriálů (TMDB)
 
 ![Nastavení vlastní databáze](images/nastaveni-tmdb.png)
@@ -224,6 +224,7 @@ Jednorázově překopírovat nastavení na další Kodi umí i [Přenos nastaven
 
 | Zdroj | Co dává | Co potřebuje |
 |---|---|---|
+| **Vlastní úložiště** | tvoje soubory z NAS/Nextcloudu/serveru, vždy první mezi streamy | adresa WebDAV složky, případně jméno a heslo |
 | **Luna** | TMDB katalogy, streamy s rozpoznanou kvalitou/jazykem, metadata | běžící server Luna v LAN |
 | **WebShare přímo** | hledání a přehrávání souborů z WebShare | účet WebShare |
 | **Sosáč** | katalogy (populární, nové, žánry), CZ dabing/titulky | účet Streamuj.tv (katalogy jsou veřejné bez účtu) |

@@ -1,14 +1,14 @@
 # Nokturno — wiki
 
-Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk hledá filmy a seriály napříč sedmi nezávislými zdroji streamů a vlastním úložištěm a doplňuje si k nim vlastní databázi filmů/seriálů (katalog, popisy, plakáty), takže funguje i bez jediného nastaveného zdroje.
+Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk je především přehrávač **vlastního úložiště** (WebDAV/NAS) a volitelně hledá filmy a seriály i napříč osmi doplňkovými zdroji streamů z internetu; k tomu si doplňuje vlastní databázi filmů/seriálů (katalog, popisy, plakáty), takže funguje i bez jediného nastaveného zdroje.
 
 ![Hlavní menu](images/hlavni-menu.png)
 
 ## Stránky
 
 - **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
-- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — podrobně o WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, Přehraj.to, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
 - **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště; jak nastavit a pojmenovat soubory
+- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — vlastní úložiště a podrobně o volitelných WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, Přehraj.to, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
 - **[Používání](Pouzivani)** — menu (Pro Tebe, Náhodný film, TV program, stav zdrojů), hledání, výběr streamu v dialogu, Přehrát z detailu filmu, podobné tituly, stahování, sledování seriálů, synchronizace mezi zařízeními (i bez Home Assistanta)
 - **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
 
