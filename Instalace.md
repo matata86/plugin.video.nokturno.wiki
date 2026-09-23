@@ -11,7 +11,7 @@ Doplněk běží na Kodi 20 Nexus a novějším, testováno na Kodi 21 Omega (An
 Přímo v Kodi, bez počítače nebo prohlížeče (funguje i na TV a set-top boxech bez klávesnice):
 
 1. **Nastavení → Správce souborů → Přidat zdroj**, jako adresu zadej
-   `https://nokturno.tailf0014.ts.net/repo/` a pojmenuj ji třeba `Nokturno`.
+   `https://nokturno.stream/repo/` a pojmenuj ji třeba `Nokturno`.
 2. **Doplňky → Instalovat ze souboru ZIP → Nokturno → repository.nokturno → repository.nokturno.zip**.
 3. **Doplňky → Instalovat z repozitáře → Nokturno repozitář → Video doplňky → Nokturno → Instalovat**.
 

@@ -218,7 +218,7 @@ Jednorázově překopírovat nastavení na další Kodi umí i [Přenos nastaven
 
 - **Pokročilé** — Průvodce prvním nastavením, Vymazat cache API, Otestovat zdroje, Přidat Nokturno do TMDb Helperu, Zkontrolovat aktualizace doplňků a úplně dole **Odeslat log Kodi**: pošle po potvrzení posledních ~500 KB `kodi.log` na server, ať jde nahlášený problém rozklíčovat i bez ručního posílání logu — viz [Řešení problémů](Reseni-problemu#nic-z-tohohle-nepomohlo--jak-nahlásit-chybu). Funguje i s vypnutými statistikami výše. Odeslaný log **nenese tokeny, hesla, e-maily ani IP** (čistí se stejně jako hlášení o pádech).
 - **Zprávy z dashboardu** — provozovatel může uživatelům poslat zprávu (nebo jen jednomu, kdo poslal log); ukáže se jako posouvatelné okno, které nezastaví přehrávání ani službu na pozadí.
-- **Info** — odkaz na web rodiny Nokturno (`nokturno.tailf0014.ts.net`), kde je i **[Stremio doplněk](https://github.com/matata86/nokturno-stremio)** a **[integrace pro Home Assistant](https://github.com/matata86/nokturno-ha)**, a kudy podpořit vývoj.
+- **Info** — odkaz na web rodiny Nokturno (`nokturno.stream`), kde je i **[Stremio doplněk](https://github.com/matata86/nokturno-stremio)** a **[integrace pro Home Assistant](https://github.com/matata86/nokturno-ha)**, a kudy podpořit vývoj.
 
 ## Předpoklady shrnutě
 
