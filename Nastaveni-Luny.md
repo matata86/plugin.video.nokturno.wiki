@@ -103,22 +103,12 @@ Když něco nesedí, ověření napíše přesně co. Nabídne taky **Zadat adre
 
 ### Co která hláška znamená
 
-| Hláška | Co to znamená | Co udělat |
-|---|---|---|
-| **Luna … běží, ale chybí token** | server našlo, ale pole *Adresa doplňku nebo token* je prázdné | projdi [krok 2](#2-přihlásit-webshare-a-zkopírovat-adresu-doplňku) a vlož adresu podle [kroku 3](#3-vložit-adresu-do-nokturna) |
-| **Na adrese … se nikdo neozval** | na té adrese nic neběží, nebo je Luna vypnutá | zkontroluj, že Luna běží a zařízení je ve stejné síti; zkus **Najít Lunu v síti** |
-| **Na adrese … něco odpovídá, ale není to Luna** | špatný port nebo jiné zařízení | Luna má port 7126 |
-| **Adresa … nemá očekávaný tvar** | v poli adresy je překlep | tvar `http://192.168.1.10:7126` |
-| **V poli Token není token** | vložil jsi jen kus adresy nebo něco jiného | zkopíruj celou adresu tlačítkem **Kopírovat** |
-| **Luna … běží, ale tento token nepřijala** | token je z jiné Luny, nebo je starý (Luna byla přeinstalovaná) | vygeneruj adresu znovu na `/setup` této Luny |
-| **… nenašla streamy ani u známých filmů** | v Luně chybí nebo nefunguje přihlášení k WebShare | na `/setup` se znovu přihlas do WebShare, zkontroluj VIP |
-| **… hlavní zdroj nic nevrací** | fulltext funguje, katalog ne; obvykle token z jiné Luny nebo chybí WebShare | jako u předchozích dvou řádků |
-| **V této síti se Luna nenašla** | hledání v síti nic nenašlo | Luna neběží, je v jiné síti (host Wi-Fi, VPN) nebo má jiný port; vyplň adresu ručně |
+Co znamená každá hláška z **Ověřit nastavení Luny** a co s ní udělat: [Co znamenají hlášky z Ověřit nastavení Luny](https://matata86.github.io/nokturno-napoveda/cs/luna-hlasky).
 
-Hláška **„Luna: běží, ale chybí token“** se může ukázat i nahoře v hlavním menu Nokturna jako stav zdrojů. Znamená totéž co v tabulce.
+Hláška **„Luna: běží, ale chybí token“** se může ukázat i nahoře v hlavním menu Nokturna jako stav zdrojů. Postup je v [kroku 2](#2-přihlásit-webshare-a-zkopírovat-adresu-doplňku) a [kroku 3](#3-vložit-adresu-do-nokturna).
 
 ## Pořád to nejde?
 
-Při chybě ověření klikni na **Poslat log**. Log se pošle i z **Nastavení → Pokročilé → Odeslat log Kodi**. Hesla, tokeny ani IP adresy v něm nejsou, doplněk je před odesláním vymaže. Pak nám napiš do [facebookové skupiny Nokturno](https://www.facebook.com/groups/nokturno) nebo na [fórum](https://www.xbmc-kodi.cz/prispevek-nokturno-webshare-sosac-hellspy-sledujteto-a-vlastni-uloziste-%E2%80%93-kodi-i-stremio). Podíváme se na to a odpověď pošleme přímo do tvého Kodi.
+Nejčastější chyby řeší návody [Luna: „server neodpovídá“](https://matata86.github.io/nokturno-napoveda/cs/luna-neodpovida) a [Luna: „běží, ale chybí token“](https://matata86.github.io/nokturno-napoveda/cs/luna-token). Když nepomůžou, klikni při chybě ověření na **Poslat log** (nebo *Nastavení → Pokročilé → Odeslat log Kodi*). Hesla, tokeny ani IP adresy v logu nejsou, doplněk je před odesláním vymaže. Pak nám napiš do [facebookové skupiny Nokturno](https://www.facebook.com/groups/nokturno). Podíváme se na to a odpověď pošleme přímo do tvého Kodi.
 
 Když Lunu používat nechceš, stačí přepínač **Používat Lunu** vypnout. Nokturno bez ní funguje dál s WebShare a dalšími zdroji, viz [Zdroje a účty](Zdroje-a-ucty).

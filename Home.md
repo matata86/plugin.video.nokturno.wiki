@@ -13,7 +13,7 @@ Návod k video doplňku **Nokturno** pro Kodi. Nokturno je především přehrá
 - **[Hlídané](Hlidane)** — hlídání nových dílů a titulů, které zatím nikde nejsou
 - **[Synchronizace a přenos](Synchronizace)** — zhlédnuté a Můj seznam na všech tvých Kodi, přenos nastavení do dalšího Kodi
 - **[SyncWatch](SyncWatch)** — společné sledování jednoho filmu na víc zařízeních
-- **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak nám poslat log
+- **[Řešení problémů](Reseni-problemu)** — rozcestník do [nápovědy Nokturna](https://matata86.github.io/nokturno-napoveda/)
 
 ## V kostce
 
@@ -29,6 +29,8 @@ Katalog a hledání proto fungují **i bez jediného účtu**. K přehrání ale
 Nokturno je především **přehrávač a správce vlastního úložiště** — obsahu, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje ani nešíří. Plný text je v doplňku (*Nastavení → Podmínky použití → Zobrazit podmínky*) a na <https://nokturno.stream/terms>.
 
 ## Pomoc
+
+Návody k nejčastějším problémům jsou v **[nápovědě Nokturna](https://matata86.github.io/nokturno-napoveda/)**. Když nepomůže, zeptej se:
 
 1. **[Facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno)** — první místo, kde se ptát. Odpovídáme tam my i ostatní uživatelé.
 2. [Fórum xbmc-kodi.cz](https://www.xbmc-kodi.cz/prispevek-nokturno-webshare-sosac-hellspy-sledujteto-a-vlastni-uloziste-%E2%80%93-kodi-i-stremio)

@@ -17,11 +17,11 @@ Ve výchozím stavu je vybraný **Dashboard Nokturna**. Kdo už synchronizuje p�
 
 ### Dashboard Nokturna: skupina zařízení
 
-1. Na prvním Kodi zapni **Synchronizovat mezi více Kodi**, zkontroluj, že **Středisko synchronizace** je **Dashboard Nokturna**, a zvol **Založit skupinu**. Ukáže se kód ve tvaru `NKT-XXXX-XXXX-XXXX-XXXX` — opiš si ho a uschovej.
+1. Na prvním Kodi zapni **Synchronizovat mezi více Kodi**, zkontroluj, že **Středisko synchronizace** je **Dashboard Nokturna**, a zvol **Založit skupinu / otevřít připojení**. Ukáže se kód ve tvaru `NKT-XXXX-XXXX-XXXX-XXXX` — opiš si ho a uschovej.
 2. Na dalších Kodi stejné nastavení, ale **Připojit se ke skupině** a zadej kód.
 3. Hotovo. Synchronizace běží na pozadí.
 
-Kód pustí nové zařízení do skupiny jen **30 minut** po založení. Když chceš přidat další zařízení později, zvol na prvním Kodi znovu **Založit skupinu** — u existující skupiny tím jen znovu otevře připojení na 30 minut a kód zůstane stejný.
+Kód pustí nové zařízení do skupiny jen **30 minut** po založení. Stejným tlačítkem **Založit skupinu / otevřít připojení** se skupina znovu otevře, když chceš přidat další zařízení — na dalších 30 minut, kód zůstane stejný.
 
 **Odejít ze skupiny** přestane toto Kodi synchronizovat, nic se nesmaže. Ostatním zařízením kód zůstává; zařízení, které nemá mít přístup, se dá odříznout jen založením nové skupiny a připojením ostatních novým kódem.
 
