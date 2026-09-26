@@ -2,10 +2,14 @@
 
 - [Domů](Home)
 - [Instalace](Instalace)
-- [Zdroje a nastavení](Zdroje-a-nastaveni)
-- [Nastavení Luny](Nastaveni-Luny)
 - [Vlastní úložiště](Vlastni-uloziste)
+- [Zdroje a účty](Zdroje-a-ucty)
+- [Nastavení Luny](Nastaveni-Luny)
+- [Nastavení](Nastaveni)
 - [Používání](Pouzivani)
+- [Hlídané](Hlidane)
+- [Synchronizace a přenos](Synchronizace)
+- [SyncWatch](SyncWatch)
 - [Řešení problémů](Reseni-problemu)
 
 ---

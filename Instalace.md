@@ -1,6 +1,6 @@
 # Instalace
 
-Doplněk běží na Kodi 20 Nexus a novějším, testováno na Kodi 21 Omega (Android TV, CoreELEC). Rozhraní je česky, slovensky, anglicky a maďarsky (od 5.5.0).
+Doplněk běží na Kodi 20 Nexus a novějším, testujeme ho na Kodi 21 Omega (Android TV, CoreELEC, Windows). Rozhraní je česky, slovensky, anglicky a maďarsky.
 
 ## 1. Povolit neznámé zdroje
 
@@ -8,20 +8,20 @@ Doplněk běží na Kodi 20 Nexus a novějším, testováno na Kodi 21 Omega (An
 
 ## 2. Doporučený způsob — přes repozitář (automatické aktualizace)
 
-Přímo v Kodi, bez počítače nebo prohlížeče (funguje i na TV a set-top boxech bez klávesnice):
+Přímo v Kodi, bez počítače a prohlížeče (funguje i na TV a set-top boxech bez klávesnice):
 
 1. **Nastavení → Správce souborů → Přidat zdroj**, jako adresu zadej
    `https://nokturno.stream/repo/` a pojmenuj ji třeba `Nokturno`.
 2. **Doplňky → Instalovat ze souboru ZIP → Nokturno → repository.nokturno → repository.nokturno.zip**.
 3. **Doplňky → Instalovat z repozitáře → Nokturno repozitář → Video doplňky → Nokturno → Instalovat**.
 
-Odtud už Kodi nové verze stahuje samo (podle nastavení aktualizací je buď rovnou nainstaluje, nebo jen nabídne). Kontrola nových verzí běží jednou denně; hned si ji vyžádáš přes místní nabídku (podržet/pravé tlačítko) na **Nokturno repozitář → Zkontrolovat aktualizace**.
+Odtud už Kodi nové verze stahuje samo — podle nastavení aktualizací je rovnou nainstaluje, nebo jen nabídne. Adresa `nokturno.stream/repo/` slouží jen k první instalaci; aktualizace pak jdou přímo z GitHubu.
 
-Alternativa: ZIP repozitáře stáhnout v prohlížeči (`repository.nokturno.zip`) a přenést do zařízení s Kodi USB/sítí, pak pokračovat od kroku 2.
+Alternativa: ZIP repozitáře stáhnout v prohlížeči (`repository.nokturno.zip`) a přenést do zařízení s Kodi přes USB nebo síť, pak pokračovat od kroku 2.
 
 ### Aktualizace hned, ne až za den
 
-Kodi kontroluje repozitáře jednou denně. Když víš o nové verzi, **Nastavení doplňku → Pokročilé → Zkontrolovat aktualizace doplňků** vyžádá kontrolu okamžitě (totéž jako místní nabídka na repozitáři).
+Kodi kontroluje repozitáře jednou denně. Když víš o nové verzi, **Nastavení doplňku → Pokročilé → Zkontrolovat aktualizace doplňků** vyžádá kontrolu okamžitě. Totéž udělá místní nabídka (podržet OK nebo pravé tlačítko) na **Nokturno repozitář → Zkontrolovat aktualizace**.
 
 ### Beta verze
 
@@ -29,28 +29,30 @@ Novinky dřív, ale můžou obsahovat chyby: **Doplňky → Instalovat z repozit
 
 ## 3. Ruční instalace bez repozitáře (bez automatických aktualizací)
 
-Stáhni konkrétní verzi `plugin.video.nokturno-x.y.z.zip` ze sekce [Releases](https://github.com/matata86/plugin.video.nokturno/releases), pak v Kodi **Doplňky → Instalovat ze souboru ZIP**. Nové verze si budeš muset stahovat a instalovat sám.
+Stáhni konkrétní verzi `plugin.video.nokturno-x.y.z.zip` ze sekce [Releases](https://github.com/matata86/plugin.video.nokturno/releases), pak v Kodi **Doplňky → Instalovat ze souboru ZIP**. Nové verze si pak musíš stahovat a instalovat sám.
 
 ## Návrat na starší verzi
 
-Místní nabídka (podržet/pravé tlačítko) na doplňku **Nokturno → Informace → Verze** — repozitář nabízí i historii předchozích vydání.
+Místní nabídka na doplňku **Nokturno → Informace → Verze** — repozitář nabízí i předchozí vydání.
+
+## Souhlas s podmínkami použití
+
+Při prvním otevření se doplněk zeptá na souhlas s podmínkami použití (**Souhlasím** / **Nesouhlasím**). Bez souhlasu se menu neotevře. Podmínky si kdykoli přečteš v *Nastavení → Podmínky použití → Zobrazit podmínky*, případně na <https://nokturno.stream/terms>.
 
 ## Průvodce prvním nastavením
 
-Hned po instalaci, při prvním otevření doplňku, se sám nabídne **průvodce nastavením** — série jednoduchých otázek (WebShare? Sosáč? Luna? HellSpy? Sledujteto? FastShare? CZtor? TMDB klíč? změřit rychlost internetu? a je-li nainstalovaný TMDb Helper, i nastavit Nokturno jako přehrávač pro Přehrát v detailu filmu), na které stačí odpovídat ano/ne a případně vyplnit přihlašovací údaje. Kdykoli jde přeskočit tlačítkem **Přeskočit** hned na úvodní obrazovce.
+Po souhlasu se nabídne **průvodce nastavením** se třemi možnostmi:
 
-Pokud doplněk aktualizuješ ze starší verze a máš už něco nastavené, průvodce se sám nenabídne (pozná to podle už zapnutého zdroje) — nebude tě tedy zbytečně obtěžovat. Kdykoli si ho ale můžeš pustit ručně: **Nastavení → Pokročilé → Průvodce nastavením**.
+- **Z mobilu** — na TV se ukáže QR kód, v mobilu vyplníš účty v pohodlném formuláři (viz [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)).
+- **Průvodce ovladačem** — série otázek ano/ne: WebShare, Sosáč (účet Streamuj.tv), Luna, HellSpy, Sledujteto, FastShare nebo Sdilej.cz, CZtor, klíč TMDB. Kde je potřeba účet, vyplníš jméno a heslo.
+- **Přeskočit** — všechno jde doplnit později v nastavení.
 
-**Lunu průvodce najde v síti sám** (projde domácí síť za pár vteřin) a rovnou ukáže, kde si vyzvednout token. Když nemáš žádný zdroj nastavený, nabízí menu průvodce jako první položku i po přeskočení.
+Na konci se průvodce zeptá, jestli **změřit rychlost internetu** a podle ní nastavit nejvyšší datový tok. Když máš doplněk **TMDb Helper**, nabídne i nastavení Nokturna jako přehrávače pro tlačítko Přehrát v detailu filmu a **přepnutí jazyka TMDb Helperu** na jazyk Kodi (TMDb Helper ho z Kodi nepřebírá, detail filmu by jinak byl anglicky).
 
-### Nastavit z mobilu
+**Lunu průvodce najde v síti sám** a rovnou ukáže, kde si vyzvednout token. Podrobný postup je na stránce [Nastavení Luny krok za krokem](Nastaveni-Luny).
 
-Psát přihlašovací údaje ovladačem je zdlouhavé. **Nastavení → Nastavit z mobilu** (první kategorie) ukáže na TV **QR kód a adresu** — načteš ho telefonem a celé nastavení vyplníš v pohodlném formuláři v prohlížeči, včetně tlačítek *Najít Lunu v síti* a *Ověřit nastavení Luny* s výsledkem přímo na stránce. Na Androidu jde adresu i rovnou otevřít. Adresa platí 30 minut; hesla se přes stránku nezobrazují.
-
-### Přenos nastavení do dalšího Kodi
-
-Máš víc Kodi? **Nastavení → Přenos nastavení**: na prvním zvol *Odeslat do jiného Kodi* a opiš z obrazovky kód tvaru `NKT-XXXX-XXXX`, na druhém *Načíst z jiného Kodi*. Přenese se nastavení zdrojů, úložiště, přehrávání i výběr streamu. Obsah je šifrovaný kódem (server do něj nevidí), platí 15 minut a jde použít jednou; místo serveru jde uložit i do souboru na USB. Přihlášení k **CZtoru a Traktu se nepřenáší** (je vázané na zařízení) — po načtení doplněk rovnou nabídne spárování. Před zápisem uvidíš, co se změní, a původní nastavení se uloží do zálohy.
+Po aktualizaci ze starší verze se průvodce sám nenabídne, pokud už máš nějaký zdroj zapnutý. Ručně ho spustíš v **Nastavení → Pokročilé → Průvodce nastavením**. Dokud nemáš nastavený žádný zdroj, je průvodce v hlavním menu jako první položka.
 
 ## Co dál
 
-Po instalaci doplněk sám nabídne katalog a hledání i bez jakéhokoli nastavení (viz [Zdroje a nastavení](Zdroje-a-nastaveni) — sekce Vlastní databáze). Pro skutečné přehrání ale potřebuješ zapnout aspoň jeden zdroj streamů — pokračuj na [Zdroje a nastavení](Zdroje-a-nastaveni).
+Katalog a hledání fungují hned i bez nastavení. K přehrání potřebuješ vlastní úložiště nebo aspoň jeden volitelný zdroj: pokračuj na [Vlastní úložiště](Vlastni-uloziste) nebo [Zdroje a účty](Zdroje-a-ucty). Nastavení z jednoho Kodi do dalšího přeneseš podle stránky [Synchronizace a přenos](Synchronizace#přenos-nastavení-do-dalšího-kodi).

@@ -1,41 +1,45 @@
 # Nokturno — wiki
 
-Podrobný návod k video doplňku **Nokturno** pro Kodi. Doplněk je především přehrávač **vlastního úložiště** (WebDAV/NAS) a volitelně hledá filmy a seriály i napříč osmi doplňkovými zdroji streamů z internetu; k tomu si doplňuje vlastní databázi filmů/seriálů (katalog, popisy, plakáty), takže funguje i bez jediného nastaveného zdroje.
-
-![Hlavní menu](images/hlavni-menu.png)
+Návod k video doplňku **Nokturno** pro Kodi. Nokturno je především přehrávač **vlastního úložiště** — tvých souborů na NAS, v Nextcloudu nebo na serveru s WebDAV. Volitelně umí hledat filmy a seriály i u osmi vyhledávačů třetích stran, které si zapneš sám se svým účtem. Katalog, plakáty a popisy si doplněk skládá sám, takže funguje i bez jediného nastaveného zdroje.
 
 ## Stránky
 
-- **[Instalace](Instalace)** — jak doplněk dostat do Kodi, aktualizace, návrat na starší verzi
-- **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory z NAS, Nextcloudu nebo serveru (WebDAV) mezi streamy a v menu Moje úložiště; jak nastavit a pojmenovat soubory
-- **[Zdroje a nastavení](Zdroje-a-nastaveni)** — vlastní úložiště a podrobně o volitelných WebShare, Sosáči, Luně, HellSpy, Sledujteto, FastShare, CZtoru, Přehraj.to, titulcích z OpenSubtitles a vlastní databázi (TMDB) — co který zdroj dělá, co potřebuje a jak si ho zapnout; nastavení z mobilu a přenos nastavení do dalšího Kodi
-- **[Používání](Pouzivani)** — menu (Pro Tebe, Náhodný film, TV program, stav zdrojů), hledání, výběr streamu v dialogu, Přehrát z detailu filmu, podobné tituly, stahování, sledování seriálů, synchronizace mezi zařízeními (i bez Home Assistanta)
-- **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak si poradit, když něco nefunguje nebo doplněk nabídne špatný výsledek
+- **[Instalace](Instalace)** — repozitář, aktualizace, beta verze, souhlas s podmínkami a průvodce prvním nastavením
+- **[Vlastní úložiště](Vlastni-uloziste)** — tvoje soubory mezi streamy a v menu Moje úložiště; jak úložiště nastavit a pojmenovat soubory
+- **[Zdroje a účty](Zdroje-a-ucty)** — co který volitelný zdroj dělá, co potřebuje a jak si ho zapnout (WebShare, Přehraj.to, Sosáč, HellSpy, Sledujteto, FastShare / Sdilej.cz, CZtor, Luna, OpenSubtitles, TMDB, Trakt.tv)
+- **[Nastavení Luny krok za krokem](Nastaveni-Luny)** — Luna na TV boxu, počítači nebo v Home Assistantu, token a význam chybových hlášek
+- **[Nastavení](Nastaveni)** — ostatní kategorie nastavení: přehrávání, výběr streamu, stahování, statistiky, pokročilé
+- **[Používání](Pouzivani)** — hlavní menu, hledání, výběr streamu v dialogu, Koncerty, TV program, stahování
+- **[Hlídané](Hlidane)** — hlídání nových dílů a titulů, které zatím nikde nejsou
+- **[Synchronizace a přenos](Synchronizace)** — zhlédnuté a Můj seznam na všech tvých Kodi, přenos nastavení do dalšího Kodi
+- **[SyncWatch](SyncWatch)** — společné sledování jednoho filmu na víc zařízeních
+- **[Řešení problémů](Reseni-problemu)** — časté dotazy a jak nám poslat log
 
 ## V kostce
 
-Nokturno rozlišuje dvě různé věci, které se snadno pletou:
+Nokturno rozlišuje dvě věci, které se snadno pletou:
 
-1. **Odkud je titul (metadata)** — název, plakát, popis, obsazení, katalog "Filmy"/"Seriály". O tohle se stará **databáze filmů**: TMDB (vlastní klíč) → Luna → veřejný katalog Sosáče → Cinemeta, v tomhle pořadí, každý se zkusí, jen když předchozí nic nevrátil.
-2. **Odkud se titul přehraje (stream)** — samotný video soubor. O tohle se starají **zdroje streamů**: WebShare, Sosáč, Luna, HellSpy, Sledujteto, FastShare, CZtor a Přehraj.to (plus vlastní úložiště) — nezávisle na tom, který z nich poskytl metadata.
+1. **Odkud je titul (metadata)** — název, plakát, popis, obsazení, katalogy Filmy a Seriály. O ně se stará **databáze filmů**: TMDB (s vlastním klíčem), Luna, veřejný katalog Sosáče a Cinemeta, v tomto pořadí. Každá další se zkusí, jen když předchozí nic nevrátila.
+2. **Odkud se titul přehraje (stream)** — samotný video soubor. O ten se starají **zdroje streamů**: vlastní úložiště a volitelně WebShare, Přehraj.to, Sosáč, HellSpy, Sledujteto, FastShare, CZtor a Luna.
 
-Díky tomu doplněk **funguje i bez jediného účtu** — katalog a hledání běží vždy (viz [Zdroje a nastavení](Zdroje-a-nastaveni)), skutečné přehrání ale samozřejmě potřebuje aspoň jeden zdroj streamů.
+Katalog a hledání proto fungují **i bez jediného účtu**. K přehrání ale potřebuješ aspoň jeden zdroj streamů.
 
 ## Právní upozornění
 
-Nokturno je především **přehrávač a správce vlastního úložiště** — obsah, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje. Plný text je v doplňku (*Nastavení → Info → Právní upozornění*) i na webu <https://nokturno.stream/terms>.
+Nokturno je především **přehrávač a správce vlastního úložiště** — obsahu, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje ani nešíří. Plný text je v doplňku (*Nastavení → Podmínky použití → Zobrazit podmínky*) a na <https://nokturno.stream/terms>.
 
-## Aktuální verze
+## Co je nového
 
-Wiki popisuje řadu **6.x** (aktuálně 6.6). Co je v které verzi nové, je v Informacích o doplňku v Kodi (*Novinky*) a v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
+Novinky každé verze ukazuje doplněk sám (položka **Novinky ve verzi** v hlavním menu, nebo *Informace o doplňku → Novinky*). Seznam vydání je v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
 
 ## Odkazy
 
-- Repozitář: <https://github.com/matata86/plugin.video.nokturno>
 - Instalační adresa (přidat jako zdroj v Kodi): `https://nokturno.stream/repo/`
-- Protějšek pro Home Assistant: <https://github.com/matata86/nokturno-ha>
-- Protějšek pro Stremio (i Nuvio): <https://github.com/matata86/nokturno-stremio>
+- Repozitář: <https://github.com/matata86/plugin.video.nokturno>
+- Nokturno pro Home Assistant: <https://github.com/matata86/nokturno-ha>
+- Nokturno pro Stremio (i Nuvio): <https://github.com/matata86/nokturno-stremio>
+- Kde se ptát: [facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno), [fórum xbmc-kodi.cz](https://www.xbmc-kodi.cz/prispevek-nokturno-webshare-sosac-hellspy-sledujteto-a-vlastni-uloziste-%E2%80%93-kodi-i-stremio)
 
 ---
 
-☕ **Podpoř autora:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`
+☕ **Podpoř projekt:** [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · Bitcoin `bc1qhjwt8xxmuym0xsd50yfpvjph00386uz73gqwlc`

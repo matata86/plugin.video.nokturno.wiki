@@ -2,23 +2,46 @@
 
 ## Hlavní menu
 
-![Hlavní menu](images/hlavni-menu.png)
+Položky shora dolů. Některé se ukážou, jen když mají co nabídnout — na čisté instalaci proto menu vypadá kratší.
 
-- **Stav zdrojů** — řádek úplně nahoře, ukáže se **jen když je co řešit**: kolik dní zbývá z předplatného WebShare, že HellSpy dočasně odmítá dotazy, že Luna neodpovídá, že účet nemá Premium, CZtor není spárovaný nebo Přehraj.to dočasně omezilo dotazy. Klik otevře výpis s řádkem pro každý zdroj a každý řádek vede rovnou tam, kde se to spraví.
-- **Pokračovat ve sledování** — rozkoukané filmy a další díly rozkoukaných seriálů (další díl se nabízí, až když už vyšel).
-- **Hledat** — jedno hledání napříč všemi zapnutými zdroji, pro filmy i seriály zároveň.
-- **Filmy** / **Seriály** — katalogy (TMDB přes Lunu, nebo vlastní databáze — viz [Zdroje a nastavení](Zdroje-a-nastaveni)).
-- **Sosáč – filmy** a další katalogové položky podle toho, co máš zapnuté.
-- **Moje úložiště** — procházení tvých souborů, viz [Vlastní úložiště](Vlastni-uloziste).
-- **TV program** — česká a slovenská televize (48 stanic) spárovaná s databází filmů: volby **Den**, **Stanice** a **Typ**, dnes skončené pořady se skryjí (přepínač *Skončené pořady*), historie 30 dní. Pořad vede rovnou na streamy titulu.
-- **Katalogy z dashboardu** — provozovatel může do menu přidat vlastní katalogy (třeba sezónní kolekce, např. Vánoční filmy jen od prosince do ledna), i s **podsložkami** (Vánoce → Komedie, Rodinné).
+| Položka | Kdy se ukáže | Co v ní je |
+|---|---|---|
+| **Stav zdrojů** | jen když je u některého zdroje co řešit | viz [Stav zdrojů](#stav-zdrojů) níž |
+| **Průvodce nastavením** | dokud nemáš nastavený žádný zdroj | [průvodce prvním nastavením](Instalace#průvodce-prvním-nastavením) |
+| **Novinky ve verzi** | po aktualizaci, dokud je nepřečteš | co přinesla nová verze |
+| **Hledat** | vždy | jedno hledání ve všech zapnutých zdrojích, pro filmy i seriály naráz |
+| **Pokračovat ve sledování** | když máš něco rozkoukaného | rozkoukané filmy a další díly rozkoukaných seriálů (jen díly, které už vyšly) |
+| **Hlídané** | když něco hlídáš | hlídané seriály a tituly, u nového dílu i jejich počet — viz [Hlídané](Hlidane) |
+| **Filmy**, **Seriály** | vždy | katalogy, viz [Filmy a Seriály](#filmy-a-seriály) |
+| sezónní katalogy | jen v sezóně | občas přidáme katalog na určité období, třeba vánoční filmy |
+| **TV program** | vždy | česká a slovenská televize spárovaná s databází filmů |
+| **Koncerty** | se zapnutým WebShare, HellSpy nebo FastShare | záznamy koncertů podle interpretů |
+| **Můj seznam** | když v něm něco máš nebo už jsi něco zhlédl | uložené tituly, **Naposledy zhlédnuté** a **Synchronizovat teď** |
+| **SyncWatch** | vždy | společné sledování, viz [SyncWatch](SyncWatch) |
+| **Moje úložiště** | s nastaveným vlastním úložištěm | procházení tvých souborů, viz [Vlastní úložiště](Vlastni-uloziste) |
+| **Stažené** | s nastavenou složkou pro stahování | stažené a rozstahované soubory |
+| **Nastavení** | vždy | viz [Nastavení](Nastaveni) |
 
-### Filmy a Seriály
+Občas vám pošleme krátkou zprávu (novinka, výpadek zdroje, odpověď na nahlášený problém). Ukáže se jako posouvatelné okno a nezastaví přehrávání.
 
-Kromě katalogů (Nejsledovanější tento týden z anonymních statistik, Populární na TMDB, Nově přidané s CZ dabingem/titulky…) mají obě menu:
+## Stav zdrojů
 
-- **Pro Tebe** — doporučení podle toho, co jsi dokoukal naposledy; u každého titulu je napsáno „Protože jsi viděl …“. Počítá se z historie ve tvém Kodi, nikam se neposílá, co koukáš.
-- **Náhodný film** / **Náhodný seriál** — vylosuje titul v žánru, který obvykle koukáš, a jedním kliknutím jsi u výběru streamu. Nabízí jen tituly s tvým preferovaným jazykem ve zvuku nebo v titulcích (u češtiny i slovenské titulky).
+Řádek úplně nahoře v menu se ukáže, jen když je co řešit: končí předplatné WebShare, Luna neodpovídá, účet nemá Premium, CZtor není spárovaný, HellSpy odmítá tvoji síť a podobně. Klik otevře výpis s řádkem pro každý zapnutý zdroj; každý řádek vede tam, kde se to opravuje.
+
+- **Otestovat zdroje** na konci výpisu ověří všechny zdroje znovu hned.
+- **Uspat zdroj** (místní nabídka na řádku zdroje) — zdroj se na 10 minut, 1 hodinu nebo 12 hodin přestane používat. Hodí se, když má zdroj výpadek a zdržuje hledání. **Zrušit uspání** ho vrátí.
+
+## Filmy a Seriály
+
+Obě menu mají:
+
+- **Pro Tebe** — doporučení podle toho, co jsi naposledy dokoukal; u každého titulu je napsáno „Protože jsi viděl …“. Počítá se z historie ve tvém Kodi, nikam se neposílá. Ukáže se, až je z čeho doporučovat.
+- **Populární na TMDB**, **Nejlépe hodnocené** — s výběrem žánru.
+- **Nejsledovanější tento týden** — žebříček z anonymních statistik uživatelů Nokturna.
+- **Nově přidané s CZ dabingem**, **Nově přidané s CZ titulky** — nově přidané tituly, u kterých doplněk ověří jazyk ve zdrojích. Seznam se staví chvíli, proto se napoprvé spouští klepnutím; pak ho doplněk na pozadí udržuje aktuální.
+- **Náhodný film** / **Náhodný seriál** — vylosuje titul v žánru, který obvykle sleduješ, a rovnou otevře výběr streamu. Přednost mají tituly s tvým preferovaným jazykem; když takový nenajde, vylosuje jiný a napíše to u něj.
+
+U seriálu je v seznamu dílů značkou `»` označený první nezhlédnutý díl po posledním zhlédnutém.
 
 ## Hledání
 
@@ -26,81 +49,80 @@ Otevře se pole pro dotaz a pod ním **historie posledních 10 hledání** — k
 
 ![Historie hledání](images/hledani-historie.png)
 
-Během hledání karta ukazuje procenta postupu (dotazy na jednotlivé zdroje běží souběžně). Rok v dotazu funguje jako filtr — `Pět švestek 2026` vrátí jen film z toho roku; číslo, které je součástí názvu (`Blade Runner 2049`), se jako rok nebere.
+Průběh hledání ukazuje ukazatel v rohu obrazovky, dotazy na jednotlivé zdroje běží souběžně. Rok v dotazu funguje jako filtr — `Pět švestek 2026` vrátí jen titul z toho roku; číslo, které je součástí názvu (`Blade Runner 2049`), se za rok nepovažuje.
 
-Výsledek: pokud hledání najde jak filmy, tak seriály, nabídnou se obě kategorie zvlášť. Stejný titul nalezený z víc zdrojů se v seznamu objeví jen jednou — zdroj je vidět až u konkrétního streamu.
+Když hledání najde filmy i seriály, nabídnou se obě skupiny zvlášť. Stejný titul z víc zdrojů je v seznamu jen jednou — zdroj je vidět až u konkrétního streamu.
 
-![Výsledky hledání](images/hledani-vysledky.png)
+## Výběr streamu
 
-U každé položky je plakát, rok, procentuální hodnocení a délka (podle stopáže vlevo dole "Končí v…" u rozkoukaného přehrávání).
+Klik na film nebo díl otevře **dialog výběru streamu**. Stejně funguje tlačítko Přehrát v detailu, widget i TMDb Helper. Doplněk souběžně prohledá všechny zapnuté zdroje a seřadí je do jednoho seznamu; průběh ukazuje ukazatel v rohu obrazovky (*Streamy: N · Meta: x/y*).
 
-## Výběr streamu v dialogu
+Každý stream má dva řádky. Vlevo je obrázek kvality (4K, 1080p, 720p…), dál jazyky zvuku, velikost, rozlišení, zvukové stopy, datový tok, délka, titulky a zdroj. Co se ukazuje a v jakém pořadí, nastavíš v [Nastavení → Výběr streamu](Nastaveni#výběr-streamu).
 
-Od verze 5.2.14 se stream vybírá **vždy v dialogu na dva řádky**, odkudkoli — kliknutím na titul ve výpisu, z Přehrát v detailu, z widgetu i z TMDb Helperu. Nahoře je kvalita (obrázek), jazyk a velikost, pod tím rozlišení a kodek, zvukové stopy, datový tok, délka, titulky a zdroj. Co se ukazuje a v jakém pořadí, nastavíš v *Nastavení → Výběr streamu*. Streamy se načítají jen s ukazatelem v rohu obrazovky (**Streamy: N · Meta: x/y**), takže nic neblokuje.
+- **Vlnovka** před jazykem nebo kvalitou (`~CZ`, `~4K`) znamená odhad z názvu souboru. Bez vlnovky je údaj potvrzený zdrojem nebo přečtený z hlavičky souboru.
+- **`×3`** — stejné verze souboru (kvalita, zvuk, titulky, velikost do 10 %) jsou sloučené do jednoho řádku. Když jedna kopie nejde přehrát, zkusí se další.
+- Když vybraný stream nejde přehrát (vypršelý účet, chybí kredit, smazaný soubor), doplněk sám zkusí další nalezené streamy.
+- Zdroj, který neodpoví do 20 sekund, seznam nezdrží — ukáže se, co došlo.
+- Streamy, o kterých doplněk ví, že nejdou přehrát, se skryjí a oznámení to řekne.
+- U seriálu je předvybraný stream stejného druhu, jaký sis vybral u předchozího dílu. Při automatickém přehrání (doplněk Up Next, karta v Home Assistantu) se takový stream pustí bez ptaní.
 
-V dialogu jsou nahoře **Filtr streamů (n/N)**, **Zrušit filtr** a **Použít poslední filtr**. **Stejné verze souboru** (kvalita, zvuk, titulky, velikost do 10 %) jsou sloučené do jednoho řádku s počtem kopií (`×3`), když jedna nejde přehrát, zkusí se další; poslední položka **Zobrazit všechny streamy** je rozbalí. U seriálu je zapamatovaný stream předvybraný. Zdroj, který neodpoví do 20 sekund, seznam nezdržuje — bere se, co došlo, opozdilec doběhne na pozadí.
+Nahoře v dialogu jsou tyto položky:
 
-**Kontextové menu** filmu a dílu nabízí **Vybrat stream** (dialog i u rozkoukaného titulu, který by jinak hrál rovnou), **Stáhnout** (stejný dialog, vybraný stream se stáhne místo přehrání) a **Podobné tituly**.
+- **Filtr streamů** — výběr podle kvality, zvuku, počtu kanálů, kodeku, titulků a zdroje. Nabízí jen to, co se u titulu opravdu našlo. Když by filtr nic nenechal, ukážou se všechny streamy.
+- **Zrušit filtr**, **Použít poslední filtr** — poslední filtr si doplněk pamatuje; použít ho jde i automaticky ([Výběr streamu](Nastaveni#výběr-streamu)).
 
-## Přehrát z detailu filmu (TMDb Helper, Arctic Fuse)
+Dole v dialogu jsou tyto položky:
 
-Skiny jako **Arctic Fuse** ukazují detail filmu nebo dílu přes doplněk **TMDb Helper**. Aby jeho tlačítko **Přehrát** spustilo Nokturno, stačí jednou **Nastavení doplňku → Pokročilé → Přidat Nokturno do TMDb Helperu** — doplněk uloží player do TMDb Helperu a nabídne ho jako výchozí přehrávač (jinak se TMDb Helper při každém přehrání zeptá, kterým playerem). Přehrát pak podle IMDb id (u dílu seriál + sezóna a díl) načte streamy a nabídne dialog s filtrem. Nokturno player po aktualizacích drží aktuální samo.
+- **Zobrazit všechny streamy** — rozbalí sloučené kopie.
+- **Zkusit uvolněný fulltext (WebShare, HellSpy, Sledujteto, FastShare)** — volnější hledání, které najde i soubory s neobvyklým názvem. Neověřené shody mají oranžovou značku **`?`** — jestli soubor opravdu patří k titulu, posuď podle názvu sám.
 
-Přehrát funguje i **ve výpisu Nokturna** a ve widgetech: titul je tam od verze 5.2.7~beta20 položka, ne složka — klik otevře dialog výběru streamu a Přehrát (ze skinu, TMDb Helperu i tlačítkem Play na ovladači) ho spustí stejně.
+## Místní nabídka titulu
 
-## Co je v seznamu streamů
+Místní nabídka (podržet OK nebo pravé tlačítko) u filmu a dílu nabízí:
 
-Po výběru titulu (nebo epizody u seriálu) doplněk souběžně prohledá všechny zapnuté zdroje a poskládá jeden seřazený seznam (v dialogu, viz výš). Zdroj titulků a jazyk se řídí preferencí v Přehrávání:
+- **Vybrat stream** — dialog výběru i u rozkoukaného titulu, který by jinak pokračoval rovnou.
+- **Stáhnout** — stejný dialog, vybraný stream se stáhne místo přehrání.
+- **Podobné tituly**
+- **Přidat do Mého seznamu** / **Odebrat z Mého seznamu**
+- **Hlídat nové díly** (seriál), **Hlídat, až bude k dispozici** (film), **Kontrolovat dál** (díl) — viz [Hlídané](Hlidane).
+- **Označit jako zhlédnuté** / **Označit jako nezhlédnuté**
 
-![Seznam streamů](images/seznam-streamu.png)
+Označit jako zhlédnuté funguje i z místní nabídky skinu. Změna se promítne do Nokturna, na Trakt.tv i do [synchronizace](Synchronizace).
 
-Co znamenají barvy a značky:
+## Přehrát z detailu filmu (TMDb Helper)
 
-- **Barva kvality** — 4K (červená), Full HD/FHD (zelená), HD (modrá), SD (šedá).
-- **`[EN 5.1]`, `[CZ 5.1]`, …** — jazyk zvuku a počet kanálů; barevně (zeleně) jsou zvýrazněné CZ/SK. Vlnovka před jazykem nebo kvalitou (`~CZ`, `~4K`) znamená, že jde o odhad z názvu souboru, ne o potvrzený údaj.
-- **Velikost, délka, datový tok** — šedě.
-- **Barevný štítek zdroje** (WebShare, HellSpy, Sledujteto, FastShare, CZtor, Přehraj.to, Sosáč, Luna) — odkud stream je.
-- **`Tit.: CZ`** — dostupné titulky (když je zdroje nemají, doplní se z [OpenSubtitles](Zdroje-a-nastaveni#titulky-z-opensubtitles)).
-- **`×3`** — počet stejných kopií sloučených do jednoho řádku.
+Skiny jako **Arctic Fuse** ukazují detail filmu nebo dílu přes doplněk **TMDb Helper**. Aby jeho tlačítko **Přehrát** spustilo Nokturno, zvol jednou *Nastavení → Pokročilé → Přidat Nokturno do TMDb Helperu (Přehrát v detailu filmu)*. Doplněk uloží přehrávač do TMDb Helperu a nabídne ho jako výchozí; jinak se TMDb Helper při každém přehrání zeptá, kterým přehrávačem. Přehrát pak otevře dialog výběru streamu. Průvodce prvním nastavením to nabídne sám a umí i přepnout jazyk TMDb Helperu na jazyk Kodi.
 
-Klepnutím na stream se přehraje. Podrobně o dialogu viz [Výběr streamu](#výběr-streamu-v-dialogu).
+## Pokračovat ve sledování a Můj seznam
 
-### Filtr streamů
+- **Pokračovat ve sledování** — rozkoukané filmy a další nezhlédnutý díl seriálů, které sleduješ. Další díl se nabídne, až když opravdu vyšel.
+- **Můj seznam** — tituly, které sis uložil místní nabídkou. Uvnitř je i **Naposledy zhlédnuté** a, když synchronizuješ, **Synchronizovat teď**.
 
-Nad seznamem je řádek **Filtr streamů (N)** — otevře dialog s výběrem podle kvality, jazyka zvuku, počtu kanálů (5.1 a víc), kodeku, titulků i zdroje. Nabízí vždy jen možnosti, které se v aktuálním seznamu skutečně vyskytují, s počtem v závorce. Když by zvolený filtr nenechal nic, doplněk to ohlásí a radši ukáže všechny streamy, než prázdný seznam.
+## Koncerty
 
-### Když se nenajde nic (nebo se najde málo)
+Záznamy koncertů a festivalů podle interpretů. Katalog skládáme a průběžně kontrolujeme sami, soubory vede na WebShare, HellSpy a FastShare — položka se proto ukáže, jen když máš aspoň jeden z nich zapnutý.
 
-Dole v seznamu streamů (i když je prázdný) je tlačítko **Zkusit uvolněný fulltext (WebShare, HellSpy, Sledujteto, FastShare)** — spustí uvolněnější hledání, které najde i soubory s neobvyklým názvem, jaké běžný přísný filtr odmítne jako "podobný, ale jiný titul". Takové výsledky mají u sebe oranžovou značku **`?`** — je to neověřená shoda, posouzení názvu souboru nech na sobě. Víc v [Řešení problémů](Reseni-problemu).
+- **Nově přidané** — koncerty přidané v posledních týdnech.
+- **Všichni interpreti**, **Podle žánru**, **Podle abecedy**.
 
-## Pokračovat ve sledování a sledované seriály
+Klik na koncert ho pustí. Když soubor nejde přehrát, zkusí se jiný soubor téhož koncertu.
 
-- **Pokračovat ve sledování** v hlavním menu ukazuje rozkoukané filmy i další nezhlédnutý díl seriálů, které sleduješ.
-- U seriálu jde zapnout **sledování** (ikona oka) — Kodi pak sám hlídá nové díly a v seznamu epizod označí `»` první nezhlédnutý díl navazující na poslední zhlédnutý.
-- **Zapamatovaný stream u seriálu** — jakmile si u seriálu jednou vybereš konkrétní kombinaci zdroj/kvalita/jazyk, další díly se rovnou pustí stejně, bez ptaní (dokud u dílu ta kombinace chybí — pak se znovu zeptá).
+## TV program
+
+Program české a slovenské televize spárovaný s databází filmů. Nahoře jsou volby **Den**, **Stanice** a **Typ** (filmy, seriály). Pořad vede rovnou na streamy titulu.
+
+Dnes už skončené pořady se skrývají; položka **Skončené pořady** (nebo volba *TV program: ukázat i dnes už skončené pořady* v [Přehrávání](Nastaveni#přehrávání)) je ukáže.
 
 ## Stahování
 
-Položka **Stáhnout** v kontextovém menu titulu (vybereš stream v dialogu) i u souboru z WebShare/HellSpy/CZtor/Přehraj.to stáhne soubor na pozadí do složky nastavené v [Stahování](Zdroje-a-nastaveni#stahování). Průběh stahování běží přes službu doplňku, takže nezávisí na tom, jestli zrovna prohlížíš menu doplňku. Přerušené stahování po výpadku nebo restartu naváže tam, kde skončilo.
+**Stáhnout** v místní nabídce titulu (stream vybereš v dialogu) stáhne soubor na pozadí do [složky pro stahování](Nastaveni#stahování). Stahovat jde ze všech zdrojů včetně CZtoru a Přehraj.to. Stahování běží ve službě doplňku, takže nezávisí na tom, jestli máš otevřené menu.
 
-## Trakt.tv a synchronizace mezi zařízeními
+V menu **Stažené** je průběh a hotové soubory. Přerušené stahování (výpadek sítě, vypnutý box) naváže tam, kde skončilo; do síťové složky začne znovu. Místní nabídka nabízí u rozstahovaného souboru **Zrušit stahování**, u chyby **Zkusit znovu** a **Odebrat ze seznamu**, u hotového souboru **Smazat** (po potvrzení smaže i soubor z disku).
 
-- Propojení s **Trakt.tv** (device code) umožňuje scrobble sledování a čtení historie/watchlistu.
-- **Synchronizace** mezi víc Kodi (od 6.6.0) běží **bez Home Assistanta** — viz [Synchronizace mezi Kodi](#synchronizace-mezi-kodi) níž. Sdílí se zhlédnuto, rozkoukaná pozice, „Můj seznam“ a historie hledání; nastavení a přihlášení ke zdrojům volitelně. Podrobnosti a nastavení v [Zdroje a nastavení](Zdroje-a-nastaveni#synchronizace-mezi-kodi).
-- **Označit jako zhlédnuté** z kontextového menu skinu funguje u filmů a dílů Nokturna a promítne se do Nokturna, Traktu i synchronizace.
+## Synchronizace, SyncWatch, Hlídané
 
-## Synchronizace mezi Kodi
+- [Synchronizace a přenos](Synchronizace) — zhlédnuté a Můj seznam na všech tvých Kodi.
+- [SyncWatch](SyncWatch) — společné sledování jednoho filmu na víc zařízeních.
+- [Hlídané](Hlidane) — hlídání nových dílů a titulů, které zatím nikde nejsou.
 
-Máš Kodi na TV, v telefonu a v set-top boxu? Zhlédnuté díly, rozkoukanou pozici a „Můj seznam“ můžou sdílet **všechna dohromady**:
-
-1. Na prvním Kodi: **Nastavení → Synchronizace**, zapni ji, jako středisko nech *Dashboard Nokturna* a zvol **Založit skupinu**. Ukáže se kód `NKT-XXXX-XXXX-XXXX-XXXX` — opiš ho.
-2. Na dalších Kodi: stejné nastavení, **Připojit se ke skupině** a zadej kód.
-3. Hotovo. Synchronizace běží na pozadí; ručně jde spustit přes **Synchronizovat teď** v menu.
-
-Data jsou zašifrovaná klíčem z kódu skupiny a server je nepřečte. Home Assistant může být dalším členem skupiny — kód zadáš i v nastavení integrace.
-
-## Otestovat zdroje a zkontrolovat aktualizace
-
-V **Nastavení → Pokročilé** je tlačítko **Otestovat zdroje**, které ověří všechny zapnuté zdroje (i klíč TMDB) naráz a řekne, co konkrétně nefunguje — užitečné dřív, než čekat na prázdný seznam streamů u konkrétního titulu. Vedle je **Zkontrolovat aktualizace doplňků** — nová verze se nabídne hned, ne až při denní kontrole Kodi.
-
-Pokračuj na [Řešení problémů](Reseni-problemu), pokud něco nefunguje podle očekávání.
+Když něco nefunguje, pokračuj na [Řešení problémů](Reseni-problemu).

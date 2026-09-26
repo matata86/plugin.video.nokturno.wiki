@@ -1,6 +1,6 @@
 # Vlastní úložiště
 
-Od verze **3.1.0** umí Nokturno kromě WebShare, Sosáče, HellSpy, Sledujteto, FastShare, CZtoru a Přehraj.to hledat i ve **tvých vlastních souborech** — na NAS, v Nextcloudu nebo na libovolném serveru s WebDAV. Soubor, který k titulu patří, se objeví **mezi streamy jako první** a pustí se stejně jako ostatní. Nastavit jde až **tři úložiště**.
+Hlavní funkcí Nokturna je přehrávání **tvých vlastních souborů** — na NAS, v Nextcloudu nebo na libovolném serveru s WebDAV. Soubor, který k titulu patří, se objeví **mezi streamy jako první** a pustí se stejně jako ostatní. Nastavit jde až **tři úložiště**.
 
 Stejná úložiště umí i [integrace pro Home Assistant](https://github.com/matata86/nokturno-ha/wiki/Nastaveni#vlastní-úložiště) a [doplněk pro Stremio](https://github.com/matata86/nokturno-stremio/wiki/Zdroje-a-nastaveni#vlastní-úložiště).
 
@@ -8,16 +8,17 @@ Stejná úložiště umí i [integrace pro Home Assistant](https://github.com/ma
 
 - Složka dostupná přes **WebDAV** (`http://` nebo `https://`). Umí to Synology a QNAP (balíček WebDAV Server), Nextcloud, ownCloud i obyčejný Apache nebo nginx. Stačí i server, který umí jen **výpis složky** v HTML — doplněk si s ním poradí taky.
 - Jméno a heslo, pokud je úložiště chráněné (HTTP Basic). Bez hesla nech pole prázdná.
-- Úložiště musí být **dosažitelné z Kodi** — adresa v domácí síti funguje jen doma, mimo domov je potřeba veřejná adresa nebo VPN (Tailscale).
+- Úložiště musí být **dosažitelné z Kodi** — adresa v domácí síti funguje jen doma, mimo domov je potřeba veřejná adresa nebo VPN.
 
 Do úložiště se nic nezapisuje a nic se v něm nevytváří — žádné `.nfo`, `.strm` ani XML. Doplněk soubory jen čte.
 
 ## Nastavení
 
-*Nastavení doplňku → Vlastní úložiště*, pro každé úložiště (1–3):
+*Nastavení → Vlastní úložiště*, pro každé úložiště (1–3):
 
 | Pole | K čemu | Příklad |
 |---|---|---|
+| **Použít toto úložiště** | vypnuté úložiště zůstane vyplněné, jen se v něm nehledá a v menu se neukáže | |
 | **Adresa složky** | WebDAV složka s filmy a seriály. Prázdné = úložiště vypnuté. Tvar `davs://` z Kodi jde taky. | `https://nas.example.cz:5006/video/` · `https://cloud.example.cz/remote.php/dav/files/jmeno/Video/` |
 | **Uživatelské jméno** | přihlášení k úložišti | `nokturno` |
 | **Heslo** | heslo k úložišti | |
@@ -61,7 +62,7 @@ Podporované přípony: `mkv mp4 avi m4v mov ts m2ts wmv webm mpg mpeg flv iso`.
 
 ## Kdy doplněk uvidí nový soubor
 
-Seznam souborů si doplněk pamatuje **hodinu**, takže nově nahraný soubor se ukáže nejpozději do hodiny. Úložiště může nést značku změny `.nokturno-rev` v kořeni složky — jakmile se změní, doplněk seznam načte znovu hned. Tak to dělá správa souborů v dashboardu Nokturna (po každém nahrání, přesunu či smazání a na tlačítko *Přeindexovat*).
+Seznam souborů si doplněk pamatuje **hodinu**, takže nově nahraný soubor se ukáže nejpozději do hodiny. Chceš-li to rychleji, ulož do kořene složky soubor `.nokturno-rev` a po každé změně v úložišti změň jeho obsah (třeba na aktuální čas). Jakmile se obsah změní, doplněk seznam načte znovu hned.
 
 ## Řešení problémů
 
