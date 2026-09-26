@@ -18,7 +18,7 @@ Položky shora dolů. Některé se ukážou, jen když mají co nabídnout — n
 | sezónní katalogy | jen v sezóně | občas přidáme katalog na určité období, třeba vánoční filmy |
 | **TV program** | vždy | česká a slovenská televize spárovaná s databází filmů |
 | **Koncerty** | se zapnutým WebShare, HellSpy nebo FastShare | záznamy koncertů podle interpretů |
-| **Můj seznam** | když v něm něco máš nebo už jsi něco zhlédl | uložené tituly, **Naposledy zhlédnuté** a **Synchronizovat teď** |
+| **Můj seznam** | když v něm něco máš nebo už máš něco zhlédnuté | uložené tituly, **Naposledy zhlédnuté** a **Synchronizovat teď** |
 | **SyncWatch** | vždy | společné sledování, viz [SyncWatch](SyncWatch) |
 | **Moje úložiště** | s nastaveným vlastním úložištěm | procházení tvých souborů, viz [Vlastní úložiště](Vlastni-uloziste) |
 | **Stažené** | s nastavenou složkou pro stahování | stažené a rozstahované soubory |
@@ -37,10 +37,10 @@ Občas vám pošleme krátkou zprávu (novinka, výpadek zdroje, odpověď na na
 
 Obě menu mají:
 
-- **Pro Tebe** — doporučení podle toho, co jsi naposledy dokoukal; u každého titulu je napsáno „Protože jsi viděl …“. Počítá se z historie ve tvém Kodi, nikam se neposílá. Ukáže se, až je z čeho doporučovat.
+- **Pro Tebe** — doporučení podle naposledy zhlédnutých titulů; u každého titulu je napsáno „Doporučeno podle: …“. Počítá se z historie ve tvém Kodi, nikam se neposílá. Ukáže se, až je z čeho doporučovat.
 - **Populární na TMDB**, **Nejlépe hodnocené** — s výběrem žánru.
 - **Nejsledovanější tento týden** — žebříček z anonymních statistik uživatelů Nokturna.
-- **Nově přidané s CZ dabingem**, **Nově přidané s CZ titulky** — nově přidané tituly, u kterých doplněk ověří jazyk ve zdrojích. Seznam se staví chvíli, proto se napoprvé spouští klepnutím; pak ho doplněk na pozadí udržuje aktuální.
+- **Nově přidané s CZ/SK dabingem**, **Nově přidané s CZ/SK titulky** — nově přidané tituly, u kterých doplněk ověří jazyk ve zdrojích. Seznam se staví chvíli, proto se napoprvé spouští klepnutím; pak ho doplněk na pozadí udržuje aktuální.
 - **Náhodný film** / **Náhodný seriál** — vylosuje titul v žánru, který obvykle sleduješ, a rovnou otevře výběr streamu. Přednost mají tituly s tvým preferovaným jazykem; když takový nenajde, vylosuje jiný a napíše to u něj.
 
 U seriálu je v seznamu dílů značkou `»` označený první nezhlédnutý díl po posledním zhlédnutém.
@@ -68,7 +68,7 @@ Každý stream má dva řádky. Vlevo je obrázek kvality (4K, 1080p, 720p…), 
 - Když vybraný stream nejde přehrát (vypršelý účet, chybí kredit, smazaný soubor), doplněk sám zkusí další nalezené streamy.
 - Zdroj, který neodpoví do 20 sekund, seznam nezdrží — ukáže se, co došlo.
 - Streamy, o kterých doplněk ví, že nejdou přehrát, se skryjí a oznámení to řekne.
-- U seriálu je předvybraný stream stejného druhu, jaký sis vybral u předchozího dílu. Při automatickém přehrání (doplněk Up Next, karta v Home Assistantu) se takový stream pustí bez ptaní.
+- U seriálu je předvybraný stream stejného druhu, jaký byl vybraný u předchozího dílu. Při automatickém přehrání (doplněk Up Next, karta v Home Assistantu) se takový stream pustí bez ptaní.
 
 Nahoře v dialogu jsou tyto položky:
 
@@ -78,7 +78,7 @@ Nahoře v dialogu jsou tyto položky:
 Dole v dialogu jsou tyto položky:
 
 - **Zobrazit všechny streamy** — rozbalí sloučené kopie.
-- **Hledat volněji podle názvu souboru** (ve starších verzích Zkusit uvolněný fulltext) — hledání ve WebShare, HellSpy, Sledujteto a FastShare, které najde i soubory s neobvyklým názvem. Neověřené shody mají oranžovou značku **`?`** — jestli soubor opravdu patří k titulu, posuď podle názvu sám.
+- **Hledat volněji podle názvu souboru** (ve starších verzích Zkusit uvolněný fulltext) — hledání ve WebShare, HellSpy, Sledujteto a FastShare, které najde i soubory s neobvyklým názvem. Neověřené shody mají oranžovou značku **`?`** — jestli soubor opravdu patří k titulu, posuď podle názvu.
 
 ## Místní nabídka titulu
 
@@ -100,7 +100,7 @@ Skiny jako **Arctic Fuse** ukazují detail filmu nebo dílu přes doplněk **TMD
 ## Pokračovat ve sledování a Můj seznam
 
 - **Pokračovat ve sledování** — rozkoukané filmy a další nezhlédnutý díl seriálů, které sleduješ. Další díl se nabídne, až když opravdu vyšel.
-- **Můj seznam** — tituly, které sis uložil místní nabídkou. Uvnitř je i **Naposledy zhlédnuté** a, když synchronizuješ, **Synchronizovat teď**.
+- **Můj seznam** — tituly uložené místní nabídkou. Uvnitř je i **Naposledy zhlédnuté** a, když synchronizuješ, **Synchronizovat teď**.
 
 ## Koncerty
 

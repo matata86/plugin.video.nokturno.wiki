@@ -29,7 +29,7 @@ Novinky dřív, ale můžou obsahovat chyby: **Doplňky → Instalovat z repozit
 
 ## 3. Ruční instalace bez repozitáře (bez automatických aktualizací)
 
-Stáhni konkrétní verzi `plugin.video.nokturno-x.y.z.zip` ze sekce [Releases](https://github.com/matata86/plugin.video.nokturno/releases), pak v Kodi **Doplňky → Instalovat ze souboru ZIP**. Nové verze si pak musíš stahovat a instalovat sám.
+Stáhni konkrétní verzi `plugin.video.nokturno-x.y.z.zip` ze sekce [Releases](https://github.com/matata86/plugin.video.nokturno/releases), pak v Kodi **Doplňky → Instalovat ze souboru ZIP**. Nové verze se pak stahují a instalují ručně.
 
 ## Návrat na starší verzi
 

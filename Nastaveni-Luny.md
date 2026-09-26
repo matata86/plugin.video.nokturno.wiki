@@ -29,7 +29,7 @@ Lunu nevyvíjíme my. Stahuje se a popisuje na oficiálním vlákně [Luna: Abso
 
 Pokud Luna neběží přímo na TV boxu, musí být zařízení s Lunou zapnuté pokaždé, když chceš přehrávat. Musí být taky ve stejné síti jako Kodi. Nejpohodlnější je zařízení, které běží stále (NAS, Home Assistant, počítač, který se nevypíná).
 
-Port je vždy **7126**, pokud jsi ho v Luně sám nezměnil.
+Port je vždy **7126**, pokud se v Luně nezměnil.
 
 ## 2. Přihlásit WebShare a zkopírovat adresu doplňku
 

@@ -50,7 +50,7 @@ Co se u každého streamu v dialogu výběru ukazuje a v jakém pořadí:
 - **Nastavit z mobilu** — položky přesouváš šipkami mezi horním a dolním řádkem. Pohodlnější než psát pořadí ručně.
 - **Co a v jakém pořadí ukazovat u streamu** — položky oddělené čárkou, svislítko dělí horní a dolní řádek. Možnosti: `langs` (jazyky zvuku), `size` (velikost), `video` (rozlišení a kodek), `audio` (zvukové stopy), `bitrate` (datový tok), `length` (délka), `subs` (titulky), `source` (zdroj), `file` (název souboru). Co chybí, se nezobrazí. Kvalita je vždy obrázek vlevo.
 - **Výchozí pořadí** — vrátí výchozí položky.
-- **Automaticky použít poslední filtr** — dialog se otevře rovnou s filtrem, který jsi nastavil naposledy. Když by u titulu nenechal žádný stream, ukážou se všechny.
+- **Automaticky použít poslední filtr** — dialog se otevře rovnou s naposledy použitým filtrem. Když by u titulu nenechal žádný stream, ukážou se všechny.
 
 ## Synchronizace
 

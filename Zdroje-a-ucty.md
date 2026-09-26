@@ -1,6 +1,6 @@
 # Zdroje a účty
 
-Hlavní funkcí Nokturna je [vlastní úložiště](Vlastni-uloziste). Vše na této stránce jsou **volitelné vyhledávače třetích stran** — zapínáš je sám a se svým účtem, doplněk sám žádný obsah nehostuje (viz [Právní upozornění](Home#právní-upozornění)).
+Hlavní funkcí Nokturna je [vlastní úložiště](Vlastni-uloziste). Vše na této stránce jsou **volitelné vyhledávače třetích stran** — zapneš si je jen ty, se svým účtem, doplněk sám žádný obsah nehostuje (viz [Právní upozornění](Home#právní-upozornění)).
 
 Všechno je v jedné kategorii nastavení **Zdroje a účty**. Každý zdroj má vlastní skupinu, pořadí na této stránce odpovídá pořadí v nastavení. Zapnout můžeš jeden zdroj, několik, nebo všechny — navzájem se neruší, jejich výsledky se sloučí do jednoho seznamu streamů.
 
@@ -81,7 +81,7 @@ Rozlišení a zvuk posílá Sledujteto rovnou, jazyk stop se bere z názvu soubo
 
 - **Používat FastShare / Sdilej.cz**
 - **Účet z** — *FastShare* nebo *Sdilej.cz*.
-- **Uživatelské jméno**, **Heslo** — údaje z webu, který jsi vybral. **Hledá se i bez účtu**, přihlášení je potřeba až k přehrání.
+- **Uživatelské jméno**, **Heslo** — údaje z vybraného webu. **Hledá se i bez účtu**, přihlášení je potřeba až k přehrání.
 - Přehrání se odečítá z kreditu podle přenesených dat. S neomezeným stahováním se nic neodečítá. Kolik kreditu zbývá, ukáže *Ověřit zdroje*.
 
 Rozlišení a stopáž posílá FastShare rovnou. Zvukové stopy se čtou z hlavičky souboru jen s neomezeným stahováním — na kredit by to stálo desítky MB, takže se jazyk jinak odhaduje z názvu souboru (`~CZ`). S volbou *Sdilej.cz* se streamy v seznamu hlásí jako Sdilej.cz.
@@ -98,7 +98,7 @@ Spárování platí jen pro jedno zařízení. Při [přenosu nastavení](Synchr
 
 ## Luna
 
-Luna: Absolute Cinema je samostatný server, který si provozuješ sám. Nokturno si z něj bere streamy s předem poznanou kvalitou a jazykem, katalogy a české popisy. Luna vždy potřebuje účet **WebShare VIP**.
+Luna: Absolute Cinema je samostatný server, který si provozuješ. Nokturno si z něj bere streamy s předem poznanou kvalitou a jazykem, katalogy a české popisy. Luna vždy potřebuje účet **WebShare VIP**.
 
 Luna může běžet třemi způsoby: jako **aplikace přímo na Android TV boxu** (adresa v Nokturnu je pak `http://127.0.0.1:7126`), jako **program na počítači nebo NAS** (Windows, Linux, macOS), nebo jako **doplněk Home Assistantu**. Home Assistant tedy potřeba není.
 

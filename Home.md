@@ -1,6 +1,6 @@
 # Nokturno — wiki
 
-Návod k video doplňku **Nokturno** pro Kodi. Nokturno je především přehrávač **vlastního úložiště** — tvých souborů na NAS, v Nextcloudu nebo na serveru s WebDAV. Volitelně umí hledat filmy a seriály i u osmi vyhledávačů třetích stran, které si zapneš sám se svým účtem. Katalog, plakáty a popisy si doplněk skládá sám, takže funguje i bez jediného nastaveného zdroje.
+Návod k video doplňku **Nokturno** pro Kodi. Nokturno je především přehrávač **vlastního úložiště** — tvých souborů na NAS, v Nextcloudu nebo na serveru s WebDAV. Volitelně umí hledat filmy a seriály i u osmi vyhledávačů třetích stran, které si zapneš se svým účtem. Katalog, plakáty a popisy si doplněk skládá sám, takže funguje i bez jediného nastaveného zdroje.
 
 ## Stránky
 
@@ -26,7 +26,7 @@ Katalog a hledání proto fungují **i bez jediného účtu**. K přehrání ale
 
 ## Právní upozornění
 
-Nokturno je především **přehrávač a správce vlastního úložiště** — obsahu, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje ani nešíří. Plný text je v doplňku (*Nastavení → Podmínky použití → Zobrazit podmínky*) a na <https://nokturno.stream/terms>.
+Nokturno je především **přehrávač a správce vlastního úložiště** — obsahu, který si nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje ani nešíří. Plný text je v doplňku (*Nastavení → Podmínky použití → Zobrazit podmínky*) a na <https://nokturno.stream/terms>.
 
 ## Pomoc
 
