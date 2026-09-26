@@ -33,7 +33,7 @@ Port je vždy **7126**, pokud jsi ho v Luně sám nezměnil.
 
 ## 2. Přihlásit WebShare a zkopírovat adresu doplňku
 
-Tenhle krok dělej **na mobilu nebo na počítači**, ne na TV. Dlouhou adresu se tak nebudeš muset vypisovat ovladačem.
+Tento krok dělej **na mobilu nebo na počítači**, ne na TV. Dlouhou adresu se tak nebudeš muset vypisovat ovladačem.
 
 Otevři v prohlížeči stránku nastavení Luny. Je to adresa z tabulky výše s koncovkou `/setup`, například `http://192.168.1.10:7126/setup`. Pokud Luna běží na TV boxu, zadej IP adresu boxu. `127.0.0.1` funguje jen přímo na boxu.
 
@@ -73,7 +73,7 @@ V Kodi otevři **Nokturno → Nastavení → Zdroje a účty** a sjeď ke skupin
    ![Hledání Luny v síti](images/luna-kodi-hledani.png)
 
    Pokud Lunu nenajde, vyplň **Adresu serveru Luna** ručně podle tabulky v kroku 1.
-3. Do pole **Adresa doplňku nebo token ze setup stránky Luny** vlož **celou** adresu zkopírovanou v kroku 2d. Nokturno si z ní samo vezme adresu serveru i token. Pole je skryté hvězdičkami, stejně jako heslo.
+3. Do pole **Adresa doplňku nebo token ze stránky /setup Luny** vlož **celou** adresu zkopírovanou v kroku 2d. Nokturno si z ní samo vezme adresu serveru i token. Pole je skryté hvězdičkami, stejně jako heslo.
 
    ![Pole pro adresu doplňku](images/luna-kodi-token.png)
 
@@ -110,7 +110,7 @@ Když něco nesedí, ověření napíše přesně co. Nabídne taky **Zadat adre
 | **Na adrese … něco odpovídá, ale není to Luna** | špatný port nebo jiné zařízení | Luna má port 7126 |
 | **Adresa … nemá očekávaný tvar** | v poli adresy je překlep | tvar `http://192.168.1.10:7126` |
 | **V poli Token není token** | vložil jsi jen kus adresy nebo něco jiného | zkopíruj celou adresu tlačítkem **Kopírovat** |
-| **Luna … běží, ale tento token nepřijala** | token je z jiné Luny, nebo je starý (Luna byla přeinstalovaná) | vygeneruj adresu znovu na `/setup` téhle Luny |
+| **Luna … běží, ale tento token nepřijala** | token je z jiné Luny, nebo je starý (Luna byla přeinstalovaná) | vygeneruj adresu znovu na `/setup` této Luny |
 | **… nenašla streamy ani u známých filmů** | v Luně chybí nebo nefunguje přihlášení k WebShare | na `/setup` se znovu přihlas do WebShare, zkontroluj VIP |
 | **… hlavní zdroj nic nevrací** | fulltext funguje, katalog ne; obvykle token z jiné Luny nebo chybí WebShare | jako u předchozích dvou řádků |
 | **V této síti se Luna nenašla** | hledání v síti nic nenašlo | Luna neběží, je v jiné síti (host Wi-Fi, VPN) nebo má jiný port; vyplň adresu ručně |
@@ -121,4 +121,4 @@ Hláška **„Luna: běží, ale chybí token“** se může ukázat i nahoře v
 
 Při chybě ověření klikni na **Poslat log**. Log se pošle i z **Nastavení → Pokročilé → Odeslat log Kodi**. Hesla, tokeny ani IP adresy v něm nejsou, doplněk je před odesláním vymaže. Pak nám napiš do [facebookové skupiny Nokturno](https://www.facebook.com/groups/nokturno) nebo na [fórum](https://www.xbmc-kodi.cz/prispevek-nokturno-webshare-sosac-hellspy-sledujteto-a-vlastni-uloziste-%E2%80%93-kodi-i-stremio). Podíváme se na to a odpověď pošleme přímo do tvého Kodi.
 
-Když Lunu používat nechceš, stačí přepínač **Používat Lunu** vypnout. Nokturno bez ní funguje dál s WebShare a dalšími zdroji, viz [Zdroje a nastavení](Zdroje-a-nastaveni).
+Když Lunu používat nechceš, stačí přepínač **Používat Lunu** vypnout. Nokturno bez ní funguje dál s WebShare a dalšími zdroji, viz [Zdroje a účty](Zdroje-a-ucty).
