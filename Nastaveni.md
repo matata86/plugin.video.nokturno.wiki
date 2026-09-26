@@ -11,7 +11,7 @@ Nastavení otevřeš položkou **Nastavení** na konci hlavního menu doplňku, 
 | **Nastavit z mobilu a přenos** | vyplnění nastavení v telefonu a přenos do dalšího Kodi |
 | **Přehrávání** | jazyk, titulky, kvalita, řazení streamů, stahování |
 | **Výběr streamu** | co se u streamu v dialogu ukazuje a v jakém pořadí |
-| **Synchronizace** | sdílení zhlédnutého a Mého seznamu mezi tvými Kodi, viz [Synchronizace a přenos](Synchronizace) |
+| **Synchronizace** | sdílení zhlédnutého, Mého seznamu a Hlídaných mezi tvými Kodi, viz [Synchronizace a přenos](Synchronizace) |
 | **Statistiky** | anonymní statistiky a hlášení o chybách |
 | **Pokročilé** | průvodce, údržba, odeslání logu, informace o doplňku |
 | **Podmínky použití** | souhlas s podmínkami a jejich plné znění |
@@ -31,7 +31,7 @@ Ve stejné kategorii je **Přenos nastavení** (Odeslat do jiného Kodi, Načís
 - **Automaticky přepnout zvuk na preferovaný jazyk** – po spuštění se vybere zvuková stopa v preferovaném jazyce, i když má soubor jako výchozí jinou.
 - **Titulky** – *Nechat na Kodi* / *Když chybí zvuk v preferovaném jazyce* / *Vždy v preferovaném jazyce*. Ve výchozím stavu se titulky zapnou, když zvuk v preferovaném jazyce není (čeština a slovenština se navzájem zastoupí), a vypnou se, když zvuk v preferovaném jazyce je.
 - **Skrýt SD streamy** – streamy pod 720p se ze seznamu úplně vyřadí.
-- **Skrýt 3D streamy** – 3D soubory (podle názvu nebo hlavičky souboru) se nezobrazí nikdy, ani když jiný stream není.
+- **Skrýt 3D streamy** – 3D soubory (podle názvu nebo hlavičky souboru) se nezobrazí nikdy, ani když jiný stream není. Podrobně v nápovědě: [Výběr streamu](https://matata86.github.io/nokturno-napoveda/cs/vyber-streamu).
 - **Max. datový tok (Mb/s, 0 = bez omezení)** – přepočítá se na velikost souboru podle stopáže otevřeného titulu. Tlačítko **Změřit rychlost a nastavit datový tok** změří připojení a limit nastaví samo.
 - **Řazení streamů** – *Jak přišly* / *Nejdřív nejlepší kvalita* / *Nejdřív největší* / *Nejdřív nejmenší*.
 - **Zjišťovat zvuk ze souboru (kolik streamů)** – u kolika streamů od začátku seznamu doplněk přečte začátek souboru a zjistí jazyk a počet kanálů tam, kde je zdroj neřekl. Výsledek si pamatuje měsíc. 0 = nezjišťovat.

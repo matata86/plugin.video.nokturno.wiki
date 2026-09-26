@@ -20,7 +20,7 @@ Pohodlnější než ovladač je [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)
 | **CZtor** | hledání i podle IMDb id, zvuk, titulky a rozlišení rovnou ze zdroje | předplatné cztor.com, spárování PINem |
 | **Luna** | streamy s poznanou kvalitou a jazykem, katalogy, české popisy | běžící server Luna a účet **WebShare VIP** |
 | **OpenSubtitles** | české a slovenské titulky, když je zdroje nemají | nic (5 za den), s účtem 20 za den |
-| **TMDB API** | české popisy, herci a katalogy i bez Luny | vlastní klíč zdarma (nepovinné) |
+| **TMDB API** | české popisy (i v katalozích ze Sosáče), herci a katalogy i bez Luny | vlastní klíč zdarma (nepovinné) |
 | **Trakt.tv** | zhlédnuté i na Traktu, hlídání titulů z watchlistu | účet Trakt.tv (stačí free) |
 
 Co zdroj zrovna dělá, ukazuje řádek nahoře v hlavním menu se jménem zdroje a problémem, třeba „Luna: server neodpovídá“ – objeví se, jen když je co řešit (viz [Používání](Pouzivani#stav-zdrojů)). Všechny zapnuté zdroje naráz ověří *Nastavení → Pokročilé → Ověřit zdroje* (ve starších verzích Otestovat zdroje).
@@ -77,7 +77,7 @@ Rozlišení a zvuk posílá Sledujteto rovnou, jazyk stop se bere z názvu soubo
 
 ## FastShare / Sdilej.cz
 
-[FastShare.cz](https://fastshare.cz) a [Sdilej.cz](https://sdilej.cz) mají stejné soubory, jen účty jsou oddělené. Nový zdroj to tedy není – vybereš, na kterém webu máš účet a kredit. Účet ze Sdilej.cz je zatím v betě ([repozitář Nokturno beta](Instalace#beta-verze)).
+[FastShare.cz](https://fastshare.cz) a [Sdilej.cz](https://sdilej.cz) mají stejné soubory, jen účty jsou oddělené. Nový zdroj to tedy není – vybereš, na kterém webu máš účet a kredit.
 
 - **Používat FastShare / Sdilej.cz**
 - **Účet z** – *FastShare* nebo *Sdilej.cz*.
@@ -85,6 +85,8 @@ Rozlišení a zvuk posílá Sledujteto rovnou, jazyk stop se bere z názvu soubo
 - Přehrání se odečítá z kreditu podle přenesených dat. S neomezeným stahováním se nic neodečítá. Kolik kreditu zbývá, ukáže *Ověřit zdroje*.
 
 Rozlišení a stopáž posílá FastShare rovnou. Zvukové stopy se čtou z hlavičky souboru jen s neomezeným stahováním – na kredit by to stálo desítky MB, takže se jazyk jinak odhaduje z názvu souboru (`~CZ`). S volbou *Sdilej.cz* se streamy v seznamu hlásí jako Sdilej.cz.
+
+Podrobně v nápovědě: [FastShare s účtem ze Sdilej.cz](https://matata86.github.io/nokturno-napoveda/cs/sdilej-cz).
 
 ## CZtor
 
@@ -96,6 +98,8 @@ Placený katalog [cztor.com](https://cztor.com) se soubory na giganthost.com. Zv
 
 Spárování platí jen pro jedno zařízení. Při [přenosu nastavení](Synchronizace#přenos-nastavení-do-dalšího-kodi) ani při synchronizaci se nekopíruje – na dalším Kodi spáruješ znovu.
 
+Podrobně v nápovědě: [CZtor](https://matata86.github.io/nokturno-napoveda/cs/cztor).
+
 ## Luna
 
 Luna: Absolute Cinema je samostatný server, který si provozuješ. Nokturno si z něj bere streamy s předem poznanou kvalitou a jazykem, katalogy a české popisy. Luna vždy potřebuje účet **WebShare VIP**.
@@ -104,7 +108,7 @@ Luna může běžet třemi způsoby: jako **aplikace přímo na Android TV boxu*
 
 ![Nastavení Luny](images/luna-kodi-nastaveni.png)
 
-- **Používat Lunu**
+- **Používat Lunu** – v nové instalaci vypnuté.
 - **Najít Lunu v síti** – projde domácí síť a adresu vyplní samo.
 - **Adresa serveru Luna (http://IP:7126)**
 - **Adresa doplňku nebo token ze stránky /setup Luny** – vlož celou adresu ze stránky `/setup` Luny, doplněk si z ní vezme token i adresu.
@@ -134,7 +138,7 @@ Katalogy **Filmy** a **Seriály** a hledání titulů fungují vždy, i bez jedi
 3. **Veřejný katalog Sosáče** – české názvy a žánry, ale bez popisu.
 4. **Cinemeta** – funguje vždy, ale jen anglicky.
 
-Každá další se zkusí, jen když předchozí nic nevrátila.
+Každá další se zkusí, jen když předchozí nic nevrátila. S klíčem TMDB jsou české popisy i v katalozích ze Sosáče (Nově přidané s CZ/SK dabingem a titulky).
 
 **API klíč TMDB** je zdarma a patří jen tobě:
 
@@ -149,11 +153,13 @@ Každá další se zkusí, jen když předchozí nic nevrátila.
 Co sleduješ a co označíš jako zhlédnuté, se zapisuje i na [Trakt.tv](https://trakt.tv). Tituly z tvého watchlistu na Traktu doplněk hlídá stejně jako [Hlídané](Hlidane).
 
 - **Používat Trakt.tv**
-- **Přihlásit se k Traktu (kódem zařízení)** – na TV se ukáže kód, zadáš ho na `trakt.tv/activate`. Stačí free účet; ten může mít připojené dvě aplikace naráz.
+- **Přihlásit se k Traktu (kódem zařízení)** – na TV se ukáže kód, zadáš ho na `trakt.tv/activate`. Vlastní aplikaci na Traktu zakládat nemusíš. Stačí free účet; ten může mít připojené dvě aplikace naráz.
 - **Vlastní Trakt client id (nepovinné)**, **Vlastní Trakt client secret (nepovinné)** – nech prázdné, použije se aplikace Nokturna. Vyplň jen, když máš vlastní aplikaci na developer.trakt.tv.
 - **Odhlásit se z Traktu**
 
 Přihlášení k Traktu se stejně jako CZtor nepřenáší na další Kodi.
+
+Podrobně v nápovědě: [Trakt.tv](https://matata86.github.io/nokturno-napoveda/cs/trakt).
 
 ---
 

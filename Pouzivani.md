@@ -14,7 +14,7 @@ Položky shora dolů. Některé se ukážou, jen když mají co nabídnout – n
 | **Hledat** | vždy | jedno hledání ve všech zapnutých zdrojích, pro filmy i seriály naráz |
 | **Pokračovat ve sledování** | když máš něco rozkoukaného | rozkoukané filmy a další díly rozkoukaných seriálů (jen díly, které už vyšly) |
 | **Hlídané** | když něco hlídáš | hlídané seriály a tituly, u nového dílu i jejich počet – viz [Hlídané](Hlidane) |
-| **Filmy**, **Seriály** | vždy | katalogy, viz [Filmy a Seriály](#filmy-a-seriály) |
+| **Filmy**, **Seriály** | vždy | katalogy včetně vlastních, viz [Filmy a Seriály](#filmy-a-seriály) |
 | sezónní katalogy | jen v sezóně | občas přidáme katalog na určité období, třeba vánoční filmy |
 | **TV program** | vždy | česká a slovenská televize spárovaná s databází filmů |
 | **Koncerty** | se zapnutým WebShare, HellSpy nebo FastShare | záznamy koncertů podle interpretů |
@@ -40,7 +40,8 @@ Obě menu mají:
 - **Pro Tebe** – doporučení podle naposledy zhlédnutých titulů; u každého titulu je napsáno „Doporučeno podle: …“. Počítá se z historie ve tvém Kodi, nikam se neposílá. Ukáže se, až je z čeho doporučovat.
 - **Populární na TMDB**, **Nejlépe hodnocené** – s výběrem žánru.
 - **Nejsledovanější tento týden** – žebříček z anonymních statistik uživatelů Nokturna.
-- **Nově přidané s CZ/SK dabingem**, **Nově přidané s CZ/SK titulky** – nově přidané tituly, u kterých doplněk ověří jazyk ve zdrojích. Seznam se staví chvíli, proto se napoprvé spouští klepnutím; pak ho doplněk na pozadí udržuje aktuální.
+- **Nově přidané s CZ/SK dabingem**, **Nově přidané s CZ/SK titulky** – nově přidané tituly, u kterých doplněk ověří jazyk ve zdrojích. U Seriálů jsou to celé seriály, jazyk se ověřuje na nejnovějším dílu. Seznam se staví chvíli, proto se napoprvé spouští klepnutím; pak ho doplněk na pozadí udržuje aktuální.
+- **Vlastní katalogy** – katalog si poskládáš sám podle žánrů, původního jazyka, let a řazení (oblíbenost, hodnocení, datum vydání). **Nový katalog** ho založí, místní nabídka ho upraví nebo smaže. Vlastní klíč TMDB není potřeba. Podrobně v nápovědě: [Vlastní katalogy](https://matata86.github.io/nokturno-napoveda/cs/vlastni-katalogy).
 - **Náhodný film** / **Náhodný seriál** – vylosuje titul v žánru, který obvykle sleduješ, a rovnou otevře výběr streamu. Přednost mají tituly s tvým preferovaným jazykem; když takový nenajde, vylosuje jiný a napíše to u něj.
 
 U seriálu je v seznamu dílů značkou `»` označený první nezhlédnutý díl po posledním zhlédnutém.
@@ -61,13 +62,14 @@ Klik na film nebo díl otevře **dialog výběru streamu**. Stejně funguje tla�
 
 ![Dialog výběru streamu: nahoře soubor z vlastního úložiště, pod ním 4K z HellSpy](images/kodi-vyber-streamu.jpg)
 
-Každý stream má dva řádky. Vlevo je obrázek kvality (4K, 1080p, 720p…), dál jazyky zvuku, velikost, rozlišení, zvukové stopy, datový tok, délka, titulky a zdroj. Co se ukazuje a v jakém pořadí, nastavíš v [Nastavení → Výběr streamu](Nastaveni#výběr-streamu).
+Každý stream má dva řádky. Vlevo je obrázek kvality (4K, 1080p, 720p…), dál jazyky zvuku, velikost, rozlišení, zvukové stopy, datový tok, délka, titulky a zdroj. Co se ukazuje a v jakém pořadí, nastavíš v [Nastavení → Výběr streamu](Nastaveni#výběr-streamu). Podrobně v nápovědě: [Výběr streamu](https://matata86.github.io/nokturno-napoveda/cs/vyber-streamu).
 
 - **Vlnovka** před jazykem nebo kvalitou (`~CZ`, `~4K`) znamená odhad z názvu souboru. Bez vlnovky je údaj potvrzený zdrojem nebo přečtený z hlavičky souboru.
 - **`×3`** – stejné verze souboru (kvalita, zvuk, titulky, velikost do 10 %) jsou sloučené do jednoho řádku. Když jedna kopie nejde přehrát, zkusí se další.
 - Když vybraný stream nejde přehrát (vypršelý účet, chybí kredit, smazaný soubor), doplněk sám zkusí další nalezené streamy.
 - Zdroj, který neodpoví do 20 sekund, seznam nezdrží – ukáže se, co došlo.
 - Streamy, o kterých doplněk ví, že nejdou přehrát, se skryjí a oznámení to řekne.
+- 3D soubory skryje volba **Skrýt 3D streamy** v [Přehrávání](Nastaveni#přehrávání).
 - U seriálu je předvybraný stream stejného druhu, jaký byl vybraný u předchozího dílu. Při automatickém přehrání (doplněk Up Next, karta v Home Assistantu) se takový stream pustí bez ptaní.
 
 Nahoře v dialogu jsou tyto položky:
@@ -125,7 +127,7 @@ V menu **Stažené** je průběh a hotové soubory. Přerušené stahování (v�
 
 ## Synchronizace, SyncWatch, Hlídané
 
-- [Synchronizace a přenos](Synchronizace) – zhlédnuté a Můj seznam na všech tvých Kodi.
+- [Synchronizace a přenos](Synchronizace) – zhlédnuté, Můj seznam a Hlídané na všech tvých Kodi.
 - [SyncWatch](SyncWatch) – společné sledování jednoho filmu na víc zařízeních.
 - [Hlídané](Hlidane) – hlídání nových dílů a titulů, které zatím nikde nejsou.
 

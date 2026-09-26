@@ -1,6 +1,6 @@
 # Synchronizace a přenos
 
-Máš Kodi na televizi, v telefonu a v set-top boxu? **Synchronizace** průběžně sdílí mezi všemi, co máš zhlédnuté, kde sledování skončilo a co máš v Mém seznamu. **Přenos nastavení** jednorázově zkopíruje účty a volby na další Kodi, ať se nemusí zadávat znovu.
+Máš Kodi na televizi, v telefonu a v set-top boxu? **Synchronizace** průběžně sdílí mezi všemi, co máš zhlédnuté, kde sledování skončilo, co máš v Mém seznamu a co hlídáš. **Přenos nastavení** jednorázově zkopíruje účty a volby na další Kodi, ať se nemusí zadávat znovu.
 
 ## Synchronizace mezi Kodi
 

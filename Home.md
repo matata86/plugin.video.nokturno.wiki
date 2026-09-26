@@ -9,9 +9,9 @@ Návod k video doplňku **Nokturno** pro Kodi. Nokturno je především přehrá
 - **[Zdroje a účty](Zdroje-a-ucty)** – co který volitelný zdroj dělá, co potřebuje a jak si ho zapnout (WebShare, Přehraj.to, Sosáč, HellSpy, Sledujteto, FastShare / Sdilej.cz, CZtor, Luna, OpenSubtitles, TMDB, Trakt.tv)
 - **[Nastavení Luny krok za krokem](Nastaveni-Luny)** – Luna na TV boxu, počítači nebo v Home Assistantu, token a význam chybových hlášek
 - **[Nastavení](Nastaveni)** – ostatní kategorie nastavení: přehrávání, výběr streamu, stahování, statistiky, pokročilé
-- **[Používání](Pouzivani)** – hlavní menu, hledání, výběr streamu v dialogu, Koncerty, TV program, stahování
+- **[Používání](Pouzivani)** – hlavní menu, hledání, vlastní katalogy, výběr streamu v dialogu, Koncerty, TV program, stahování
 - **[Hlídané](Hlidane)** – hlídání nových dílů a titulů, které zatím nikde nejsou
-- **[Synchronizace a přenos](Synchronizace)** – zhlédnuté a Můj seznam na všech tvých Kodi, přenos nastavení do dalšího Kodi
+- **[Synchronizace a přenos](Synchronizace)** – zhlédnuté, Můj seznam a Hlídané na všech tvých Kodi, přenos nastavení do dalšího Kodi
 - **[SyncWatch](SyncWatch)** – společné sledování jednoho filmu na víc zařízeních
 - **[Řešení problémů](Reseni-problemu)** – rozcestník do [nápovědy Nokturna](https://matata86.github.io/nokturno-napoveda/)
 

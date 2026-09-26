@@ -42,7 +42,7 @@ Přehrávání ze Sledujteto potřebuje Premium: [Film se najde, ale nejde přeh
 
 ## Streamy z FastShare nejdou přehrát nebo nemají zvuk
 
-Kredit, účet ze Sdilej.cz a zvukové stopy: [Film se najde, ale nejde přehrát](https://matata86.github.io/nokturno-napoveda/cs/nejde-prehrat) a [Účet bez Premium, bez VIP, došel kredit](https://matata86.github.io/nokturno-napoveda/cs/premium-a-kredit).
+Kredit, účet ze Sdilej.cz a zvukové stopy: [Film se najde, ale nejde přehrát](https://matata86.github.io/nokturno-napoveda/cs/nejde-prehrat), [Účet bez Premium, bez VIP, došel kredit](https://matata86.github.io/nokturno-napoveda/cs/premium-a-kredit) a [FastShare s účtem ze Sdilej.cz](https://matata86.github.io/nokturno-napoveda/cs/sdilej-cz).
 
 ## U streamu chybí jazyk zvuku, vidím jen `[EAC3 5.1]` bez kódu jazyka
 
@@ -110,3 +110,8 @@ Jak nám poslat log a najít ID instalace: [Jak poslat log](https://matata86.git
 - [První nastavení: průvodce a Nastavit z mobilu](https://matata86.github.io/nokturno-napoveda/cs/prvni-nastaveni)
 - [Kodi hlásí chybu u staré adresy Nokturna](https://matata86.github.io/nokturno-napoveda/cs/stara-adresa-repozitare)
 - [Kodi na televizi LG nebo Samsung](https://matata86.github.io/nokturno-napoveda/cs/televize-lg-samsung)
+- [Hlídané](https://matata86.github.io/nokturno-napoveda/cs/hlidane)
+- [Vlastní katalogy](https://matata86.github.io/nokturno-napoveda/cs/vlastni-katalogy)
+- [Výběr streamu](https://matata86.github.io/nokturno-napoveda/cs/vyber-streamu)
+- [FastShare s účtem ze Sdilej.cz](https://matata86.github.io/nokturno-napoveda/cs/sdilej-cz)
+- [Trakt.tv](https://matata86.github.io/nokturno-napoveda/cs/trakt)

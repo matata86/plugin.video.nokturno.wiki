@@ -1,8 +1,8 @@
 # Hlídané
 
-*Zatím v betě ([repozitář Nokturno beta](Instalace#beta-verze)).*
-
 Nokturno umí samo hlídat, až vyjde nový díl seriálu, nebo až se objeví film, který zatím nikde není. Když se něco najde, ukáže oznámení a v hlavním menu přibude u položky **Hlídané** počet nových dílů.
+
+Podrobně v nápovědě: [Hlídané](https://matata86.github.io/nokturno-napoveda/cs/hlidane).
 
 ## Co jde hlídat
 
