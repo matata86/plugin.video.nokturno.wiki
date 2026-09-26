@@ -2,6 +2,8 @@
 
 Nastavení otevřeš položkou **Nastavení** na konci hlavního menu doplňku, nebo v Kodi přes místní nabídku na doplňku (podržet OK nebo pravé tlačítko) → **Nastavení**. Vlevo jsou kategorie, vpravo jejich volby. U každé volby je dole v okně krátká nápověda.
 
+![Nastavení Nokturna: vlevo kategorie, vpravo volby](images/kodi-nastaveni.jpg)
+
 | Kategorie | Co v ní je |
 |---|---|
 | **Vlastní úložiště** | až tři WebDAV složky s tvými soubory, viz [Vlastní úložiště](Vlastni-uloziste) |

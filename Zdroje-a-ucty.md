@@ -25,6 +25,8 @@ Pohodlnější než ovladač je [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)
 
 Co zdroj zrovna dělá, ukazuje řádek nahoře v hlavním menu se jménem zdroje a problémem, třeba „Luna: server neodpovídá“ — objeví se, jen když je co řešit (viz [Používání](Pouzivani#stav-zdrojů)). Všechny zapnuté zdroje naráz ověří *Nastavení → Pokročilé → Ověřit zdroje* (ve starších verzích Otestovat zdroje).
 
+![Kategorie Zdroje a účty, skupina WebShare](images/kodi-zdroje-a-ucty.jpg)
+
 ## WebShare
 
 Hledání a přehrávání souborů přímo na [WebShare](https://webshare.cz), tvým účtem. Hledá se v několika variantách názvu (s rokem, bez roku, podle originálu), takže se najdou i soubory, které by jinak zůstaly nespárované.

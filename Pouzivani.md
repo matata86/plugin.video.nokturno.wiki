@@ -4,6 +4,8 @@
 
 Položky shora dolů. Některé se ukážou, jen když mají co nabídnout — na čisté instalaci proto menu vypadá kratší.
 
+![Hlavní menu Nokturna](images/kodi-menu.jpg)
+
 | Položka | Kdy se ukáže | Co v ní je |
 |---|---|---|
 | řádek se jménem zdroje a problémem, třeba **Luna: server neodpovídá** | jen když je u některého zdroje co řešit | výpis **Stav zdrojů**, viz [níž](#stav-zdrojů) |
@@ -56,6 +58,8 @@ Když hledání najde filmy i seriály, nabídnou se obě skupiny zvlášť. Ste
 ## Výběr streamu
 
 Klik na film nebo díl otevře **dialog výběru streamu**. Stejně funguje tlačítko Přehrát v detailu, widget i TMDb Helper. Doplněk souběžně prohledá všechny zapnuté zdroje a seřadí je do jednoho seznamu; průběh ukazuje ukazatel v rohu obrazovky (*Streamy: N · Meta: x/y*).
+
+![Dialog výběru streamu: nahoře soubor z vlastního úložiště, pod ním 4K z HellSpy](images/kodi-vyber-streamu.jpg)
 
 Každý stream má dva řádky. Vlevo je obrázek kvality (4K, 1080p, 720p…), dál jazyky zvuku, velikost, rozlišení, zvukové stopy, datový tok, délka, titulky a zdroj. Co se ukazuje a v jakém pořadí, nastavíš v [Nastavení → Výběr streamu](Nastaveni#výběr-streamu).
 

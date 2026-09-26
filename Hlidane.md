@@ -18,6 +18,8 @@ Máš-li připojený [Trakt.tv](Zdroje-a-ucty#trakttv), hlídají se i tituly z 
 
 Položka v hlavním menu hned pod Pokračovat ve sledování. Ukáže se, jen když něco hlídáš.
 
+![Menu Hlídané: díl s příznakem kontrolovat dál a nový díl](images/kodi-hlidane.jpg)
+
 - **Seriály** jsou nahoře, ty s novým dílem úplně první. U seriálu je číslo dílu (`Seriál · 3x02`) a u nového dílu barevně „nový díl“. Otevření seriálu nový díl zhasne.
 - **Tituly** mají u sebe stav: *lze pustit*, *jen torrent*, *hlídám*, *zatím ne*, nebo *kontrolovat dál*.
 - Díl s příznakem Kontrolovat dál u seriálu, který hlídáš, je na řádku seriálu. Klik na hlídaný díl otevře rovnou výběr streamu.

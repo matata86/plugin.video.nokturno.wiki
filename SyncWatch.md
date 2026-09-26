@@ -19,6 +19,8 @@ Všichni pustí **přesně tentýž stream** — stejnou kvalitu, zvuk i délku 
 
 Menu SyncWatch ukazuje kód skupiny, tvoji roli a kolik zařízení je připojeno. Kód je vidět i přímo v hlavním menu u položky SyncWatch.
 
+![Okno skupiny SyncWatch u vedoucího](images/kodi-syncwatch.jpg)
+
 - **Zavřít skupinu pro další zařízení** / **Otevřít skupinu pro další zařízení** (vedoucí) — nikdo další se nepřipojí.
 - **Ukončit sledování pro všechny** (vedoucí) — skupina skončí všem.
 - **Opustit skupinu** (člen) — ostatní sledují dál.

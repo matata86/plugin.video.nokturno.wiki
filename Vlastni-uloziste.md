@@ -14,6 +14,8 @@ Do úložiště se nic nezapisuje a nic se v něm nevytváří — žádné `.nf
 
 ## Nastavení
 
+![Kategorie Vlastní úložiště v nastavení](images/kodi-nastaveni.jpg)
+
 *Nastavení → Vlastní úložiště*, pro každé úložiště (1–3):
 
 | Pole | K čemu | Příklad |
@@ -59,6 +61,8 @@ Podporované přípony: `mkv mp4 avi m4v mov ts m2ts wmv webm mpg mpeg flv iso`.
 - **U titulu mezi streamy** — vždy **první**, na začátku řádku zelený název úložiště, za ním kvalita, zvuk, velikost a délka. Pouští se rovnou z úložiště.
 - **Moje úložiště** v hlavním menu — procházení úložiště po složkách; u složky je počet videí uvnitř. Při víc úložištích se napřed vybírá úložiště.
 - Ve **výsledcích hledání** se soubory neukazují — hledání je o titulech, soubor přijde na řadu až u titulu.
+
+![Moje úložiště: filmy ve složkách Název (rok)](images/kodi-uloziste.jpg)
 
 ## Kdy doplněk uvidí nový soubor
 
