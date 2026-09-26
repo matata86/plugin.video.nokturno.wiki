@@ -28,9 +28,11 @@ Luna samotná vychází z addonu pro Stremio, který streamuje zašifrovaný obs
 
 ### Jak Lunu zapojit
 
-![Nastavení Luny](images/nastaveni-luna.png)
+> Podrobný návod se všemi obrazovkami a vysvětlením chybových hlášek je na stránce **[Nastavení Luny krok za krokem](Nastaveni-Luny)**.
 
-1. **Zapnout zdroj Luna** — hlavní přepínač.
+![Nastavení Luny](images/luna-kodi-nastaveni.png)
+
+1. **Používat Lunu** — hlavní přepínač.
 2. **Adresa serveru Luna** (`http://IP:7126`) — adresa a port, na kterém Luna v tvé síti běží (typicky adresa Home Assistantu s doplňkem Luna).
 3. **Adresa doplňku nebo token ze setu** — viz postup níže.
 4. **Hledat i fulltextem na WebShare (Luna: Search, pomalejší)** — nepovinné: Luna umí kromě katalogů poslat i fulltextový dotaz přímo na WebShare; zapnutím se najde víc souborů, ale hledání trvá o něco déle.

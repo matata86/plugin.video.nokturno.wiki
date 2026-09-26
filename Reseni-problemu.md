@@ -51,6 +51,8 @@ Cache API (uložené odpovědi zdrojů) se **automaticky vymaže při každé ak
 
 ## Luna se nepřipojuje
 
+Celý postup a význam všech hlášek (například „Luna běží, ale chybí token“) je na stránce **[Nastavení Luny krok za krokem](Nastaveni-Luny)**.
+
 První pomoc: **Nastavení → Luna → Najít Lunu v síti** (najde server a vyplní adresu) a **Ověřit nastavení Luny** (řekne konkrétně, na čem to stojí — server neodpovídá, chybí token, token nepřijala, nebo v Luně není vyplněný účet WebShare). Nefunguje-li to, nabídne odeslání logu. Dřív hlásilo „Ověřit zdroje“ u Luny zeleně i neplatný token; teď se ptá rovnou na streamy.
 
 - Ověř, že adresa serveru (`http://IP:7126`) odpovídá tomu, kde Luna doopravdy běží (typicky IP adresa Home Assistantu, ne Kodi zařízení).
