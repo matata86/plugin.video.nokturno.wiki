@@ -68,7 +68,7 @@ Jak propojit TMDb Helper s Nokturnem: [Přehrát v detailu filmu nic nepustí](h
 
 Proč z widgetu přijde jen oznámení: [Přehrát v detailu filmu nic nepustí](https://matata86.github.io/nokturno-napoveda/cs/prehrat-v-detailu).
 
-## HellSpy: HTTP 429 — přeskočeno
+## HellSpy: HTTP 429 – přeskočeno
 
 HellSpy odmítá celou síť, ne jednotlivé dotazy: [„Odmítá tuto síť (HTTP 429)“](https://matata86.github.io/nokturno-napoveda/cs/sit-odmitnuta-429).
 
@@ -100,7 +100,7 @@ Jak zjistit verzi a co udělat po aktualizaci: [Jak zjistit verzi a aktualizovat
 
 Jak aktualizaci vynutit hned: [Jak zjistit verzi a aktualizovat](https://matata86.github.io/nokturno-napoveda/cs/aktualizace).
 
-## Nic z tohohle nepomohlo — jak nahlásit chybu
+## Nic z tohohle nepomohlo – jak nahlásit chybu
 
 Jak nám poslat log a najít ID instalace: [Jak poslat log](https://matata86.github.io/nokturno-napoveda/cs/poslat-log). Kam psát: [Kde hledat pomoc](https://matata86.github.io/nokturno-napoveda/cs/kde-hledat-pomoc).
 

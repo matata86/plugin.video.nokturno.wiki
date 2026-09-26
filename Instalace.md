@@ -4,9 +4,9 @@ Doplněk běží na Kodi 20 Nexus a novějším, testujeme ho na Kodi 21 Omega (
 
 ## 1. Povolit neznámé zdroje
 
-**Nastavení → Systém → Doplňky → Neznámé zdroje** — zapnout. Bez toho Kodi odmítne nainstalovat cokoli mimo oficiální repozitář Kodi.
+**Nastavení → Systém → Doplňky → Neznámé zdroje** – zapnout. Bez toho Kodi odmítne nainstalovat cokoli mimo oficiální repozitář Kodi.
 
-## 2. Doporučený způsob — přes repozitář (automatické aktualizace)
+## 2. Doporučený způsob – přes repozitář (automatické aktualizace)
 
 Přímo v Kodi, bez počítače a prohlížeče (funguje i na TV a set-top boxech bez klávesnice):
 
@@ -15,7 +15,7 @@ Přímo v Kodi, bez počítače a prohlížeče (funguje i na TV a set-top boxec
 2. **Doplňky → Instalovat ze souboru ZIP → Nokturno → repository.nokturno → repository.nokturno.zip**.
 3. **Doplňky → Instalovat z repozitáře → Nokturno repozitář → Video doplňky → Nokturno → Instalovat**.
 
-Odtud už Kodi nové verze stahuje samo — podle nastavení aktualizací je rovnou nainstaluje, nebo jen nabídne. Adresa `nokturno.stream/repo/` slouží jen k první instalaci; aktualizace pak jdou přímo z GitHubu.
+Odtud už Kodi nové verze stahuje samo – podle nastavení aktualizací je rovnou nainstaluje, nebo jen nabídne. Adresa `nokturno.stream/repo/` slouží jen k první instalaci; aktualizace pak jdou přímo z GitHubu.
 
 Alternativa: ZIP repozitáře stáhnout v prohlížeči (`repository.nokturno.zip`) a přenést do zařízení s Kodi přes USB nebo síť, pak pokračovat od kroku 2.
 
@@ -33,7 +33,7 @@ Stáhni konkrétní verzi `plugin.video.nokturno-x.y.z.zip` ze sekce [Releases](
 
 ## Návrat na starší verzi
 
-Místní nabídka na doplňku **Nokturno → Informace → Verze** — repozitář nabízí i předchozí vydání.
+Místní nabídka na doplňku **Nokturno → Informace → Verze** – repozitář nabízí i předchozí vydání.
 
 ## Souhlas s podmínkami použití
 
@@ -43,9 +43,9 @@ Při prvním otevření se doplněk zeptá na souhlas s podmínkami použití (*
 
 Po souhlasu se nabídne **průvodce nastavením** se třemi možnostmi:
 
-- **Z mobilu** — na TV se ukáže QR kód, v mobilu vyplníš účty v pohodlném formuláři (viz [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)).
-- **Průvodce ovladačem** — série otázek ano/ne: WebShare, Sosáč (účet Streamuj.tv), Luna, HellSpy, Sledujteto, FastShare nebo Sdilej.cz, CZtor, klíč TMDB. Kde je potřeba účet, vyplníš jméno a heslo.
-- **Přeskočit** — všechno jde doplnit později v nastavení.
+- **Z mobilu** – na TV se ukáže QR kód, v mobilu vyplníš účty v pohodlném formuláři (viz [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)).
+- **Průvodce ovladačem** – série otázek ano/ne: WebShare, Sosáč (účet Streamuj.tv), Luna, HellSpy, Sledujteto, FastShare nebo Sdilej.cz, CZtor, klíč TMDB. Kde je potřeba účet, vyplníš jméno a heslo.
+- **Přeskočit** – všechno jde doplnit později v nastavení.
 
 Na konci se průvodce zeptá, jestli **změřit rychlost internetu** a podle ní nastavit nejvyšší datový tok. Když máš doplněk **TMDb Helper**, nabídne i nastavení Nokturna jako přehrávače pro tlačítko Přehrát v detailu filmu a **přepnutí jazyka TMDb Helperu** na jazyk Kodi (TMDb Helper ho z Kodi nepřebírá, detail filmu by jinak byl anglicky).
 
