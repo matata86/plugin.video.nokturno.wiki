@@ -13,11 +13,11 @@ Data si Kodi vyměňují přes jedno ze dvou středisek:
 - **Dashboard Nokturna** — funguje odkudkoli a nepotřebuje Home Assistant. Tuto volbu chce většina lidí.
 - **Home Assistant** — Kodi v domácí síti se spojí s integrací Nokturno v Home Assistantu přes adresu a klíč.
 
-Ve výchozím stavu je vybraný Home Assistant. **Když Home Assistant nemáš, přepni Středisko synchronizace na Dashboard Nokturna** — jinak tlačítka pro skupinu zůstanou šedá.
+Ve výchozím stavu je vybraný **Dashboard Nokturna**. Kdo už synchronizuje přes Home Assistant, tomu volba zůstane na Home Assistantu. Tlačítka pro skupinu jsou dostupná jen se zapnutou synchronizací a se střediskem Dashboard Nokturna.
 
 ### Dashboard Nokturna: skupina zařízení
 
-1. Na prvním Kodi zapni **Synchronizovat mezi více Kodi**, přepni **Středisko synchronizace** na **Dashboard Nokturna** a zvol **Založit skupinu**. Ukáže se kód ve tvaru `NKT-XXXX-XXXX-XXXX-XXXX` — opiš si ho a uschovej.
+1. Na prvním Kodi zapni **Synchronizovat mezi více Kodi**, zkontroluj, že **Středisko synchronizace** je **Dashboard Nokturna**, a zvol **Založit skupinu**. Ukáže se kód ve tvaru `NKT-XXXX-XXXX-XXXX-XXXX` — opiš si ho a uschovej.
 2. Na dalších Kodi stejné nastavení, ale **Připojit se ke skupině** a zadej kód.
 3. Hotovo. Synchronizace běží na pozadí.
 
@@ -36,10 +36,10 @@ Kód pustí nové zařízení do skupiny jen **30 minut** po založení. Když c
 
 Každý okruh jde zapnout zvlášť:
 
-- **Synchronizovat zhlédnuto a rozkoukanost**
+- **Synchronizovat zhlédnuté a rozkoukané**
 - **Synchronizovat Můj seznam**
 - **Synchronizovat historii hledání**
-- **Hlídané seriály a tituly** — viz [Hlídané](Hlidane)
+- **Synchronizovat Hlídané** — viz [Hlídané](Hlidane)
 - **Synchronizovat nastavení doplňku** (výchozí vypnuto) — preferovaný jazyk, řazení streamů, zapnuté zdroje a podobně.
 - **Synchronizovat účty ke zdrojům** (výchozí vypnuto) — přihlášení ke zdrojům, vlastnímu úložišti a klíč TMDB. Hesla jdou zašifrovaná a server je nepřečte, ale kdo má kód skupiny, přečte je — kód patří jen tvým zařízením.
 

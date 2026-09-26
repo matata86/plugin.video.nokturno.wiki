@@ -28,6 +28,14 @@ Katalog a hledání proto fungují **i bez jediného účtu**. K přehrání ale
 
 Nokturno je především **přehrávač a správce vlastního úložiště** — obsahu, který si sám nahraješ a zpřístupníš (např. přes WebDAV). Vyhledávače třetích stran (WebShare, Sosáč, HellSpy, Sledujteto, FastShare, Přehraj.to, CZtor, Luna, OpenSubtitles) jsou jen volitelná doplňková služba. Doplněk sám žádný obsah nehostuje ani nešíří. Plný text je v doplňku (*Nastavení → Podmínky použití → Zobrazit podmínky*) a na <https://nokturno.stream/terms>.
 
+## Pomoc
+
+1. **[Facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno)** — první místo, kde se ptát. Odpovídáme tam my i ostatní uživatelé.
+2. [Fórum xbmc-kodi.cz](https://www.xbmc-kodi.cz/prispevek-nokturno-webshare-sosac-hellspy-sledujteto-a-vlastni-uloziste-%E2%80%93-kodi-i-stremio)
+3. [GitHub Issues](https://github.com/matata86/plugin.video.nokturno/issues) — jen pro chyby v kódu doplňku, ne pro dotazy k nastavení.
+
+Když něco nefunguje, pošli nám z doplňku log (*Nastavení → Pokročilé → Odeslat log Kodi*) a napiš do skupiny, co se stalo.
+
 ## Co je nového
 
 Novinky každé verze ukazuje doplněk sám (položka **Novinky ve verzi** v hlavním menu, nebo *Informace o doplňku → Novinky*). Seznam vydání je v sekci [Releases](https://github.com/matata86/plugin.video.nokturno/releases).
@@ -38,7 +46,6 @@ Novinky každé verze ukazuje doplněk sám (položka **Novinky ve verzi** v hla
 - Repozitář: <https://github.com/matata86/plugin.video.nokturno>
 - Nokturno pro Home Assistant: <https://github.com/matata86/nokturno-ha>
 - Nokturno pro Stremio (i Nuvio): <https://github.com/matata86/nokturno-stremio>
-- Kde se ptát: [facebooková skupina Nokturno](https://www.facebook.com/groups/nokturno), [fórum xbmc-kodi.cz](https://www.xbmc-kodi.cz/prispevek-nokturno-webshare-sosac-hellspy-sledujteto-a-vlastni-uloziste-%E2%80%93-kodi-i-stremio)
 
 ---
 

@@ -28,7 +28,7 @@ Občas vám pošleme krátkou zprávu (novinka, výpadek zdroje, odpověď na na
 
 Řádek úplně nahoře v menu se ukáže, jen když je co řešit: končí předplatné WebShare, Luna neodpovídá, účet nemá Premium, CZtor není spárovaný, HellSpy odmítá tvoji síť a podobně. Klik otevře výpis s řádkem pro každý zapnutý zdroj; každý řádek vede tam, kde se to opravuje.
 
-- **Otestovat zdroje** na konci výpisu ověří všechny zdroje znovu hned.
+- **Ověřit zdroje** na konci výpisu ověří všechny zdroje znovu hned.
 - **Uspat zdroj** (místní nabídka na řádku zdroje) — zdroj se na 10 minut, 1 hodinu nebo 12 hodin přestane používat. Hodí se, když má zdroj výpadek a zdržuje hledání. **Zrušit uspání** ho vrátí.
 
 ## Filmy a Seriály
@@ -74,7 +74,7 @@ Nahoře v dialogu jsou tyto položky:
 Dole v dialogu jsou tyto položky:
 
 - **Zobrazit všechny streamy** — rozbalí sloučené kopie.
-- **Zkusit uvolněný fulltext (WebShare, HellSpy, Sledujteto, FastShare)** — volnější hledání, které najde i soubory s neobvyklým názvem. Neověřené shody mají oranžovou značku **`?`** — jestli soubor opravdu patří k titulu, posuď podle názvu sám.
+- **Hledat volněji podle názvu souboru** — hledání ve WebShare, HellSpy, Sledujteto a FastShare, které najde i soubory s neobvyklým názvem. Neověřené shody mají oranžovou značku **`?`** — jestli soubor opravdu patří k titulu, posuď podle názvu sám.
 
 ## Místní nabídka titulu
 

@@ -23,19 +23,19 @@ Pohodlnější než ovladač je [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)
 | **TMDB API** | české popisy, herci a katalogy i bez Luny | vlastní klíč zdarma (nepovinné) |
 | **Trakt.tv** | zhlédnuté i na Traktu, hlídání titulů z watchlistu | účet Trakt.tv (stačí free) |
 
-Co zdroj zrovna dělá, ukazuje položka **Stav zdrojů** nahoře v hlavním menu — objeví se, jen když je co řešit (viz [Používání](Pouzivani#stav-zdrojů)). Všechny zapnuté zdroje naráz ověří *Nastavení → Pokročilé → Otestovat zdroje*.
+Co zdroj zrovna dělá, ukazuje položka **Stav zdrojů** nahoře v hlavním menu — objeví se, jen když je co řešit (viz [Používání](Pouzivani#stav-zdrojů)). Všechny zapnuté zdroje naráz ověří *Nastavení → Pokročilé → Ověřit zdroje*.
 
 ## WebShare
 
 Hledání a přehrávání souborů přímo na [WebShare](https://webshare.cz), tvým účtem. Hledá se v několika variantách názvu (s rokem, bez roku, podle originálu), takže se najdou i soubory, které by jinak zůstaly nespárované.
 
 - **Používat WebShare**
-- **WebShare uživatel / e-mail**, **WebShare heslo (nebo 40znakový salted hash)** — heslo může být i salted hash, jaký používá oficiální doplněk WebShare pro Stremio.
+- **Uživatelské jméno nebo e-mail**, **Heslo (nebo 40znakový salted hash)** — heslo může být i salted hash, jaký používá oficiální doplněk WebShare pro Stremio.
 - **Řazení výsledků** — Relevance / Nejnovější / Hodnocení / Největší / Nejmenší.
 - **Stav předplatného WebShare** — kolik dní VIP zbývá.
 - **Upozornit tolik dní před koncem (0 = jen po vypršení)** — od té chvíle doplněk upozorňuje každý den, dokud předplatné nevyprší.
 
-Soubory, které uživatelé WebShare hodnotí převážně záporně, se v běžném seznamu streamů neukazují; uvolněný fulltext je ukáže.
+Soubory, které uživatelé WebShare hodnotí převážně záporně, se v běžném seznamu streamů neukazují; volnější hledání podle názvu souboru je ukáže.
 
 ## Přehraj.to
 
@@ -68,19 +68,19 @@ Protože se hledá podle slov v názvu souboru, může se výjimečně nabídnou
 Hledání a přehrávání na [Sledujteto.cz](https://www.sledujteto.cz), všechno za přihlášením.
 
 - **Používat Sledujteto**
-- **Sledujteto — e-mail**, **Sledujteto — heslo** — heslo se posílá jen při přihlášení, dál jde doplněk s tokenem.
-- Hledat jde s jakýmkoli účtem, **přehrát jen s Premium**. Bez něj se streamy ze Sledujteto v seznamu ukážou, ale Sledujteto k nim odkaz nevydá. Jestli je Premium aktivní, ukáže *Otestovat zdroje*.
+- **E-mail**, **Heslo** — heslo se posílá jen při přihlášení, dál jde doplněk s tokenem.
+- Hledat jde s jakýmkoli účtem, **přehrát jen s Premium**. Bez něj se streamy ze Sledujteto v seznamu ukážou, ale Sledujteto k nim odkaz nevydá. Jestli je Premium aktivní, ukáže *Ověřit zdroje*.
 
 Rozlišení a zvuk posílá Sledujteto rovnou, jazyk stop se bere z názvu souboru. Podle podmínek Sledujteto nesmí jeden účet používat lidé z různých domácností.
 
 ## FastShare / Sdilej.cz
 
-[FastShare.cz](https://fastshare.cz) a [Sdilej.cz](https://sdilej.cz) mají stejné soubory, jen účty jsou oddělené. Nový zdroj to tedy není — vybereš, na kterém webu máš účet a kredit.
+[FastShare.cz](https://fastshare.cz) a [Sdilej.cz](https://sdilej.cz) mají stejné soubory, jen účty jsou oddělené. Nový zdroj to tedy není — vybereš, na kterém webu máš účet a kredit. Účet ze Sdilej.cz je zatím v betě ([repozitář Nokturno beta](Instalace#beta-verze)).
 
 - **Používat FastShare / Sdilej.cz**
 - **Účet z** — *FastShare* nebo *Sdilej.cz*.
-- **FastShare — uživatel**, **FastShare — heslo** — údaje z webu, který jsi vybral. **Hledá se i bez účtu**, přihlášení je potřeba až k přehrání.
-- Přehrání se odečítá z kreditu podle přenesených dat. S neomezeným stahováním se nic neodečítá. Kolik kreditu zbývá, ukáže *Otestovat zdroje*.
+- **Uživatelské jméno**, **Heslo** — údaje z webu, který jsi vybral. **Hledá se i bez účtu**, přihlášení je potřeba až k přehrání.
+- Přehrání se odečítá z kreditu podle přenesených dat. S neomezeným stahováním se nic neodečítá. Kolik kreditu zbývá, ukáže *Ověřit zdroje*.
 
 Rozlišení a stopáž posílá FastShare rovnou. Zvukové stopy se čtou z hlavičky souboru jen s neomezeným stahováním — na kredit by to stálo desítky MB, takže se jazyk jinak odhaduje z názvu souboru (`~CZ`). S volbou *Sdilej.cz* se streamy v seznamu hlásí jako Sdilej.cz.
 
@@ -105,9 +105,9 @@ Luna může běžet třemi způsoby: jako **aplikace přímo na Android TV boxu*
 - **Používat Lunu**
 - **Najít Lunu v síti** — projde domácí síť a adresu vyplní samo.
 - **Adresa serveru Luna (http://IP:7126)**
-- **Adresa doplňku nebo token ze setup stránky Luny** — vlož celou adresu ze stránky `/setup` Luny, doplněk si z ní vezme token i adresu.
+- **Adresa doplňku nebo token ze stránky /setup Luny** — vlož celou adresu ze stránky `/setup` Luny, doplněk si z ní vezme token i adresu.
 - **Ověřit nastavení Luny** — řekne přesně, co nesedí: server neodpovídá, chybí token, Luna token nepřijala, nebo v ní chybí účet WebShare.
-- **Hledat i fulltextem na WebShare (Luna: Search, pomalejší)** — najde víc souborů, hledání trvá déle.
+- **Hledat přes Lunu i fulltextem na WebShare (pomalejší)** — najde víc souborů, hledání trvá déle.
 
 Postup krok za krokem, se všemi obrazovkami a významem hlášek, je na stránce **[Nastavení Luny krok za krokem](Nastaveni-Luny)**. Podrobnosti o samotné Luně jsou ve vlákně [Luna: Absolute Cinema na stremio.cz](https://stremio.cz/d/47-luna-absolute-cinema-addon-pro-prehravani-sifrovaneho-obsahu-z-webshare).
 
@@ -119,7 +119,7 @@ U titulů, ke kterým zdroje nemají české ani slovenské titulky, je doplněk
 
 - **Používat OpenSubtitles** — zapnuté ve výchozím stavu.
 - **Účet na OpenSubtitles (nepovinný)**, **Heslo na OpenSubtitles** — bez účtu 5 titulků denně, se zdarma založeným účtem 20.
-- **Vyzkoušet OpenSubtitles** — ověří spojení, účet a kolik titulků dnes zbývá.
+- **Ověřit OpenSubtitles** — ověří spojení, účet a kolik titulků dnes zbývá.
 
 Pořadí titulků ze všech zdrojů se řídí preferovaným jazykem (čeština, pak slovenština, nebo obráceně).
 
@@ -147,9 +147,9 @@ Každá další se zkusí, jen když předchozí nic nevrátila.
 Co sleduješ a co označíš jako zhlédnuté, se zapisuje i na [Trakt.tv](https://trakt.tv). Tituly z tvého watchlistu na Traktu doplněk hlídá stejně jako [Hlídané](Hlidane).
 
 - **Používat Trakt.tv**
-- **Přihlásit k Traktu (kód zařízení)** — na TV se ukáže kód, zadáš ho na `trakt.tv/activate`. Stačí free účet; ten může mít připojené dvě aplikace naráz.
+- **Přihlásit se k Traktu (kódem zařízení)** — na TV se ukáže kód, zadáš ho na `trakt.tv/activate`. Stačí free účet; ten může mít připojené dvě aplikace naráz.
 - **Vlastní Trakt client id (nepovinné)**, **Vlastní Trakt client secret (nepovinné)** — nech prázdné, použije se aplikace Nokturna. Vyplň jen, když máš vlastní aplikaci na developer.trakt.tv.
-- **Odhlásit od Traktu**
+- **Odhlásit se z Traktu**
 
 Přihlášení k Traktu se stejně jako CZtor nepřenáší na další Kodi.
 

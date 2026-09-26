@@ -1,5 +1,7 @@
 # Hlídané
 
+*Zatím v betě ([repozitář Nokturno beta](Instalace#beta-verze)).*
+
 Nokturno umí samo hlídat, až vyjde nový díl seriálu, nebo až se objeví film, který zatím nikde není. Když se něco najde, ukáže oznámení a v hlavním menu přibude u položky **Hlídané** počet nových dílů.
 
 ## Co jde hlídat
@@ -8,7 +10,7 @@ Nokturno umí samo hlídat, až vyjde nový díl seriálu, nebo až se objeví f
 - **Hlídat, až bude k dispozici** — místní nabídka filmu. Hodí se na film, který zatím nemá žádný stream. Kontroluje se jednou denně.
 - **Kontrolovat dál** — místní nabídka dílu. Díl streamy má, ale ne takové, jaké chceš (třeba bez českých titulků). Nokturno se ozve, až streamů přibude.
 
-Když hledání streamu nic nenajde ani uvolněným fulltextem, doplněk se sám zeptá, jestli se má ozvat, až titul nebo díl bude k dispozici.
+Když hledání streamu nic nenajde ani volnějším hledáním podle názvu souboru, doplněk se sám zeptá, jestli se má ozvat, až titul nebo díl bude k dispozici.
 
 Máš-li připojený [Trakt.tv](Zdroje-a-ucty#trakttv), hlídají se i tituly z tvého watchlistu na Traktu.
 
@@ -21,10 +23,10 @@ Položka v hlavním menu hned pod Pokračovat ve sledování. Ukáže se, jen kd
 - Díl s příznakem Kontrolovat dál u seriálu, který hlídáš, je na řádku seriálu. Klik na hlídaný díl otevře rovnou výběr streamu.
 - **Zkontrolovat teď** — na konci seznamu a v místní nabídce. Zkontroluje všechno hned, bez čekání na další kolo.
 
-Místní nabídka v Hlídaných dál nabízí **Označit jako viděné** (u nového dílu), **Kontrolovat dál** / **Nekontrolovat dál**, **Přestat hlídat nové díly** a **Přestat hlídat**.
+Místní nabídka v Hlídaných dál nabízí **Označit nový díl jako viděný**, **Kontrolovat dál** / **Nekontrolovat dál**, **Přestat hlídat nové díly** a **Přestat hlídat**.
 
 ## Kdy se kontroluje
 
 Kontrolu dělá služba doplňku na pozadí: seriály každých šest hodin, tituly jednou denně. Během přehrávání a bez připojení k internetu se nekontroluje.
 
-S [synchronizací](Synchronizace) se Hlídané sdílí mezi tvými Kodi i s Home Assistantem (volba **Hlídané seriály a tituly**). Když titul zkontroluje jedno zařízení, ostatní kontrolu neopakují, a oznámení o novém dílu dostane každé zařízení samo.
+S [synchronizací](Synchronizace) se Hlídané sdílí mezi tvými Kodi i s Home Assistantem (volba **Synchronizovat Hlídané**). Když titul zkontroluje jedno zařízení, ostatní kontrolu neopakují, a oznámení o novém dílu dostane každé zařízení samo.

@@ -31,7 +31,7 @@ Ve stejné kategorii je **Přenos nastavení** (Odeslat do jiného Kodi, Načís
 - **Skrýt SD streamy** — streamy pod 720p se ze seznamu úplně vyřadí.
 - **Skrýt 3D streamy** — 3D soubory (podle názvu nebo hlavičky souboru) se nezobrazí nikdy, ani když jiný stream není.
 - **Max. datový tok (Mb/s, 0 = bez omezení)** — přepočítá se na velikost souboru podle stopáže otevřeného titulu. Tlačítko **Změřit rychlost a nastavit datový tok** změří připojení a limit nastaví samo.
-- **Řazení streamů** — *Jak přišly* / *Nejlepší kvalita první* / *Největší první* / *Nejmenší první*.
+- **Řazení streamů** — *Jak přišly* / *Nejdřív nejlepší kvalita* / *Nejdřív největší* / *Nejdřív nejmenší*.
 - **Zjišťovat zvuk ze souboru (kolik streamů)** — u kolika streamů od začátku seznamu doplněk přečte začátek souboru a zjistí jazyk a počet kanálů tam, kde je zdroj neřekl. Výsledek si pamatuje měsíc. 0 = nezjišťovat.
 - **TV program: ukázat i dnes už skončené pořady**
 
@@ -57,7 +57,7 @@ Středisko, skupina a co se sdílí — celé na stránce [Synchronizace a přen
 ## Statistiky
 
 - **Odesílat anonymní statistiky** — náhodné id instalace, verze, platforma a počty zobrazení titulů. Žádné účty, hesla ani IP. Po vypnutí se posílá jen id instalace a verze, aby bylo vidět, že instalace žije.
-- **Odeslat statistiky nyní**
+- **Odeslat statistiky teď**
 - **Posílat hlášení o chybách** — když v doplňku nastane chyba v kódu, pošle se krátké hlášení (typ chyby, místo v kódu, verze a pár řádků logu Nokturna). Adresy, účty, hesla a IP se předem vymažou, výpadky zdrojů se neposílají.
 
 Co přesně se posílá, popisuje [README repozitáře](https://github.com/matata86/plugin.video.nokturno#anonymní-statistiky).
@@ -67,8 +67,8 @@ Co přesně se posílá, popisuje [README repozitáře](https://github.com/matat
 **Údržba**
 
 - **Průvodce nastavením** — spustí [průvodce prvním nastavením](Instalace#průvodce-prvním-nastavením) znovu.
-- **Vymazat cache API (katalogy, seriály)** — doplněk si pamatuje katalogy, popisy a seznamy streamů; po vymazání je načte znovu.
-- **Otestovat zdroje** — ověří všechny zapnuté zdroje i klíč TMDB naráz a řekne, co konkrétně nefunguje.
+- **Vymazat cache (katalogy, hledání, streamy)** — doplněk si pamatuje katalogy, výsledky hledání a seznamy streamů; po vymazání je načte znovu.
+- **Ověřit zdroje** — ověří všechny zapnuté zdroje i klíč TMDB naráz a řekne, co konkrétně nefunguje.
 - **Přidat Nokturno do TMDb Helperu (Přehrát v detailu filmu)** — viz [Používání](Pouzivani#přehrát-z-detailu-filmu-tmdb-helper).
 - **Zkontrolovat aktualizace doplňků** — nová verze se nabídne hned, ne až při denní kontrole Kodi.
 - **Odeslat log Kodi** — pošle posledních ~500 KB `kodi.log`, abychom mohli nahlášený problém dohledat. Tokeny, hesla, e-maily a IP se z logu předem vymažou. Funguje i s vypnutými statistikami. Viz [Řešení problémů](Reseni-problemu).
