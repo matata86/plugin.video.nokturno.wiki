@@ -14,7 +14,7 @@ Doplněk nefunkční zdroj přeskočí a nabídne streamy z ostatních. Co děla
 
 ## Některý zdroj neodpovídá
 
-Výpadek, špatné heslo nebo vypršelé předplatné: [V menu svítí „Stav zdrojů“](https://matata86.github.io/nokturno-napoveda/cs/stav-zdroju).
+Výpadek, síť, DNS nebo VPN: [Zdroj neodpovídá (síť, DNS, VPN)](https://matata86.github.io/nokturno-napoveda/cs/zdroj-neodpovida). Špatné heslo nebo vypršelé předplatné: [V menu svítí „Stav zdrojů“](https://matata86.github.io/nokturno-napoveda/cs/stav-zdroju).
 
 ## Luna se nepřipojuje
 
@@ -46,58 +46,51 @@ Kredit, účet ze Sdilej.cz a zvukové stopy: [Film se najde, ale nejde přehrá
 
 ## U streamu chybí jazyk zvuku, vidím jen `[EAC3 5.1]` bez kódu jazyka
 
-Jazyk zvukové stopy se čte z hlavičky souboru. Když ho ten, kdo soubor nahrál, nevyplnil (typicky u originální anglické stopy), stopa se ukáže jen s počtem kanálů — nezahazuje se, často je to ta nejkvalitnější.
-
-Streamy dál v seznamu, u kterých chybí údaje o zvuku, doplněk ještě nečetl. Kolik streamů se čte, nastavíš volbou *Zjišťovat zvuk ze souboru (kolik streamů)* v [Přehrávání](Nastaveni#přehrávání).
+Proč stopa nemá jazyk a kdy se doplní: [U streamu chybí jazyk zvuku](https://matata86.github.io/nokturno-napoveda/cs/jazyk-zvuku).
 
 ## Seznam streamů ukazuje jen název filmu pod sebou
 
-Streamy se vybírají v dialogu na dva řádky, ne ve výpisu. Když ho skin kreslí oříznutě, uprav v *Nastavení → Výběr streamu* pořadí údajů, viz [Nastavení](Nastaveni#výběr-streamu).
+Co se u streamu ukazuje a jak to nastavit: [U streamu chybí jazyk zvuku](https://matata86.github.io/nokturno-napoveda/cs/jazyk-zvuku).
 
 ## Popisy filmů/seriálů jsou jen anglicky
 
-Titul popsala až poslední databáze v pořadí, Cinemeta, která umí jen anglicky. Přidej si zdarma vlastní [klíč TMDB](Zdroje-a-ucty#tmdb-api) — s ním budou popisy, žánry i herci česky.
+Jak dostat české popisy: [Popisy filmů jsou anglicky](https://matata86.github.io/nokturno-napoveda/cs/popisy-anglicky).
 
 ## Genre/žánry vypadají divně nebo anglicky, i když je jinde všechno česky
 
-Stejná příčina jako u anglických popisů: pomůže vlastní [klíč TMDB](Zdroje-a-ucty#tmdb-api). Starý uložený výsledek smaže *Nastavení → Pokročilé → Vymazat cache (katalogy, hledání, streamy)* (ve starších verzích Vymazat cache API).
+Stejná příčina jako u popisů: [Popisy filmů jsou anglicky](https://matata86.github.io/nokturno-napoveda/cs/popisy-anglicky).
 
 ## Přehrát v detailu filmu nic nepustí
 
-Detail filmu ve skinech jako Arctic Fuse ukazuje doplněk **TMDb Helper**, který přehrává přes vlastní přehrávače. Jednou spusť *Nastavení → Pokročilé → Přidat Nokturno do TMDb Helperu (Přehrát v detailu filmu)* a potvrď Nokturno jako výchozí přehrávač. Viz [Používání](Pouzivani#přehrát-z-detailu-filmu-tmdb-helper).
+Jak propojit TMDb Helper s Nokturnem: [Přehrát v detailu filmu nic nepustí](https://matata86.github.io/nokturno-napoveda/cs/prehrat-v-detailu).
 
 ## Z widgetu nebo TMDb Helperu vyskočil jen oznámení, ne dialog
 
-Dialogy „zdroj neodpověděl“ a „hledat pod jiným názvem“ se ukážou jen po kliku ve výpisu Nokturna. Z widgetu, karty Home Assistantu a TMDb Helperu by dialog blokoval i vypínání Kodi, proto tam přijde jen oznámení.
+Proč z widgetu přijde jen oznámení: [Přehrát v detailu filmu nic nepustí](https://matata86.github.io/nokturno-napoveda/cs/prehrat-v-detailu).
 
 ## HellSpy: HTTP 429 — přeskočeno
 
-HellSpy neodmítá jednotlivé dotazy, ale celou síť, ze které přicházejí — typicky VPN, mobilní data nebo sdílenou adresu poskytovatele. Doplněk ho pak 10 minut přeskočí, ostatní zdroje fungují dál. Čekání obvykle nepomůže: vypni VPN nebo zkus jinou síť.
+HellSpy odmítá celou síť, ne jednotlivé dotazy: [„Odmítá tuto síť (HTTP 429)“](https://matata86.github.io/nokturno-napoveda/cs/sit-odmitnuta-429).
 
 ## Přehraj.to: HTTP 429 nebo chybí výsledky
 
-Bez účtu Přehraj.to omezuje počet dotazů z jedné adresy a ukazuje jen první stranu výsledků. Po odmítnuté odpovědi doplněk zdroj 10 minut přeskočí. S účtem Premium se omezení netýká, přibudou další strany výsledků a hraje se původní soubor. Některá hledání server vrací prázdná; doplněk zkouší víc variant názvu.
+Omezení dotazů a výsledky bez účtu: [„Odmítá tuto síť (HTTP 429)“](https://matata86.github.io/nokturno-napoveda/cs/sit-odmitnuta-429).
 
 ## CZtor: nejde spárovat nebo přehrát
 
-Párování je v *Nastavení → Zdroje a účty → CZtor → Spárovat PINem* (PIN zadáš na `cztor.com/activate`), heslo se do doplňku nezadává. Po přenosu nastavení z jiného Kodi je potřeba spárovat znovu. Platnost předplatného ukáže **Stav účtu**.
+Párování PINem a předplatné: [CZtor: „zařízení není spárované“](https://matata86.github.io/nokturno-napoveda/cs/cztor).
 
 ## Titulky chybí nebo patří k jinému dílu
 
-Doplněk zkouší titulky ze zdroje, z WebShare a pak z [OpenSubtitles](Zdroje-a-ucty#opensubtitles) (5 denně bez účtu, 20 s účtem). Titulky z WebShare se k dílu přiřadí, jen když číslo dílu sedí i v názvu souboru. Kdy se titulky zapnou, řídí volba *Titulky* v [Přehrávání](Nastaveni#přehrávání).
+Odkud se titulky berou a proč nesedí: [Chybí titulky nebo nesedí k dílu](https://matata86.github.io/nokturno-napoveda/cs/titulky).
 
 ## Stahování se přerušilo
 
-Stahování po výpadku sítě, restartu Kodi nebo vypnutí boxu naváže tam, kde skončilo; u položky s chybou dej v menu **Stažené** místní nabídku → **Zkusit znovu**. Do síťové složky (`smb://`) se nenavazuje, stahování začne znovu.
+Jak stahování navázat nebo zopakovat: [Stahování selhalo](https://matata86.github.io/nokturno-napoveda/cs/stahovani).
 
 ## Synchronizace mezi Kodi nefunguje
 
-- **Tlačítka pro skupinu jsou šedá** — zkontroluj, že je synchronizace zapnutá a *Středisko synchronizace* je *Dashboard Nokturna*.
-- **Skupina nepřijímá nová zařízení** — připojení je otevřené jen 30 minut. Na prvním Kodi zvol znovu **Založit skupinu / otevřít připojení**: u existující skupiny tím otevře připojení na dalších 30 minut, kód zůstane.
-- Středisko musí být na všech zařízeních stejné. Kód má tvar `NKT-XXXX-XXXX-XXXX-XXXX`; písmena I, L, O a U v něm nejsou.
-- Změna se projeví do několika minut. Hned ji pošle **Synchronizovat teď**.
-
-Podrobně na stránce [Synchronizace a přenos](Synchronizace).
+Co zkontrolovat, když se zhlédnuté nesdílí: [Synchronizace mezi zařízeními nefunguje](https://matata86.github.io/nokturno-napoveda/cs/synchronizace).
 
 ## Po aktualizaci se něco chová divně / staré chování přetrvává
 
@@ -110,3 +103,10 @@ Jak aktualizaci vynutit hned: [Jak zjistit verzi a aktualizovat](https://matata8
 ## Nic z tohohle nepomohlo — jak nahlásit chybu
 
 Jak nám poslat log a najít ID instalace: [Jak poslat log](https://matata86.github.io/nokturno-napoveda/cs/poslat-log). Kam psát: [Kde hledat pomoc](https://matata86.github.io/nokturno-napoveda/cs/kde-hledat-pomoc).
+
+## Další návody
+
+- [Nokturno se neotevře nebo je menu prázdné](https://matata86.github.io/nokturno-napoveda/cs/menu-se-neotevre)
+- [První nastavení: průvodce a Nastavit z mobilu](https://matata86.github.io/nokturno-napoveda/cs/prvni-nastaveni)
+- [Kodi hlásí chybu u staré adresy Nokturna](https://matata86.github.io/nokturno-napoveda/cs/stara-adresa-repozitare)
+- [Kodi na televizi LG nebo Samsung](https://matata86.github.io/nokturno-napoveda/cs/televize-lg-samsung)
