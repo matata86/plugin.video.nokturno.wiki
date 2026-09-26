@@ -24,7 +24,7 @@ Do úložiště se nic nezapisuje a nic se v něm nevytváří — žádné `.nf
 | **Heslo** | heslo k úložišti | |
 | **Název** | ukáže se u streamů, ať je jasné, odkud soubor je. Prázdné = jméno serveru. | `NAS` |
 
-Po vyplnění pusť *Nastavení → Pokročilé → Ověřit zdroje* — u každého úložiště ukáže, jestli se přihlášení povedlo, nebo `NAS neodpovídá` / `NAS: špatné jméno nebo heslo`.
+Po vyplnění pusť *Nastavení → Pokročilé → Ověřit zdroje* (ve starších verzích Otestovat zdroje) — u každého úložiště ukáže, jestli se přihlášení povedlo, nebo `NAS neodpovídá` / `NAS: špatné jméno nebo heslo`.
 
 ## Jak pojmenovat soubory
 
@@ -71,5 +71,5 @@ Seznam souborů si doplněk pamatuje **hodinu**, takže nově nahraný soubor se
 | Soubor se u titulu nenabídne | Zkontroluj název: u seriálu značku `S01E02`, u filmu název na začátku a rok. U filmu s jiným českým a originálním názvem přidej složku s originálem. Nový soubor může trvat až hodinu (viz výše). |
 | Díly seriálu se nenabídnou, film ano | Soubory nemají značku dílu, nebo nesedí číslování sérií s katalogem. |
 | `Ověřit zdroje` hlásí „… neodpovídá“ | Adresa není z Kodi dosažitelná — jiná síť, vypnutý server, port, který není vystavený ven. Zkus adresu otevřít v prohlížeči na stejné síti jako Kodi. |
-| „… špatné jméno nebo heslo“ | Přihlašovací údaje k úložišti, ne k Nokturnu. |
+| „… špatné jméno nebo heslo“ (v menu „… nesedí jméno nebo heslo“) | Přihlašovací údaje k úložišti, ne k Nokturnu. |
 | Stream se nabídne, ale nepřehraje | Úložiště vrací soubor pomalu nebo přeruší přenos; zkus soubor stáhnout prohlížečem. U 4K přes internet rozhoduje hlavně rychlost linky. |

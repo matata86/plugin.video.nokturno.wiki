@@ -67,8 +67,8 @@ Co přesně se posílá, popisuje [README repozitáře](https://github.com/matat
 **Údržba**
 
 - **Průvodce nastavením** — spustí [průvodce prvním nastavením](Instalace#průvodce-prvním-nastavením) znovu.
-- **Vymazat cache (katalogy, hledání, streamy)** — doplněk si pamatuje katalogy, výsledky hledání a seznamy streamů; po vymazání je načte znovu.
-- **Ověřit zdroje** — ověří všechny zapnuté zdroje i klíč TMDB naráz a řekne, co konkrétně nefunguje.
+- **Vymazat cache (katalogy, hledání, streamy)** (ve starších verzích Vymazat cache API) — doplněk si pamatuje katalogy, výsledky hledání a seznamy streamů; po vymazání je načte znovu.
+- **Ověřit zdroje** (ve starších verzích Otestovat zdroje) — ověří všechny zapnuté zdroje i klíč TMDB naráz a řekne, co konkrétně nefunguje.
 - **Přidat Nokturno do TMDb Helperu (Přehrát v detailu filmu)** — viz [Používání](Pouzivani#přehrát-z-detailu-filmu-tmdb-helper).
 - **Zkontrolovat aktualizace doplňků** — nová verze se nabídne hned, ne až při denní kontrole Kodi.
 - **Odeslat log Kodi** — pošle posledních ~500 KB `kodi.log`, abychom mohli nahlášený problém dohledat. Tokeny, hesla, e-maily a IP se z logu předem vymažou. Funguje i s vypnutými statistikami. Viz [Řešení problémů](Reseni-problemu).

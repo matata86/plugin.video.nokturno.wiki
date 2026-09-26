@@ -2,7 +2,7 @@
 
 Návody k nejčastějším problémům jsou v **[nápovědě Nokturna](https://matata86.github.io/nokturno-napoveda/)**. Tady najdeš odkaz ke každému problému. Když nic nepomůže, napiš do [facebookové skupiny Nokturno](https://www.facebook.com/groups/nokturno).
 
-První pomoc: řádek **Stav zdrojů** nahoře v hlavním menu (ukáže se, jen když je co řešit) a *Nastavení → Pokročilé → Ověřit zdroje*.
+První pomoc: řádek nahoře v hlavním menu se jménem zdroje a problémem, třeba „Luna: server neodpovídá“ (ukáže se, jen když je co řešit), a *Nastavení → Pokročilé → Ověřit zdroje* (ve starších verzích Otestovat zdroje).
 
 ## V menu je řádek „Stav zdrojů“
 
@@ -60,7 +60,7 @@ Titul popsala až poslední databáze v pořadí, Cinemeta, která umí jen angl
 
 ## Genre/žánry vypadají divně nebo anglicky, i když je jinde všechno česky
 
-Stejná příčina jako u anglických popisů: pomůže vlastní [klíč TMDB](Zdroje-a-ucty#tmdb-api). Starý uložený výsledek smaže *Nastavení → Pokročilé → Vymazat cache (katalogy, hledání, streamy)*.
+Stejná příčina jako u anglických popisů: pomůže vlastní [klíč TMDB](Zdroje-a-ucty#tmdb-api). Starý uložený výsledek smaže *Nastavení → Pokročilé → Vymazat cache (katalogy, hledání, streamy)* (ve starších verzích Vymazat cache API).
 
 ## Přehrát v detailu filmu nic nepustí
 

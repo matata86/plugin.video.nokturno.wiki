@@ -23,7 +23,7 @@ Pohodlnější než ovladač je [Nastavit z mobilu](Nastaveni#nastavit-z-mobilu)
 | **TMDB API** | české popisy, herci a katalogy i bez Luny | vlastní klíč zdarma (nepovinné) |
 | **Trakt.tv** | zhlédnuté i na Traktu, hlídání titulů z watchlistu | účet Trakt.tv (stačí free) |
 
-Co zdroj zrovna dělá, ukazuje položka **Stav zdrojů** nahoře v hlavním menu — objeví se, jen když je co řešit (viz [Používání](Pouzivani#stav-zdrojů)). Všechny zapnuté zdroje naráz ověří *Nastavení → Pokročilé → Ověřit zdroje*.
+Co zdroj zrovna dělá, ukazuje řádek nahoře v hlavním menu se jménem zdroje a problémem, třeba „Luna: server neodpovídá“ — objeví se, jen když je co řešit (viz [Používání](Pouzivani#stav-zdrojů)). Všechny zapnuté zdroje naráz ověří *Nastavení → Pokročilé → Ověřit zdroje* (ve starších verzích Otestovat zdroje).
 
 ## WebShare
 
@@ -111,7 +111,7 @@ Luna může běžet třemi způsoby: jako **aplikace přímo na Android TV boxu*
 
 Postup krok za krokem, se všemi obrazovkami a významem hlášek, je na stránce **[Nastavení Luny krok za krokem](Nastaveni-Luny)**. Podrobnosti o samotné Luně jsou ve vlákně [Luna: Absolute Cinema na stremio.cz](https://stremio.cz/d/47-luna-absolute-cinema-addon-pro-prehravani-sifrovaneho-obsahu-z-webshare).
 
-Když Luna neodpovídá, doplněk ji přeskočí a hledá v ostatních zdrojích; Stav zdrojů v hlavním menu to ukáže.
+Když Luna neodpovídá, doplněk ji přeskočí a hledá v ostatních zdrojích; řádek nahoře v hlavním menu to ukáže.
 
 ## OpenSubtitles
 
@@ -119,7 +119,7 @@ U titulů, ke kterým zdroje nemají české ani slovenské titulky, je doplněk
 
 - **Používat OpenSubtitles** — zapnuté ve výchozím stavu.
 - **Účet na OpenSubtitles (nepovinný)**, **Heslo na OpenSubtitles** — bez účtu 5 titulků denně, se zdarma založeným účtem 20.
-- **Ověřit OpenSubtitles** — ověří spojení, účet a kolik titulků dnes zbývá.
+- **Ověřit OpenSubtitles** (ve starších verzích Vyzkoušet OpenSubtitles) — ověří spojení, účet a kolik titulků dnes zbývá.
 
 Pořadí titulků ze všech zdrojů se řídí preferovaným jazykem (čeština, pak slovenština, nebo obráceně).
 
